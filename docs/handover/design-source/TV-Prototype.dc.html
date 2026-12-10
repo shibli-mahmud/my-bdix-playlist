@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TV prototype</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Noto+Sans+Bengali:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#08090C}
+a{color:#B4B9C4}a:hover{color:#F4F5F7}
+.num{font-variant-numeric:tabular-nums}
+.rk{all:unset;cursor:pointer;box-sizing:border-box;display:flex;align-items:center;justify-content:center;background:#1B1E25;color:#F4F5F7;font-family:Manrope,sans-serif;font-weight:800;border:1px solid #2A2F3A}
+.rk:hover{background:#262A33}.rk:active{transform:scale(0.95);background:#30353F}
+.rk:focus-visible{outline:3px solid #FFB23F;outline-offset:2px}
+.tv:focus{outline:none}
+@keyframes slideL{from{transform:translateX(-64px);opacity:0}to{transform:none;opacity:1}}
+@keyframes slideR{from{transform:translateX(64px);opacity:0}to{transform:none;opacity:1}}
+@keyframes rise{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes tickA{from{transform:translateY(60%);opacity:0.2}to{transform:none;opacity:1}}
+@keyframes tickB{from{transform:translateY(60%);opacity:0.2}to{transform:none;opacity:1}}
+@keyframes dot{0%,80%,100%{opacity:0.25;transform:scale(0.8)}40%{opacity:1;transform:scale(1)}}
+@keyframes eq{0%,100%{transform:scaleY(0.25)}50%{transform:scaleY(1)}}
+</style>
+</helmet>
+<div style="width:2440px;height:1080px;display:flex;gap:40px;background:#050608;font-family:Manrope,'Noto Sans Bengali',sans-serif;color:#F4F5F7">
+
+<div class="tv" tabIndex="0" onKeyDown="{{onKey}}" aria-label="TV screen. Click, then use arrow keys, Enter, Backspace, 0-9, Page Up and Page Down" style="position:relative;width:1920px;height:1080px;flex-shrink:0;overflow:hidden;background:#08090C">
+
+<sc-if value="{{isHome}}" hint-placeholder-val="{{false}}">
+<div style="position:absolute;inset:0;background:#08090C">
+<div style="position:absolute;left:0;top:0;right:0;height:600px;overflow:hidden">
+<div aria-hidden="true" style="position:absolute;inset:0;background:{{hs.bg}}">
+<div style="position:absolute;left:900px;top:90px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;width:900px"><div style="height:140px;background:{{hs.panel}}"></div><div style="height:140px;background:{{hs.panel}};opacity:0.7"></div><div style="height:140px;background:{{hs.panel}}"></div><div style="height:140px;background:{{hs.panel}};opacity:0.6"></div><div style="height:140px;background:{{hs.panel}}"></div></div>
+<div style="position:absolute;left:1300px;top:300px;width:130px;height:130px;border-radius:65px;background:{{hs.fig}}"></div>
+<div style="position:absolute;left:1200px;top:420px;width:330px;height:260px;border-radius:140px 140px 0 0;background:{{hs.fig}}"></div>
+<div style="position:absolute;left:760px;top:520px;width:1160px;height:160px;background:{{hs.desk}}"></div>
+</div>
+<div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,9,12,0.95) 0%,rgba(8,9,12,0.8) 40%,rgba(8,9,12,0) 75%)"></div>
+<div aria-hidden="true" style="position:absolute;left:0;right:0;bottom:0;height:220px;background:linear-gradient(0deg,#08090C,rgba(8,9,12,0))"></div>
+<div style="position:absolute;right:48px;top:48px;display:flex;align-items:center;gap:10px;font-size:22px;font-weight:600;color:#B4B9C4;padding:8px 16px;border-radius:999px;background:rgba(12,13,17,0.8)"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z" fill="#B4B9C4"></path><path d="M17 9l4 6M21 9l-4 6" stroke="#B4B9C4" stroke-width="2" stroke-linecap="round"></path></svg>Live preview · muted</div>
+<div style="position:absolute;left:96px;top:120px;display:flex;flex-direction:column;gap:18px;width:820px">
+<span style="font-size:24px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:{{accent}}">Continue watching</span>
+<span style="font-size:80px;line-height:1.05;font-weight:800;letter-spacing:-0.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{cur.name}}</span>
+<span class="num" style="display:flex;align-items:center;gap:14px;font-size:26px;color:#B4B9C4"><span style="height:34px;padding:0 10px;border-radius:8px;background:{{accent}};color:{{onAccent}};font-size:20px;font-weight:800;display:flex;align-items:center">LIVE</span>{{cur.n}} · {{curCat}}</span>
+<div style="display:flex;gap:24px;margin-top:20px">
+<sc-for list="{{heroBtns}}" as="b" hint-placeholder-count="2">
+<div style="height:76px;padding:0 36px;border-radius:999px;display:flex;align-items:center;gap:14px;font-size:28px;font-weight:800;background:{{b.bg}};color:{{b.fg}};transform:{{b.tf}};transition:transform 150ms cubic-bezier(0.4,0,0.2,1)">{{b.label}}</div>
+</sc-for>
+</div>
+</div>
+</div>
+<div style="position:absolute;left:96px;right:0;top:548px;display:flex;flex-direction:column;gap:32px">
+<sc-for list="{{homeRows}}" as="row" hint-placeholder-count="2">
+<div style="display:flex;flex-direction:column;gap:18px;opacity:{{row.op}}">
+<span style="font-size:30px;font-weight:700">{{row.title}}</span>
+<div style="display:flex;gap:28px;height:190px;align-items:flex-start;padding-top:10px">
+<sc-for list="{{row.cards}}" as="c" hint-placeholder-count="6">
+<div style="display:flex;flex-direction:column;gap:12px;width:240px;flex-shrink:0;transform:{{c.tf}};transform-origin:top center;transition:transform 150ms cubic-bezier(0.4,0,0.2,1)">
+<div style="position:relative;width:240px;height:150px;border-radius:16px;background:{{c.grad}};display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:800;color:rgba(255,255,255,0.92);box-shadow:{{c.ring}}">{{c.ini}}<sc-if value="{{c.hd}}" hint-placeholder-val="{{false}}"><span style="position:absolute;right:10px;top:10px;padding:0 7px;border-radius:6px;background:rgba(8,9,12,0.75);font-size:18px;font-weight:800;color:#F4F5F7">HD</span></sc-if><sc-if value="{{c.slow}}" hint-placeholder-val="{{false}}"><span style="position:absolute;left:10px;bottom:10px;width:12px;height:12px;border-radius:6px;background:#FF8A70;box-shadow:0 0 0 3px rgba(8,9,12,0.75)"></span></sc-if></div>
+<span style="font-size:24px;font-weight:{{c.w}};color:{{c.fg}};white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{c.name}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{isPlayer}}" hint-placeholder-val="{{true}}">
+<div style="position:absolute;inset:0">
+
+<sc-if value="{{showScene}}" hint-placeholder-val="{{true}}">
+<div aria-hidden="true" style="position:absolute;inset:0;background:{{sc.bg}};transform:{{aspectTf}}">
+<div style="position:absolute;left:{{sc.wallX}};top:110px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;width:780px"><div style="height:150px;background:{{sc.panel}}"></div><div style="height:150px;background:{{sc.panel}};opacity:0.7"></div><div style="height:150px;background:{{sc.panel}}"></div><div style="height:150px;background:{{sc.panel}};opacity:0.6"></div><div style="height:150px;background:{{sc.panel}}"></div></div>
+<div style="position:absolute;left:{{sc.figX}};top:420px;width:150px;height:150px;border-radius:75px;background:{{sc.fig}}"></div>
+<div style="position:absolute;left:{{sc.bodyX}};top:560px;width:370px;height:320px;border-radius:150px 150px 0 0;background:{{sc.fig}}"></div>
+<div style="position:absolute;left:360px;top:740px;width:1200px;height:200px;border-radius:24px 24px 0 0;background:{{sc.desk}}"></div>
+</div>
+</sc-if>
+
+<sc-if value="{{isRadio}}" hint-placeholder-val="{{false}}">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,#16111F 0%,#0B0A10 70%,#08090C 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px">
+<div style="width:320px;height:200px;border-radius:28px;background:{{cur.grad}};display:flex;align-items:center;justify-content:center;font-size:84px;font-weight:800;color:rgba(255,255,255,0.92)">{{cur.ini}}</div>
+<span style="font-size:56px;font-weight:800;letter-spacing:-0.01em">{{cur.name}}</span>
+<span style="font-size:26px;color:#B4B9C4">Radio · audio only</span>
+<div aria-hidden="true" style="display:flex;gap:10px;align-items:flex-end;height:96px;margin-top:12px">
+<sc-for list="{{viz}}" as="v" hint-placeholder-count="24"><div style="width:10px;height:96px;border-radius:5px;background:{{accent}};opacity:0.75;transform-origin:bottom;animation:eq {{v.d}} ease-in-out {{v.delay}} infinite"></div></sc-for>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{buffering}}" hint-placeholder-val="{{false}}">
+<div style="position:absolute;inset:0;background:rgba(8,9,12,0.92);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;animation:fade 150ms ease-out">
+<div style="width:176px;height:110px;border-radius:16px;background:{{cur.grad}};display:flex;align-items:center;justify-content:center;font-size:48px;font-weight:800;color:rgba(255,255,255,0.92)">{{cur.ini}}</div>
+<span style="font-size:36px;font-weight:700">{{cur.name}}</span>
+<div style="display:flex;gap:12px" aria-label="Loading"><span style="width:14px;height:14px;border-radius:7px;background:{{accent}};animation:dot 1s infinite"></span><span style="width:14px;height:14px;border-radius:7px;background:{{accent}};animation:dot 1s 0.15s infinite"></span><span style="width:14px;height:14px;border-radius:7px;background:{{accent}};animation:dot 1s 0.3s infinite"></span></div>
+</div>
+</sc-if>
+
+<sc-if value="{{showBanner}}" hint-placeholder-val="{{true}}">
+<div aria-hidden="true" style="position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(0deg,rgba(8,9,12,0.95) 0%,rgba(8,9,12,0.85) 45%,rgba(8,9,12,0) 100%);animation:fade 200ms ease-out"></div>
+<section aria-label="Channel banner" style="position:absolute;left:48px;right:48px;bottom:48px;display:flex;flex-direction:column;gap:28px;animation:rise 200ms cubic-bezier(0.05,0.7,0.1,1)">
+<div style="display:flex;align-items:flex-end;justify-content:space-between;gap:48px">
+<div style="display:flex;align-items:center;gap:36px;min-width:0">
+<div style="width:208px;height:130px;flex-shrink:0;border-radius:16px;background:{{cur.grad}};display:flex;align-items:center;justify-content:center;font-size:56px;font-weight:800;color:rgba(255,255,255,0.92)">{{cur.ini}}</div>
+<div style="display:flex;flex-direction:column;gap:10px;min-width:0">
+<div style="display:flex;align-items:center;gap:16px"><span class="num" style="font-size:30px;font-weight:800;color:{{accent}}">{{cur.n}}</span><span style="height:36px;padding:0 12px;border-radius:8px;background:{{accent}};color:{{onAccent}};font-size:22px;font-weight:800;display:flex;align-items:center;letter-spacing:0.06em">LIVE</span><span style="font-size:26px;font-weight:600;color:#B4B9C4">{{curCat}}</span></div>
+<span style="font-size:64px;line-height:1.05;font-weight:800;letter-spacing:-0.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:1150px">{{cur.name}}</span>
+<div style="display:flex;align-items:center;gap:24px;font-size:24px;font-weight:600;color:#B4B9C4">
+<span style="padding:2px 10px;border-radius:6px;border:1.5px solid #8A909C;font-size:22px;font-weight:800;color:#F4F5F7">{{res}}</span>
+<span style="display:flex;align-items:center;gap:10px;color:#F4F5F7"><svg width="26" height="24" viewBox="0 0 26 24" aria-hidden="true"><rect x="0" y="14" width="6" height="10" rx="1.5" fill="{{sig.b1}}"></rect><rect x="10" y="8" width="6" height="16" rx="1.5" fill="{{sig.b2}}"></rect><rect x="20" y="1" width="6" height="23" rx="1.5" fill="{{sig.b3}}"></rect></svg>{{sig.label}}</span>
+<span>Link {{linkNo}} of {{cur.links}}</span>
+<sc-if value="{{isFav}}" hint-placeholder-val="{{false}}"><span style="display:flex;align-items:center;gap:8px"><svg width="24" height="22" viewBox="0 0 24 22" aria-hidden="true"><path d="M12 20.5S2 14.4 2 7.6A5.1 5.1 0 0 1 12 5.3a5.1 5.1 0 0 1 10 2.3C22 14.4 12 20.5 12 20.5Z" fill="{{accent}}"></path></svg>Favorite</span></sc-if>
+</div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;align-items:flex-end;font-size:24px;color:#B4B9C4;flex-shrink:0">
+<span style="display:flex;align-items:center;gap:14px"><span class="num" style="color:#8A909C">{{prev.n}}</span><span style="color:#D5D8DF;max-width:380px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{prev.name}}</span><span style="padding:2px 10px;border-radius:8px;border:1.5px solid #3A404D;font-size:20px;font-weight:800">▲</span></span>
+<span style="display:flex;align-items:center;gap:14px"><span class="num" style="color:#8A909C">{{next.n}}</span><span style="color:#D5D8DF;max-width:380px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{next.name}}</span><span style="padding:2px 10px;border-radius:8px;border:1.5px solid #3A404D;font-size:20px;font-weight:800">▼</span></span>
+</div>
+</div>
+<div style="display:flex;align-items:center;gap:40px">
+<div aria-hidden="true" style="flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,0.12)"></div>
+<div style="display:flex;gap:32px;font-size:24px;color:#B4B9C4">
+<span style="display:flex;align-items:center;gap:10px"><span style="padding:2px 10px;border-radius:8px;border:1.5px solid #3A404D;font-size:20px;font-weight:800">OK</span>Channel list</span>
+<span style="display:flex;align-items:center;gap:10px"><span style="padding:2px 10px;border-radius:8px;border:1.5px solid #3A404D;font-size:20px;font-weight:800">▶</span>Info &amp; links</span>
+<span style="display:flex;align-items:center;gap:10px"><span style="padding:2px 10px;border-radius:8px;border:1.5px solid #3A404D;font-size:20px;font-weight:800">HOLD OK</span>Favorite</span>
+</div>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{showZap}}" hint-placeholder-val="{{false}}">
+<div aria-hidden="true" style="position:absolute;left:0;right:0;bottom:0;height:420px;background:linear-gradient(0deg,rgba(8,9,12,0.92),rgba(8,9,12,0))"></div>
+<div aria-live="polite" style="position:absolute;left:48px;bottom:48px;width:820px;padding:28px 32px;box-sizing:border-box;border-radius:24px;background:linear-gradient(180deg,rgba(255,255,255,0.06),rgba(255,255,255,0) 40%),rgba(12,13,17,0.9);border:1px solid rgba(255,255,255,0.09);display:flex;flex-direction:column;gap:12px;overflow:hidden">
+<span class="num" style="font-size:24px;color:#8A909C;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{zPrev.n}}  {{zPrev.name}}</span>
+<div style="display:flex;align-items:center;gap:24px;animation:{{zapAnim}} 90ms ease-out">
+<div style="width:112px;height:70px;flex-shrink:0;border-radius:12px;background:{{zCur.grad}};display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:800;color:rgba(255,255,255,0.92)">{{zCur.ini}}</div>
+<span class="num" style="font-size:40px;font-weight:800;color:{{accent}}">{{zCur.n}}</span>
+<span style="font-size:48px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{zCur.name}}</span>
+</div>
+<span class="num" style="font-size:24px;color:#8A909C;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{zNext.n}}  {{zNext.name}}</span>
+<span style="font-size:22px;color:#B4B9C4;margin-top:4px">Stop pressing to tune · {{curCat}}</span>
+</div>
+</sc-if>
+
+<sc-if value="{{showSw}}" hint-placeholder-val="{{false}}">
+<div aria-hidden="true" style="position:absolute;left:0;top:0;bottom:0;width:1480px;background:linear-gradient(90deg,rgba(8,9,12,0.92) 0%,rgba(8,9,12,0.78) 55%,rgba(8,9,12,0) 100%);animation:fade 200ms ease-out"></div>
+<div style="position:absolute;right:48px;top:48px;display:flex;align-items:center;gap:16px;height:60px;padding:0 24px 0 12px;border-radius:999px;background:rgba(12,13,17,0.86);border:1px solid rgba(255,255,255,0.09)"><span style="height:36px;padding:0 12px;border-radius:8px;background:{{accent}};color:{{onAccent}};font-size:22px;font-weight:800;display:flex;align-items:center">LIVE</span><span class="num" style="font-size:26px;font-weight:700">{{cur.n}} · {{cur.name}}</span></div>
+<nav aria-label="Quick channel switcher" style="position:absolute;left:0;top:0;bottom:0;width:1080px;box-sizing:border-box;padding:48px 40px 48px 48px;display:flex;gap:32px;background:linear-gradient(180deg,rgba(255,255,255,0.05) 0%,rgba(255,255,255,0) 30%),rgba(12,13,17,0.9);border-right:1px solid rgba(255,255,255,0.09);animation:slideL 220ms cubic-bezier(0.05,0.7,0.1,1)">
+<div style="width:300px;flex-shrink:0;display:flex;flex-direction:column;gap:4px;padding-right:24px;border-right:1px solid rgba(255,255,255,0.07)">
+<div style="font-size:22px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#8A909C;height:48px;display:flex;align-items:center;padding-left:16px">Categories</div>
+<sc-for list="{{swCats}}" as="c" hint-placeholder-count="15">
+<div style="height:52px;flex-shrink:0;padding:0 16px;border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:{{c.bg}};box-shadow:{{c.ring}};transition:box-shadow 150ms">
+<span style="display:flex;align-items:center;gap:12px;font-size:26px;font-weight:{{c.w}};color:{{c.color}};white-space:nowrap"><span style="width:8px;height:8px;border-radius:4px;background:{{c.dot}}"></span>{{c.name}}</span>
+<span class="num" style="font-size:24px;color:#8A909C">{{c.n}}</span>
+</div>
+</sc-for>
+</div>
+<div style="flex:1;min-width:0;display:flex;flex-direction:column">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;padding:0 20px 20px">
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font-size:40px;font-weight:800">{{swTitle}}</span><span class="num" style="font-size:24px;color:#8A909C">{{swSub}}</span></div>
+<span class="num" style="font-size:24px;color:#8A909C">{{swPos}}</span>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:4px;padding-top:4px">
+<sc-for list="{{swRows}}" as="r" hint-placeholder-count="9">
+<div style="display:flex;align-items:center;gap:20px;height:80px;flex-shrink:0;padding:0 20px;border-radius:16px;background:{{r.bg}};box-shadow:{{r.ring}};transform:{{r.tf}};transition:transform 150ms cubic-bezier(0.4,0,0.2,1)">
+<span class="num" style="width:76px;font-size:28px;font-weight:700;color:{{r.numColor}}">{{r.n}}</span>
+<div style="width:96px;height:60px;flex-shrink:0;border-radius:10px;background:{{r.grad}};display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:800;color:rgba(255,255,255,0.92)">{{r.ini}}</div>
+<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:4px">
+<span style="font-size:28px;font-weight:{{r.w}};color:{{r.nameColor}};white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{r.name}}</span>
+<span style="display:flex;align-items:center;gap:10px;font-size:22px;color:#8A909C">
+<sc-if value="{{r.hd}}" hint-placeholder-val="{{true}}"><span style="padding:1px 8px;border-radius:6px;border:1.5px solid #5A606C;font-weight:800;font-size:20px;color:#B4B9C4">HD</span></sc-if>
+<span>{{r.meta}}</span>
+<sc-if value="{{r.slow}}" hint-placeholder-val="{{false}}"><span style="color:#FF8A70">May buffer</span></sc-if>
+<sc-if value="{{r.fav}}" hint-placeholder-val="{{false}}"><svg width="20" height="18" viewBox="0 0 24 22" aria-label="Favorite"><path d="M12 20.5S2 14.4 2 7.6A5.1 5.1 0 0 1 12 5.3a5.1 5.1 0 0 1 10 2.3C22 14.4 12 20.5 12 20.5Z" fill="#B4B9C4"></path></svg></sc-if>
+</span>
+</div>
+<sc-if value="{{r.playing}}" hint-placeholder-val="{{false}}"><span style="font-size:24px;font-weight:700;color:{{accent}}">Playing</span></sc-if>
+<sc-if value="{{r.focused}}" hint-placeholder-val="{{false}}"><span style="display:flex;align-items:center;gap:10px;font-size:24px;font-weight:700"><span style="height:34px;min-width:44px;padding:0 8px;box-sizing:border-box;border-radius:8px;background:{{accent}};color:{{onAccent}};display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800">OK</span>Watch</span></sc-if>
+</div>
+</sc-for>
+</div>
+<div style="display:flex;gap:32px;padding:16px 20px 0;font-size:24px;color:#B4B9C4;border-top:1px solid rgba(255,255,255,0.07)">
+<span>▲▼ Browse</span><span>{{swHintLR}}</span><span>BACK Close</span>
+</div>
+</div>
+</nav>
+</sc-if>
+
+<sc-if value="{{showInfo}}" hint-placeholder-val="{{false}}">
+<div aria-hidden="true" style="position:absolute;right:0;top:0;bottom:0;width:1200px;background:linear-gradient(270deg,rgba(8,9,12,0.92) 0%,rgba(8,9,12,0.7) 55%,rgba(8,9,12,0) 100%);animation:fade 200ms ease-out"></div>
+<aside aria-label="Info and links" style="position:absolute;right:0;top:0;bottom:0;width:720px;box-sizing:border-box;padding:48px 48px 48px 40px;display:flex;flex-direction:column;gap:8px;background:linear-gradient(180deg,rgba(255,255,255,0.05) 0%,rgba(255,255,255,0) 30%),rgba(12,13,17,0.9);border-left:1px solid rgba(255,255,255,0.09);animation:slideR 220ms cubic-bezier(0.05,0.7,0.1,1)">
+<div style="display:flex;align-items:center;gap:20px;padding:0 16px 16px">
+<div style="width:96px;height:60px;border-radius:10px;background:{{cur.grad}};display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:800">{{cur.ini}}</div>
+<div style="display:flex;flex-direction:column;gap:2px;min-width:0"><span style="font-size:36px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{cur.name}}</span><span class="num" style="font-size:24px;color:#8A909C">{{cur.n}} · {{curCat}} · {{res}}</span></div>
+</div>
+<sc-for list="{{infoRows}}" as="r" hint-placeholder-count="7">
+<sc-if value="{{r.head}}" hint-placeholder-val="{{false}}"><span style="font-size:22px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#8A909C;padding:14px 16px 4px">{{r.head}}</span></sc-if>
+<div style="display:flex;align-items:center;gap:18px;height:68px;flex-shrink:0;padding:0 20px;border-radius:16px;background:{{r.bg}};box-shadow:{{r.ring}};transform:{{r.tf}};transition:transform 150ms cubic-bezier(0.4,0,0.2,1)">
+<sc-if value="{{r.isLink}}" hint-placeholder-val="{{true}}"><svg width="26" height="24" viewBox="0 0 26 24" aria-hidden="true"><rect x="0" y="14" width="6" height="10" rx="1.5" fill="{{r.b1}}"></rect><rect x="10" y="8" width="6" height="16" rx="1.5" fill="{{r.b2}}"></rect><rect x="20" y="1" width="6" height="23" rx="1.5" fill="{{r.b3}}"></rect></svg></sc-if>
+<span style="flex:1;font-size:28px;font-weight:{{r.w}};color:{{r.fg}}">{{r.label}}</span>
+<span style="font-size:24px;font-weight:600;color:{{r.valColor}}">{{r.value}}</span>
+</div>
+</sc-for>
+<sc-if value="{{adv}}" hint-placeholder-val="{{false}}"><div class="num" style="margin:8px 16px 0;padding:16px 20px;border-radius:12px;background:#111318;font-size:22px;line-height:1.6;color:#B4B9C4;font-family:ui-monospace,Menlo,Consolas,monospace">{{advText}}</div></sc-if>
+<div style="margin-top:auto;padding:16px 16px 0;font-size:24px;color:#B4B9C4;border-top:1px solid rgba(255,255,255,0.07)">▲▼ Move · OK Select · ◀▶ Change value · BACK Close</div>
+</aside>
+</sc-if>
+
+<sc-if value="{{showNum}}" hint-placeholder-val="{{false}}">
+<div style="position:absolute;right:48px;top:48px;width:300px;padding:24px 28px;box-sizing:border-box;border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,0.06),rgba(255,255,255,0) 40%),rgba(12,13,17,0.92);border:1px solid rgba(255,255,255,0.09);display:flex;flex-direction:column;gap:6px;animation:fade 150ms ease-out">
+<span style="font-size:22px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#8A909C">Channel</span>
+<span class="num" style="font-size:80px;line-height:1;font-weight:800;letter-spacing:0.04em">{{num}}<span style="color:{{accent}}">_</span></span>
+<span style="font-size:24px;color:#B4B9C4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{numPreview}}</span>
+</div>
+</sc-if>
+
+<sc-if value="{{error}}" hint-placeholder-val="{{false}}">
+<div style="position:absolute;inset:0;background:rgba(8,9,12,0.88);display:flex;align-items:center;justify-content:center;animation:fade 200ms ease-out">
+<div role="alertdialog" aria-label="Channel not playing" style="width:820px;padding:48px;box-sizing:border-box;border-radius:28px;background:linear-gradient(180deg,rgba(255,255,255,0.05),rgba(255,255,255,0) 40%),#111318;border:1px solid rgba(255,255,255,0.09);display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;align-items:center;gap:20px"><div style="width:96px;height:60px;border-radius:10px;background:{{cur.grad}};display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:800;opacity:0.6">{{cur.ini}}</div><span style="font-size:24px;color:#8A909C">{{cur.n}} · {{curCat}}</span></div>
+<span style="font-size:44px;font-weight:800;line-height:1.15">{{cur.name}} isn't playing right now</span>
+<span style="font-size:26px;line-height:1.5;color:#B4B9C4">All {{cur.links}} of its links failed. This usually fixes itself within a few minutes. You can try again or watch the next channel.</span>
+<div style="display:flex;gap:24px;margin-top:12px">
+<sc-for list="{{errBtns}}" as="b" hint-placeholder-count="2"><div style="height:76px;padding:0 36px;border-radius:999px;display:flex;align-items:center;font-size:28px;font-weight:800;background:{{b.bg}};color:{{b.fg}};transform:{{b.tf}};transition:transform 150ms">{{b.label}}</div></sc-for>
+</div>
+</div>
+</div>
+</sc-if>
+
+</div>
+</sc-if>
+
+<sc-if value="{{toast}}" hint-placeholder-val="{{false}}">
+<div role="status" style="position:absolute;left:50%;top:48px;transform:translateX(-50%);display:flex;align-items:center;gap:14px;height:64px;padding:0 28px 0 20px;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,0.06),rgba(255,255,255,0) 60%),rgba(12,13,17,0.92);border:1px solid rgba(255,255,255,0.1);font-size:26px;font-weight:600;white-space:nowrap;animation:fade 200ms ease-out">
+<span style="width:10px;height:10px;border-radius:5px;background:{{accent}}"></span>{{toast}}
+</div>
+</sc-if>
+
+<sc-if value="{{exitHint}}" hint-placeholder-val="{{false}}">
+<div role="status" style="position:absolute;left:50%;bottom:64px;transform:translateX(-50%);height:68px;padding:0 32px;border-radius:999px;display:flex;align-items:center;gap:14px;background:rgba(12,13,17,0.94);border:1px solid rgba(255,255,255,0.1);font-size:26px;font-weight:600;white-space:nowrap;animation:fade 200ms ease-out"><span style="padding:2px 10px;border-radius:8px;border:1.5px solid #3A404D;font-size:20px;font-weight:800">BACK</span>Press back again to exit the player</div>
+</sc-if>
+</div>
+
+<div style="width:440px;flex-shrink:0;box-sizing:border-box;padding:40px 0;display:flex;flex-direction:column;gap:24px;align-items:center">
+<div style="width:340px;padding:32px 30px;box-sizing:border-box;border-radius:56px;background:linear-gradient(180deg,#16181D,#0E1013);border:1px solid #23262E;display:flex;flex-direction:column;gap:22px;align-items:center">
+<div style="display:flex;justify-content:space-between;width:100%">
+<button class="rk" onClick="{{kBack}}" aria-label="Back" style="width:72px;height:56px;border-radius:28px;font-size:18px">BACK</button>
+<button class="rk" onClick="{{kHome}}" aria-label="Home" style="width:72px;height:56px;border-radius:28px;font-size:18px">HOME</button>
+</div>
+<div style="position:relative;width:240px;height:240px;border-radius:120px;background:#1B1E25;border:1px solid #2A2F3A">
+<button class="rk" onClick="{{kUp}}" aria-label="Up" style="position:absolute;left:80px;top:6px;width:80px;height:68px;border-radius:16px;border:none;background:transparent;font-size:26px">▲</button>
+<button class="rk" onClick="{{kDown}}" aria-label="Down" style="position:absolute;left:80px;bottom:6px;width:80px;height:68px;border-radius:16px;border:none;background:transparent;font-size:26px">▼</button>
+<button class="rk" onClick="{{kLeft}}" aria-label="Left" style="position:absolute;left:6px;top:80px;width:68px;height:80px;border-radius:16px;border:none;background:transparent;font-size:26px">◀</button>
+<button class="rk" onClick="{{kRight}}" aria-label="Right" style="position:absolute;right:6px;top:80px;width:68px;height:80px;border-radius:16px;border:none;background:transparent;font-size:26px">▶</button>
+<button class="rk" onClick="{{kOk}}" aria-label="OK" style="position:absolute;left:70px;top:70px;width:100px;height:100px;border-radius:50px;background:#262A33;font-size:26px">OK</button>
+</div>
+<div style="display:flex;gap:14px;width:100%">
+<button class="rk" onClick="{{kHold}}" aria-label="Long-press OK: favorite" style="flex:1;height:52px;border-radius:26px;font-size:16px">HOLD OK ♥</button>
+<div style="display:flex;flex-direction:column;border-radius:26px;overflow:hidden;border:1px solid #2A2F3A">
+<button class="rk" onClick="{{kChUp}}" aria-label="Channel plus" style="width:64px;height:48px;border:none;border-radius:0;font-size:16px">CH +</button>
+<button class="rk" onClick="{{kChDown}}" aria-label="Channel minus" style="width:64px;height:48px;border:none;border-radius:0;border-top:1px solid #2A2F3A;font-size:16px">CH −</button>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%">
+<sc-for list="{{digits}}" as="d" hint-placeholder-count="10"><button class="rk" onClick="{{d.press}}" aria-label="{{d.label}}" style="height:48px;border-radius:14px;font-size:22px;grid-column:{{d.col}}">{{d.label}}</button></sc-for>
+</div>
+</div>
+<div style="width:340px;display:flex;flex-direction:column;gap:10px">
+<span style="font-size:15px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#8A909C">Simulate network</span>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<button class="rk" onClick="{{sWeak}}" style="height:48px;border-radius:12px;font-size:15px;font-weight:700">Weak link</button>
+<button class="rk" onClick="{{sDrop}}" style="height:48px;border-radius:12px;font-size:15px;font-weight:700">Quality drop</button>
+<button class="rk" onClick="{{sBuf}}" style="height:48px;border-radius:12px;font-size:15px;font-weight:700">Buffering</button>
+<button class="rk" onClick="{{sFail}}" style="height:48px;border-radius:12px;font-size:15px;font-weight:700">All links fail</button>
+</div>
+<span style="font-size:15px;line-height:1.5;color:#8A909C;margin-top:6px">Keyboard: click the TV, then use the arrow keys, Enter = OK, Backspace = Back, 0–9, PgUp/PgDn = CH, F = hold OK, H = Home.</span>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#FFB23F","options":["#FFB23F","#FF4F8B","#36D6E7"]},"$preview":{"width":2440,"height":1080}}'>
+const DATA = [["Live Events",1,[[1,"1st T20I · Bangladesh Women's Tour of New Zealand",1,1,1]]],["Bangla",83,[[2,"AK Bangla 24x7",1,1,1],[3,"Amar Bangla",3,1,0],[4,"Ananda TV",3,1,0],[5,"Asian TV",2,1,1],[6,"ATN Bangla",2,1,0],[7,"ATN Bangla UK",1,1,1],[8,"ATV USA",1,1,1],[9,"Ayna TV",1,1,1],[10,"B Prime Bangla",1,1,1],[11,"Bangla Jago",1,1,1],[12,"Bangla Plus",1,1,1],[13,"Bangla TV",2,1,1],[14,"Bangla Vision",1,1,0],[15,"Banglar Kontho 24",1,1,1]]],["Bangla News",16,[[85,"ATN News",1,1,0],[86,"BBC Bangla",1,1,0],[87,"BTV News",1,1,1],[88,"BTV News HD",1,1,1],[89,"Channel 24 News",1,1,1],[90,"City News 24/7",1,1,1],[91,"DBC News",2,1,0],[92,"Ekattor TV",2,1,1],[93,"Ekhon TV",2,1,0],[94,"Ekushey TV",2,1,0],[95,"Independent TV",3,1,1],[96,"Jago News 24",2,0,1],[97,"Jamuna TV",3,1,1],[98,"News24",3,1,0],[99,"Somoy News",1,1,1],[100,"Somoy TV",3,1,1]]],["Sports",310,[[101,"2TV Sport",1,0,1],[102,"5Gold",1,0,0],[103,"5Live",1,0,0],[104,"5Max",1,0,0],[105,"5Plus",1,0,0],[106,"5Sport 4K",2,0,0],[107,"5Stars",1,0,0],[108,"A Spor",2,1,0],[109,"A Sports",1,1,1],[110,"ABC Sport in 90 Seconds",1,1,0],[111,"ACC Digital Network",1,1,0],[112,"ACE TV Sports",1,1,0],[113,"ACI Sport TV",1,0,1],[114,"ACL Cornhole TV",1,1,0]]],["Indian Bangla",38,[[411,"ABP Ananda",4,1,0],[412,"AKD Calcutta News",1,1,1],[413,"Ananda Barta",1,1,1],[414,"Assam Talks",2,1,0],[415,"Biswa Bangla 24",1,1,0],[416,"Calcutta News",2,1,0],[417,"Colors Bangla",1,1,0],[418,"Colors Bangla HD",2,1,1],[419,"DD Bangla",5,1,0],[420,"Enterr10 Bangla",4,1,0],[421,"Jalsha Bangla BD",1,0,1],[422,"Jalsha Movies",2,1,1],[423,"Jalsha Movies HD",1,0,1],[424,"Kolkata TV",5,1,0]]],["Hindi",189,[[449,"& Pictures SD",1,1,1],[450,"&TV",1,1,0],[451,"9X Jhakaas",2,1,0],[452,"Aadinath TV",1,1,0],[453,"Aagaaz Times",1,1,1],[454,"Aap Ki Adalat",1,1,0],[455,"And Picture",1,1,1],[456,"And TV",1,1,1],[457,"Angel TV",1,1,0],[458,"Anjan TV",3,1,0],[459,"Anmol TV",1,1,1],[460,"Apna Punjab TV (India)",1,0,1],[461,"Asianet",2,1,1],[462,"Ayush TV",1,0,1]]],["English",274,[[638,"1Mus",1,0,1],[639,"360TuneBox",1,0,1],[640,"Aakaash Aath",3,1,0],[641,"ADN TV+",1,1,0],[642,"Adventure Earth",1,1,0],[643,"Afrobeats",1,1,0],[644,"AKC TV",1,1,0],[645,"Alright! TV",1,1,0],[646,"AMC Presents",1,1,0],[647,"AMC Thrillers",1,1,0],[648,"America TeVé",1,1,0],[649,"America's Got Talent",1,1,0],[650,"American Idol",1,1,0],[651,"Amrita TV",3,1,0]]],["Movies",135,[[912,"24 Hour Free Movies",1,1,0],[913,"247 Box TV",1,0,0],[914,"4 Film",1,1,0],[915,"Ace TV",1,1,1],[916,"Action Hollywood Movies",3,1,0],[917,"Afra Film",1,1,0],[918,"Alankar TV",1,1,0],[919,"All Time Movies",2,1,0],[920,"American Horrors",1,1,1],[921,"AMG TV",2,1,1],[922,"Anmol Cinema",1,1,1],[923,"Anmol Cinema 2",1,1,1],[924,"Antarjal",1,1,0],[925,"Artflix Movie Classics",1,1,0]]],["News",350,[[1047,"10 TV",2,1,1],[1048,"100% News",1,1,1],[1049,"13 Siam Thai",1,1,0],[1050,"24 Horas (Chile)",1,0,1],[1051,"4TV News",1,1,0],[1052,"6 TV Telugu",1,1,1],[1053,"9 Plus News",1,0,1],[1054,"99TV",1,1,0],[1055,"A Haber",1,1,0],[1056,"A Para",1,1,0],[1057,"A2 CNN",1,1,0],[1058,"Aaj Ki Khabar",3,1,0],[1059,"Aaj Tak",2,1,0],[1060,"Aaj Tak HD",2,1,1]]],["Kids",168,[[1397,"30A Ridiculous TV",1,0,0],[1398,"3ABN Kids",4,1,1],[1399,"Afarin TV",1,0,1],[1400,"All Babies Channel",1,1,0],[1401,"AMC Anime",1,1,0],[1402,"Animal Planet",2,1,0],[1403,"Animal Planet HD",1,1,1],[1404,"Anime x HIDIVE",1,1,0],[1405,"Aqlvoy",1,1,1],[1406,"Avatar (Germany)",1,1,0],[1407,"Avatar (Sweden)",1,1,0],[1408,"Baby Shark TV",3,1,0],[1409,"Baby Shark TV (Pinkfong)",1,1,0],[1410,"BabyFirst",1,1,0]]],["Documentary",103,[[1565,"13 Cultura",1,1,0],[1566,"60 Days In (A&E)",1,1,0],[1567,"Alone",1,1,0],[1568,"Archivos Forenses",1,1,0],[1569,"Asharq Discovery",1,1,0],[1570,"Asharq Documentary",1,1,0],[1571,"Astroscience",1,0,0],[1572,"Atlas",1,1,1],[1573,"Autentic Adventure Earth",1,1,0],[1574,"Autentic History",2,1,0],[1575,"Autentic Travel",1,1,0],[1576,"AWE Encore",1,1,0],[1577,"AWE International",1,1,0],[1578,"Ax Men",1,1,0]]],["Music",176,[[1668,"13 Festival",1,0,0],[1669,"2TV",1,1,0],[1670,"30A Music",1,1,1],[1671,"3ABN Praise Him Music Network",1,1,0],[1672,"4 Fun TV",1,0,0],[1673,"4 Kurd",1,1,0],[1674,"4 Music",1,1,0],[1675,"4U Family",1,0,0],[1676,"7 Gold",1,0,0],[1677,"7S Music",3,1,0],[1678,"7X Punjabi",1,1,0],[1679,"8XM",1,0,0],[1680,"9X Jalwa",5,1,0],[1681,"9X Tashan",5,1,0]]],["Religious",108,[[1844,"Aastha",1,1,0],[1845,"Aastha Bhajan",1,1,0],[1846,"Aastha Gujarati",1,1,0],[1847,"Aastha HD",1,0,1],[1848,"Aastha International",1,1,0],[1849,"Aastha Kannada",1,1,0],[1850,"Aastha Prime 1",1,1,0],[1851,"Aastha Tamil",1,1,0],[1852,"Aastha Telugu",1,1,0],[1853,"Ahlulbayt TV",1,0,1],[1854,"AL EKHBARIA",1,1,0],[1855,"Al Qamar",1,1,0],[1856,"Al Quran Al Kareem TV",1,1,0],[1857,"Al Sunnah Al Nabawiyah",1,1,1]]],["Radio",15,[[1952,"ACE Country Radio KPVM-LD",1,1,0],[1953,"ON FM",1,0,0],[1954,"Radio Agricultura (Chile)",1,0,0],[1955,"Radio Bangla Net",1,1,0],[1956,"Radio BBC",1,1,0],[1957,"Radio Bruno TV",1,1,0],[1958,"Radio Italia TV",1,1,0],[1959,"Radio Karolina TV",1,0,0],[1960,"Radio Lola",1,0,1],[1961,"Radio SWH TV",1,1,0],[1962,"Relaks Radio",1,1,0],[1963,"Saudia Radio",1,1,1],[1964,"Sharjah Radio Quran",1,1,0],[1965,"Spice FM",1,1,0]]],["Others",92,[[1967,"4seven",1,1,0],[1968,"Al Sharqiya Min Kabla",1,1,0],[1969,"Al-Zahra TV Turkic",1,1,0],[1970,"Amc",1,1,0],[1971,"Arirang Korea",1,1,1],[1972,"AVT Khyber",1,1,0],[1973,"Bollywood HD Russia",1,1,1],[1974,"C Malayalam TV",1,1,1],[1975,"CGNTV Chinese",1,1,0],[1976,"CGNTV Japan",1,1,0],[1977,"Channel 4",1,1,0],[1978,"Channels",1,1,0],[1979,"Cine Canal",1,1,0],[1980,"Colors Gujarati",1,1,0]]]];
+const GR = ['linear-gradient(160deg,#3B5BA8,#22356B)','linear-gradient(160deg,#B0543A,#6E2B1C)','linear-gradient(160deg,#2F8A73,#18493D)','linear-gradient(160deg,#7A4FB0,#432A66)','linear-gradient(160deg,#A8823B,#5E4520)','linear-gradient(160deg,#B03F6A,#62213A)','linear-gradient(160deg,#3D8AA8,#1F4A5C)','linear-gradient(160deg,#5E6B85,#323A4A)'];
+const SCENES = {
+  news:{bg:'linear-gradient(180deg,#123A6E 0%,#2D6FB8 34%,#62B0EA 60%,#E6C69C 60.5%,#B9784A 82%,#5E361F 100%)',panel:'rgba(255,255,255,0.5)',fig:'#1F2A3D',desk:'linear-gradient(180deg,#4A2C18,#2E1A0E)'},
+  sports:{bg:'linear-gradient(180deg,#0B1630 0%,#1C3A6B 28%,#2E7D3A 29%,#3E9A48 62%,#2C7A35 100%)',panel:'rgba(255,248,220,0.85)',fig:'transparent',desk:'linear-gradient(180deg,#C9B27A,#A8915A)'},
+  cinema:{bg:'linear-gradient(180deg,#2A1A12 0%,#7A3E1E 40%,#D9883E 62%,#3A2216 100%)',panel:'rgba(255,214,160,0.35)',fig:'#24150D',desk:'linear-gradient(180deg,#3A2216,#1E110A)'},
+  kids:{bg:'linear-gradient(180deg,#5CC8F2 0%,#9BE0F7 50%,#7BD96B 51%,#4DB34A 100%)',panel:'rgba(255,255,255,0.8)',fig:'#F2A33A',desk:'linear-gradient(180deg,#E86A5A,#C04A3C)'},
+  music:{bg:'linear-gradient(180deg,#1A0B2E 0%,#5B1E7A 45%,#D24A9A 70%,#2A0E3A 100%)',panel:'rgba(255,190,240,0.45)',fig:'#1A0B2E',desk:'linear-gradient(180deg,#2A0E3A,#140620)'},
+  faith:{bg:'linear-gradient(180deg,#0E2A2E 0%,#1E5A5A 45%,#C9A24A 70%,#3A2A12 100%)',panel:'rgba(255,236,190,0.4)',fig:'#132A2C',desk:'linear-gradient(180deg,#3A2A12,#1E150A)'},
+  studio:{bg:'linear-gradient(180deg,#3A1E4A 0%,#B0507A 40%,#F0B27A 62%,#5A2E2E 100%)',panel:'rgba(255,230,210,0.5)',fig:'#2A1530',desk:'linear-gradient(180deg,#5A2E2E,#301818)'}
+};
+const SCENE_OF = {'Live Events':'sports','Sports':'sports','Bangla News':'news','News':'news','Indian Bangla':'studio','Bangla':'studio','Hindi':'studio','English':'cinema','Movies':'cinema','Documentary':'cinema','Kids':'kids','Music':'music','Religious':'faith','Others':'studio','Radio':'studio'};
+const hash = s => { let x = 0; for (const ch of s) x = (x * 31 + ch.charCodeAt(0)) >>> 0; return x; };
+const initials = s => s.replace(/[^A-Za-z0-9 ]/g,' ').split(/\s+/).filter(Boolean).slice(0,2).map(w => w[0]).join('').toUpperCase() || '#';
+const mk = a => a ? ({ n:a[0], name:a[1], links:a[2], smooth:!!a[3], hd:!!a[4], ini:initials(a[1]), grad:GR[hash(a[1]) % GR.length] }) : null;
+const ch = (c,i) => mk(DATA[c][2][i]);
+const find = n => { for (let c = 0; c < DATA.length; c++) { const i = DATA[c][2].findIndex(a => a[0] === n); if (i >= 0) return { cat:c, idx:i }; } return null; };
+const ASPECTS = ['Fit','Fill','Zoom'];
+
+class Component extends DCLogic {
+  constructor(p) {
+    super(p); this.t = {};
+    this.state = { screen:'player', cat:2, idx:12, banner:true, panel:null, swFocus:'list', swCat:2, swIdx:12, infoIdx:0, zap:null, zapTick:0, num:'', exitHint:false, buffering:false, toast:null, error:false, errFocus:0, linkNo:1, signal:'smooth', quality:0, aspect:0, adv:false, dropped:false, favs:[97,3,109,1402,1955], recent:[97,95,4,1059,1398,1952], hr:0, hc:0 };
+  }
+  componentDidMount() { this.armBanner(); }
+  componentWillUnmount() { Object.values(this.t).forEach(clearTimeout); }
+  timer(k, ms, fn) { clearTimeout(this.t[k]); this.t[k] = setTimeout(fn, ms); }
+  armBanner() { this.timer('banner', 4000, () => this.setState({ banner:false })); }
+  showToast(msg) { this.setState({ toast:msg }); this.timer('toast', 3000, () => this.setState({ toast:null })); }
+  qualities(c) { return ['Auto (recommended)','Data saver','Best quality'].concat(c && c.hd ? ['1080p','720p','480p'] : ['480p','360p']); }
+  tune(cat, idx) {
+    const c = ch(cat, idx);
+    clearTimeout(this.t.zap); clearTimeout(this.t.weak);
+    this.setState(s => ({ cat, idx, zap:null, panel:null, banner:false, buffering:true, error:false, linkNo:1, signal:c.smooth ? 'smooth' : 'ok', dropped:false, screen:'player', exitHint:false, num:'', quality: s.quality > 2 ? 0 : s.quality, recent:[c.n, ...s.recent.filter(x => x !== c.n)].slice(0, 8) }));
+    this.timer('buf', 700, () => {
+      this.setState({ buffering:false, banner:true }); this.armBanner();
+      if (!c.smooth) this.timer('weak', 2200, () => { this.setState({ signal:'weak', dropped:true }); this.showToast('Lower quality to keep playing'); });
+    });
+  }
+  zap(d) {
+    const s = this.state; const len = DATA[s.cat][2].length;
+    const p = ((s.zap != null ? s.zap : s.idx) + d + len) % len;
+    this.setState({ zap:p, zapTick:s.zapTick + 1, banner:false, panel:null, error:false, exitHint:false });
+    this.timer('zap', 600, () => this.tune(this.state.cat, p));
+  }
+  digit(k) {
+    const num = (this.state.num + k).slice(0, 4);
+    this.setState({ num, banner:false, panel:null });
+    this.timer('num', 1500, () => this.commitNum());
+  }
+  commitNum() {
+    const n = parseInt(this.state.num, 10); clearTimeout(this.t.num);
+    const f = find(n);
+    if (f) return this.tune(f.cat, f.idx);
+    this.setState({ num:'' });
+    this.showToast(n > 2058 ? 'No channel ' + n + '. Channels go up to 2,058' : 'Channel ' + n + ' isn’t in the prototype’s sample');
+  }
+  toggleFav(n) {
+    const id = n ?? ch(this.state.cat, this.state.idx).n;
+    const has = this.state.favs.includes(id);
+    this.setState(s => ({ favs: has ? s.favs.filter(x => x !== id) : [...s.favs, id] }));
+    this.showToast(has ? 'Removed from Favorites' : 'Added to Favorites');
+  }
+  openSw() { const s = this.state; this.setState({ panel:'switch', swFocus:'list', swCat:s.cat, swIdx:s.idx, banner:false, exitHint:false }); }
+  homeRows() {
+    const s = this.state;
+    const look = n => { const f = find(n); return f ? { ...f, c: ch(f.cat, f.idx) } : null; };
+    const rows = [];
+    const fav = s.favs.map(look).filter(Boolean); if (fav.length) rows.push({ title:'Favorites', items:fav });
+    rows.push({ title:'Recently watched', items:s.recent.map(look).filter(Boolean) });
+    rows.push({ title:'Bangla News', items:DATA[2][2].map((a, i) => ({ cat:2, idx:i, c:mk(a) })) });
+    rows.push({ title:'Sports', items:DATA[3][2].map((a, i) => ({ cat:3, idx:i, c:mk(a) })) });
+    return rows;
+  }
+  infoList() {
+    const s = this.state; const c = ch(s.cat, s.idx); const items = [];
+    for (let i = 1; i <= c.links; i++) items.push({ kind:'link', i });
+    items.push({ kind:'quality' }, { kind:'aspect' }, { kind:'fav' }, { kind:'adv' });
+    return items;
+  }
+  press(k) {
+    const s = this.state;
+    if (k === 'home') { clearTimeout(this.t.zap); return this.setState({ screen:'home', panel:null, banner:false, zap:null, num:'', error:false, exitHint:false, hr:0, hc:0 }); }
+    if (s.screen === 'home') return this.homeKey(k);
+    if (/^\d$/.test(k)) return this.digit(k);
+    if (s.num) { if (k === 'ok') this.commitNum(); else if (k === 'back') { clearTimeout(this.t.num); this.setState({ num:'' }); } return; }
+    if (s.error) {
+      if (k === 'left' || k === 'right') return this.setState({ errFocus: 1 - s.errFocus });
+      if (k === 'ok') return s.errFocus === 0 ? this.tune(s.cat, s.idx) : this.tune(s.cat, (s.idx + 1) % DATA[s.cat][2].length);
+      if (k === 'up' || k === 'chdown') return this.zap(-1);
+      if (k === 'down' || k === 'chup') return this.zap(1);
+      if (k === 'back') return this.setState({ error:false, screen:'home', hr:0, hc:0 });
+      return;
+    }
+    if (s.zap != null && k === 'ok') return this.tune(s.cat, s.zap);
+    if (s.panel === 'switch') return this.swKey(k);
+    if (s.panel === 'info') return this.infoKey(k);
+    switch (k) {
+      case 'up': case 'chdown': return this.zap(-1);
+      case 'down': case 'chup': return this.zap(1);
+      case 'left': return this.openSw();
+      case 'right': return this.setState({ panel:'info', infoIdx:0, banner:false, exitHint:false });
+      case 'ok': if (s.buffering) return; if (s.banner) return this.openSw(); this.setState({ banner:true, exitHint:false }); return this.armBanner();
+      case 'hold': return this.toggleFav();
+      case 'back':
+        if (s.banner) return this.setState({ banner:false });
+        if (s.exitHint) { clearTimeout(this.t.exit); return this.setState({ exitHint:false, screen:'home', hr:0, hc:0 }); }
+        this.setState({ exitHint:true }); return this.timer('exit', 2500, () => this.setState({ exitHint:false }));
+    }
+  }
+  swKey(k) {
+    const s = this.state;
+    if (k === 'back') return this.setState({ panel:null });
+    if (s.swFocus === 'list') {
+      const len = DATA[s.swCat][2].length;
+      if (k === 'up') return this.setState({ swIdx:(s.swIdx - 1 + len) % len });
+      if (k === 'down') return this.setState({ swIdx:(s.swIdx + 1) % len });
+      if (k === 'left') return this.setState({ swFocus:'cats' });
+      if (k === 'ok') return this.tune(s.swCat, s.swIdx);
+      if (k === 'hold') return this.toggleFav(DATA[s.swCat][2][s.swIdx][0]);
+      if (k === 'right') return this.setState({ panel:null });
+    } else {
+      const L = DATA.length;
+      const go = c => this.setState({ swCat:c, swIdx: c === s.cat ? s.idx : 0 });
+      if (k === 'up') return go((s.swCat - 1 + L) % L);
+      if (k === 'down') return go((s.swCat + 1) % L);
+      if (k === 'right' || k === 'ok') return this.setState({ swFocus:'list' });
+    }
+  }
+  infoKey(k) {
+    const s = this.state; const items = this.infoList(); const it = items[s.infoIdx]; const c = ch(s.cat, s.idx);
+    if (k === 'back') return this.setState({ panel:null });
+    if (k === 'up') return this.setState({ infoIdx:Math.max(0, s.infoIdx - 1) });
+    if (k === 'down') return this.setState({ infoIdx:Math.min(items.length - 1, s.infoIdx + 1) });
+    const step = k === 'left' ? -1 : 1;
+    if (k === 'ok' || k === 'left' || k === 'right') {
+      if (it.kind === 'quality') { const q = this.qualities(c); this.setState({ quality:(s.quality + step + q.length) % q.length, dropped:false }); return; }
+      if (it.kind === 'aspect') return this.setState({ aspect:(s.aspect + step + 3) % 3 });
+      if (k !== 'ok') return;
+      if (it.kind === 'link') {
+        if (it.i === s.linkNo) return this.showToast('Already using link ' + it.i);
+        this.setState({ linkNo:it.i, buffering:true, signal: it.i === 1 ? 'smooth' : 'ok' });
+        return this.timer('buf', 700, () => { this.setState({ buffering:false }); this.showToast('Switched to link ' + it.i); });
+      }
+      if (it.kind === 'fav') return this.toggleFav();
+      if (it.kind === 'adv') return this.setState({ adv:!s.adv });
+    }
+  }
+  homeKey(k) {
+    const s = this.state; const rows = this.homeRows();
+    const len = r => r === 0 ? 2 : rows[r - 1].items.length;
+    if (k === 'up') { const r = Math.max(0, s.hr - 1); return this.setState({ hr:r, hc:Math.min(s.hc, len(r) - 1) }); }
+    if (k === 'down') { const r = Math.min(rows.length, s.hr + 1); return this.setState({ hr:r, hc:Math.min(s.hc, len(r) - 1) }); }
+    if (k === 'left') return this.setState({ hc:Math.max(0, s.hc - 1) });
+    if (k === 'right') return this.setState({ hc:Math.min(len(s.hr) - 1, s.hc + 1) });
+    if (k === 'ok') {
+      if (s.hr === 0) { this.tune(s.cat, s.idx); if (s.hc === 1) this.timer('sw', 750, () => this.openSw()); return; }
+      const it = rows[s.hr - 1].items[s.hc]; return this.tune(it.cat, it.idx);
+    }
+    if (k === 'hold' && s.hr > 0) return this.toggleFav(rows[s.hr - 1].items[s.hc].c.n);
+    if (k === 'back') return this.showToast('You’re on Home. Back again closes the app.');
+  }
+  renderVals() {
+    const s = this.state;
+    const accent = this.props.accent ?? '#FFB23F';
+    const ON = { '#ffb23f':'#1B1204', '#ff4f8b':'#22050F', '#36d6e7':'#03191C' };
+    const onAccent = ON[String(accent).toLowerCase()] ?? '#111111';
+    const hx = String(accent).replace('#',''); const rgb = [0,2,4].map(i => parseInt(hx.slice(i,i+2),16)).join(',');
+    const tint = 'rgba(' + rgb + ',0.12)';
+    const K = k => () => this.press(k);
+    const catName = DATA[s.cat][0]; const len = DATA[s.cat][2].length;
+    const cur = ch(s.cat, s.idx);
+    const prev = ch(s.cat, (s.idx - 1 + len) % len), next = ch(s.cat, (s.idx + 1) % len);
+    const isRadio = catName === 'Radio';
+    const scn = SCENES[SCENE_OF[catName]] || SCENES.studio; const shift = (hash(cur.name) % 3) * 90;
+    const sc = { ...scn, wallX:(1040 - shift) + 'px', figX:(1420 - shift) + 'px', bodyX:(1310 - shift) + 'px' };
+    const quals = this.qualities(cur); const qName = quals[s.quality % quals.length];
+    let res = cur.hd ? '720p HD' : '480p SD';
+    if (qName === 'Data saver' || s.dropped) res = '480p SD';
+    else if (qName === 'Best quality' && cur.hd) res = '1080p FHD';
+    else if (/^\d+p$/.test(qName)) res = qName + (parseInt(qName) >= 1080 ? ' FHD' : parseInt(qName) >= 720 ? ' HD' : ' SD');
+    const dim = '#3A404D';
+    const SIG = { smooth:{ b1:'#5BE49B', b2:'#5BE49B', b3:'#5BE49B', label:'Smooth' }, ok:{ b1:'#8EC5FF', b2:'#8EC5FF', b3:dim, label:'OK' }, weak:{ b1:'#FF8A70', b2:dim, b3:dim, label:'Weak' } };
+    const sig = SIG[s.signal];
+    const isFav = s.favs.includes(cur.n);
+    // zap
+    const zi = s.zap ?? s.idx;
+    const zCur = ch(s.cat, zi), zPrev = ch(s.cat, (zi - 1 + len) % len), zNext = ch(s.cat, (zi + 1) % len);
+    // switcher
+    const swList = DATA[s.swCat][2]; const start = Math.max(0, Math.min(s.swIdx - 4, swList.length - 9));
+    const swRows = swList.slice(start, start + 9).map((a, j) => {
+      const c = mk(a); const focused = s.swFocus === 'list' && start + j === s.swIdx; const playing = s.swCat === s.cat && start + j === s.idx;
+      return { ...c, focused, playing, slow:!c.smooth, fav:s.favs.includes(c.n), meta:c.links + (c.links > 1 ? ' links' : ' link'),
+        bg: focused ? '#232833' : (playing ? tint : 'transparent'), ring: focused ? '0 0 0 3px ' + accent + ', 0 12px 28px rgba(0,0,0,0.55)' : 'none',
+        tf: focused ? 'scale(1.03)' : 'none', w: focused ? 700 : 600, nameColor: focused ? '#F4F5F7' : '#D5D8DF', numColor: playing ? accent : (focused ? '#F4F5F7' : '#8A909C') };
+    });
+    const swCats = DATA.map((d, i) => {
+      const sel = i === s.swCat; const foc = sel && s.swFocus === 'cats';
+      return { name:d[0], n:d[1], w: sel ? 700 : 500, color: foc ? '#F4F5F7' : (sel ? accent : '#B4B9C4'), dot: sel ? accent : 'transparent', bg: foc ? '#232833' : (sel ? tint : 'transparent'), ring: foc ? '0 0 0 3px ' + accent : 'none' };
+    });
+    const swC = DATA[s.swCat]; const first = swC[2][0][0];
+    const swTitle = swC[0];
+    const swSub = swC[1] + (swC[1] === 1 ? ' channel' : ' channels') + ' · ' + (swC[1] === 1 ? first : first + '–' + (first + swC[1] - 1));
+    const swPos = (s.swIdx + 1) + ' of ' + swC[1];
+    const swHintLR = s.swFocus === 'list' ? '◀ Categories · OK Watch' : '▶ Channels';
+    // info
+    const items = this.infoList();
+    const infoRows = items.map((it, i) => {
+      const f = s.infoIdx === i; let label = '', value = '', valColor = '#B4B9C4', head = '', isLink = false, bars = { b1:dim, b2:dim, b3:dim };
+      if (it.kind === 'link') {
+        isLink = true; if (it.i === 1) head = 'Links';
+        const lv = it.i === 1 ? (cur.smooth ? 'smooth' : 'weak') : (it.i === 2 ? 'ok' : 'weak');
+        const q = it.i === 1 && s.signal !== 'smooth' && s.linkNo === 1 ? s.signal : lv; bars = SIG[q];
+        label = 'Link ' + it.i + ' · ' + SIG[q].label;
+        value = it.i === s.linkNo ? 'In use' : (it.i === 1 ? (cur.hd ? '1080p' : '480p') : it.i === 2 ? '720p' : '480p');
+        if (it.i === s.linkNo) valColor = accent;
+      }
+      if (it.kind === 'quality') { head = 'Picture'; label = 'Quality'; value = qName; valColor = '#F4F5F7'; }
+      if (it.kind === 'aspect') { label = 'Aspect ratio'; value = ASPECTS[s.aspect]; valColor = '#F4F5F7'; }
+      if (it.kind === 'fav') { head = 'Channel'; label = isFav ? 'Remove from Favorites' : 'Add to Favorites'; value = isFav ? '♥' : '♡'; valColor = accent; }
+      if (it.kind === 'adv') { label = 'Advanced info'; value = s.adv ? 'Shown' : 'Hidden'; }
+      return { head, label, value, valColor, isLink, b1:bars.b1, b2:bars.b2, b3:bars.b3,
+        bg: f ? '#232833' : 'transparent', ring: f ? '0 0 0 3px ' + accent + ', 0 12px 28px rgba(0,0,0,0.5)' : 'none', tf: f ? 'scale(1.02)' : 'none', w: f ? 700 : 600, fg: f ? '#F4F5F7' : '#D5D8DF' };
+    });
+    const kb = 600 + (cur.n * 137) % 2600;
+    const advText = 'HLS · ' + res + ' · ' + kb.toLocaleString() + ' kbps\nLink ' + s.linkNo + ' of ' + cur.links + ' · mirror ' + ((cur.n % 4) + 1) + '\nBuffer 4.2 s · dropped frames 0';
+    // number
+    const nf = s.num ? find(parseInt(s.num, 10)) : null;
+    const numPreview = nf ? ch(nf.cat, nf.idx).name : (parseInt(s.num || '0', 10) > 2058 ? 'No such channel' : '…');
+    // error buttons
+    const btn = (label, f) => ({ label, bg: f ? accent : '#20242D', fg: f ? onAccent : '#F4F5F7', tf: f ? 'scale(1.06)' : 'none' });
+    const errBtns = [btn('Try again', s.errFocus === 0), btn('Next channel', s.errFocus === 1)];
+    // home
+    const hs = SCENES[SCENE_OF[catName]] || SCENES.studio;
+    const heroBtns = [btn('▶  Continue watching', s.hr === 0 && s.hc === 0), btn('All channels', s.hr === 0 && s.hc === 1)];
+    const hrows = this.homeRows();
+    const homeRows = hrows.map((r, ri) => {
+      const focRow = s.hr === ri + 1;
+      const st = focRow ? Math.max(0, Math.min(s.hc - 2, r.items.length - 6)) : 0;
+      return { title:r.title, op: s.hr === 0 && ri > 1 ? 0.5 : 1, cards: r.items.slice(st, st + 6).map((it, j) => {
+        const f = focRow && st + j === s.hc;
+        return { ...it.c, slow:!it.c.smooth, tf: f ? 'scale(1.08)' : 'none', ring: f ? '0 0 0 4px #08090C, 0 0 0 7px ' + accent + ', 0 18px 40px rgba(0,0,0,0.7)' : 'none', w: f ? 700 : 600, fg: f ? '#F4F5F7' : '#B4B9C4' };
+      }) };
+    });
+    const visibleRows = s.hr <= 1 ? homeRows.slice(0, 2) : homeRows.slice(s.hr - 2, s.hr);
+    const digits = ['1','2','3','4','5','6','7','8','9','0'].map(d => ({ label:d, press:K(d), col: d === '0' ? '2' : 'auto' }));
+    const viz = Array.from({ length:24 }, (_, i) => ({ d:(0.7 + (i * 7 % 5) * 0.12).toFixed(2) + 's', delay:'-' + ((i * 0.13) % 1).toFixed(2) + 's' }));
+    const onKey = e => {
+      const map = { ArrowUp:'up', ArrowDown:'down', ArrowLeft:'left', ArrowRight:'right', Enter:'ok', Backspace:'back', Escape:'back', PageUp:'chup', PageDown:'chdown', f:'hold', F:'hold', h:'home', H:'home' };
+      const k = map[e.key] || (/^\d$/.test(e.key) ? e.key : null);
+      if (k) { e.preventDefault(); this.press(k); }
+    };
+    return {
+      accent, onAccent, onKey,
+      isHome: s.screen === 'home', isPlayer: s.screen === 'player',
+      cur, curCat:catName, prev, next, sc, hs, isRadio, showScene: !isRadio,
+      buffering: s.buffering, showBanner: s.banner && !s.buffering && !s.panel && s.zap == null && !s.error,
+      res, sig, linkNo: s.linkNo, isFav,
+      showZap: s.zap != null, zCur, zPrev, zNext, zapAnim: s.zapTick % 2 ? 'tickA' : 'tickB',
+      showSw: s.panel === 'switch', swCats, swRows, swTitle, swSub, swPos, swHintLR,
+      showInfo: s.panel === 'info', infoRows, adv: s.adv, advText,
+      aspectTf: s.aspect === 0 ? 'none' : s.aspect === 1 ? 'scale(1.08,1)' : 'scale(1.18)',
+      showNum: !!s.num, num: s.num, numPreview,
+      error: s.error, errBtns, toast: s.toast, exitHint: s.exitHint,
+      heroBtns, homeRows: visibleRows, viz, digits,
+      kUp:K('up'), kDown:K('down'), kLeft:K('left'), kRight:K('right'), kOk:K('ok'), kBack:K('back'), kHome:K('home'), kChUp:K('chup'), kChDown:K('chdown'), kHold:K('hold'),
+      sWeak: () => { const c = ch(s.cat, s.idx); if (s.screen !== 'player') return; if (c.links > s.linkNo) { this.setState({ linkNo:s.linkNo + 1, signal:'ok' }); this.showToast('Weak signal · switched to backup link'); } else { this.setState({ signal:'weak' }); this.showToast('Weak signal · no backup link left'); } },
+      sDrop: () => { if (s.screen !== 'player') return; this.setState({ dropped:true, signal:'weak' }); this.showToast('Lower quality to keep playing'); },
+      sBuf: () => { if (s.screen !== 'player') return; this.setState({ buffering:true }); this.timer('buf', 1600, () => this.setState({ buffering:false })); },
+      sFail: () => { if (s.screen !== 'player') return; clearTimeout(this.t.buf); this.setState({ error:true, errFocus:0, banner:false, panel:null, buffering:false, zap:null }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

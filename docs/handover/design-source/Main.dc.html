@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Design system</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Noto+Sans+Bengali:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#08090C}
+a{color:#B4B9C4}a:hover{color:#F4F5F7}
+.bn{font-family:'Noto Sans Bengali',Manrope,sans-serif}
+.tok{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+</style>
+</helmet>
+<div style="width:1920px;box-sizing:border-box;padding:96px;background:#08090C;color:#F4F5F7;font-family:Manrope,'Noto Sans Bengali',sans-serif;display:flex;flex-direction:column;gap:80px">
+
+<header style="display:flex;justify-content:space-between;align-items:flex-end;gap:48px">
+<div style="display:flex;flex-direction:column;gap:16px;max-width:1100px">
+<div style="font-size:22px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:{{accent}}">Design system · v0.1 · for approval</div>
+<h1 style="margin:0;font-size:72px;line-height:1.05;font-weight:800;letter-spacing:-0.02em">Cinematic dark, one warm accent, zero blur.</h1>
+<p style="margin:0;font-size:26px;line-height:1.5;color:#B4B9C4">Every token maps 1:1 to a Compose theme value. TV frames are drawn at 1920×1080 px, which Compose for TV renders as 960×540 dp, so <b style="color:#F4F5F7">TV px = dp × 2</b>. Depth comes from surface steps, one hairline highlight and a single shadow on the focused item. No layer depends on RenderEffect.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;align-items:flex-end;font-size:22px;color:#8A909C">
+<span class="tok">LtvTheme { colors, type, shapes, spacing, motion, focus }</span>
+<span>Kotlin · Compose · tv-material3 · Material 3 · Media3</span>
+</div>
+</header>
+
+<section style="display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;align-items:baseline;gap:24px"><h2 style="margin:0;font-size:40px;font-weight:700">Accent: pick one</h2><span style="font-size:24px;color:#8A909C">Click a card to preview it on this sheet. The Tweaks panel switches it on every board. Used only for focus rings, LIVE tags and active states.</span></div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px">
+<sc-for list="{{accents}}" as="a" hint-placeholder-count="3">
+<button onClick="{{a.pick}}" style="all:unset;cursor:pointer;display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:#111318;box-shadow:{{a.ring}}">
+<div style="height:150px;background:{{a.hex}};display:flex;align-items:flex-end;justify-content:space-between;padding:24px 28px;box-sizing:border-box">
+<span style="font-size:28px;font-weight:800;color:{{a.on}}">LIVE</span>
+<span class="tok" style="font-size:22px;color:{{a.on}}">{{a.hex}}</span>
+</div>
+<div style="padding:24px 28px;display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:30px;font-weight:700">{{a.name}}</span><span style="font-size:22px;font-weight:700;color:{{a.hex}}">{{a.tag}}</span></div>
+<span style="font-size:22px;line-height:1.45;color:#B4B9C4">{{a.why}}</span>
+</div>
+</button>
+</sc-for>
+</div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;align-items:baseline;gap:24px"><h2 style="margin:0;font-size:40px;font-weight:700">Colour tokens</h2><span style="font-size:24px;color:#8A909C">Name · hex · Compose role. Text pairs meet WCAG AA on every surface listed.</span></div>
+<div style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px">
+<sc-for list="{{colors}}" as="c" hint-placeholder-count="18">
+<div style="display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:#111318;border:1px solid #232733">
+<div style="height:96px;background:{{c.fill}};border-bottom:1px solid #232733"></div>
+<div style="padding:16px 18px;display:flex;flex-direction:column;gap:4px">
+<span class="tok" style="font-size:20px;font-weight:600;color:#F4F5F7">{{c.name}}</span>
+<span class="tok" style="font-size:18px;color:#8A909C">{{c.hex}}</span>
+<span style="font-size:18px;color:#B4B9C4">{{c.role}}</span>
+</div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;align-items:baseline;gap:24px"><h2 style="margin:0;font-size:40px;font-weight:700">Type scale</h2><span style="font-size:24px;color:#8A909C">Manrope (Latin) + Noto Sans Bengali, both bundled as font resources. Bangla lines get +15% line height for matras; weight capped at 600.</span></div>
+<div style="display:flex;flex-direction:column;border-radius:20px;overflow:hidden;border:1px solid #232733">
+<div style="display:grid;grid-template-columns:260px 200px 160px minmax(0,1fr);gap:24px;padding:16px 28px;background:#111318;font-size:20px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#8A909C"><span>Token</span><span>TV px / sp</span><span>Phone sp</span><span>Sample: Latin · বাংলা</span></div>
+<sc-for list="{{types}}" as="t" hint-placeholder-count="7">
+<div style="display:grid;grid-template-columns:260px 200px 160px minmax(0,1fr);gap:24px;padding:22px 28px;border-top:1px solid #1C1F27;align-items:center">
+<span class="tok" style="font-size:22px;color:#F4F5F7">{{t.name}}</span>
+<span class="tok" style="font-size:22px;color:#B4B9C4">{{t.tv}}</span>
+<span class="tok" style="font-size:22px;color:#B4B9C4">{{t.ph}}</span>
+<div style="display:flex;gap:40px;align-items:baseline;white-space:nowrap;overflow:hidden">
+<span style="font-size:{{t.px}};font-weight:{{t.w}};letter-spacing:{{t.ls}};line-height:1.2">{{t.latin}}</span>
+<span class="bn" style="font-size:{{t.px}};font-weight:{{t.bw}};line-height:1.38;color:#B4B9C4">{{t.bangla}}</span>
+</div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px">
+<div style="display:flex;flex-direction:column;gap:28px">
+<h2 style="margin:0;font-size:40px;font-weight:700">Spacing &amp; shape</h2>
+<div style="display:flex;flex-direction:column;gap:14px">
+<sc-for list="{{spaces}}" as="s" hint-placeholder-count="8">
+<div style="display:flex;align-items:center;gap:20px">
+<span class="tok" style="width:200px;font-size:22px;color:#F4F5F7">{{s.name}}</span>
+<span class="tok" style="width:120px;font-size:22px;color:#8A909C">{{s.v}}</span>
+<div style="height:20px;width:{{s.w}};background:#2A2F3A;border-radius:4px"></div>
+<span style="font-size:20px;color:#8A909C">{{s.use}}</span>
+</div>
+</sc-for>
+</div>
+<div style="display:flex;gap:24px;margin-top:8px">
+<sc-for list="{{radii}}" as="r" hint-placeholder-count="5">
+<div style="display:flex;flex-direction:column;gap:10px;align-items:center">
+<div style="width:120px;height:84px;background:#181B22;border:2px solid #3A404D;border-radius:{{r.px}}"></div>
+<span class="tok" style="font-size:20px">{{r.name}}</span>
+<span class="tok" style="font-size:18px;color:#8A909C">{{r.v}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:28px">
+<h2 style="margin:0;font-size:40px;font-weight:700">Glass without blur</h2>
+<div style="position:relative;height:420px;border-radius:24px;overflow:hidden;background:linear-gradient(180deg,#2C78C9 0%,#5DB2EE 45%,#F2D2A6 46%,#C9874F 100%)">
+<div style="position:absolute;left:52%;top:40px;width:180px;height:150px;background:rgba(255,255,255,0.55);border-radius:6px"></div>
+<div style="position:absolute;left:74%;top:70px;width:130px;height:120px;background:rgba(255,255,255,0.4);border-radius:6px"></div>
+<div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,9,12,0.88) 0%,rgba(8,9,12,0.6) 48%,rgba(8,9,12,0) 78%)"></div>
+<div style="position:absolute;left:32px;top:32px;bottom:32px;width:440px;border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,0.06) 0%,rgba(255,255,255,0) 38%),rgba(12,13,17,0.90);border:1px solid rgba(255,255,255,0.09);padding:28px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px">
+<span style="font-size:22px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#8A909C">glass.panel</span>
+<span style="font-size:30px;font-weight:700">Readable over any frame</span>
+<span style="font-size:22px;line-height:1.5;color:#B4B9C4">Fill: surface.scrim 90% + a 6% white highlight fading out by 38% height. 1 px border 9% white. A video-edge scrim sits behind the panel. Text contrast here is 13:1.</span>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;font-size:21px;line-height:1.5;color:#B4B9C4">
+<div><b style="color:#F4F5F7">Default (all devices).</b> Brush.verticalGradient highlight over Color(0xE60C0D11), Modifier.border(1.dp, White.copy(.09f)). Costs one draw pass.</div>
+<div><b style="color:#F4F5F7">Optional, API 31+ only.</b> Modifier.blur / RenderEffect 24 dp behind the panel; the fill drops to 72%. Off when Data saver is on or RAM is under 3 GB.</div>
+</div>
+</div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;align-items:baseline;gap:24px"><h2 style="margin:0;font-size:40px;font-weight:700">TV focus language</h2><span style="font-size:24px;color:#8A909C">Readable from 3 m: scale up, a dark gap ring then a 3 px accent ring (it shows against any logo colour), and one soft shadow. Neighbours don't change.</span></div>
+<div style="display:flex;gap:48px;align-items:flex-start;padding:48px 40px;background:#0D0F13;border-radius:24px;border:1px solid #1C1F27">
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<span style="font-size:20px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#8A909C">Channel card</span>
+<div style="display:flex;gap:36px;align-items:flex-start">
+<div style="display:flex;flex-direction:column;gap:14px;width:240px">
+<div style="width:240px;height:150px;border-radius:16px;background:linear-gradient(160deg,#3B5BA8,#22356B);display:flex;align-items:center;justify-content:center;font-size:56px;font-weight:800;color:rgba(255,255,255,0.92)">AB</div>
+<span style="font-size:26px;font-weight:600;color:#B4B9C4">Amar Bangla</span>
+<span style="font-size:20px;color:#8A909C">Unfocused</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:14px;width:240px;transform:scale(1.08);transform-origin:top center">
+<div style="width:240px;height:150px;border-radius:16px;background:linear-gradient(160deg,#B0543A,#6E2B1C);display:flex;align-items:center;justify-content:center;font-size:56px;font-weight:800;color:rgba(255,255,255,0.92);box-shadow:0 0 0 4px #08090C,0 0 0 7px {{accent}},0 18px 40px rgba(0,0,0,0.7),0 0 40px {{glow}}">AT</div>
+<span style="font-size:26px;font-weight:700;color:#F4F5F7">Ananda TV</span>
+<span style="font-size:20px;color:{{accent}}">Focused · scale 1.08</span>
+</div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:20px;width:480px">
+<span style="font-size:20px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#8A909C">List row (switcher, settings)</span>
+<div style="display:flex;align-items:center;gap:20px;height:80px;padding:0 20px;border-radius:16px">
+<span class="tok" style="width:56px;font-size:26px;color:#8A909C">94</span><span style="font-size:28px;font-weight:600;color:#B4B9C4">Ekushey TV</span>
+</div>
+<div style="display:flex;align-items:center;gap:20px;height:80px;padding:0 20px;border-radius:16px;background:#232833;transform:scale(1.03);box-shadow:0 0 0 3px {{accent}},0 12px 28px rgba(0,0,0,0.55)">
+<span class="tok" style="width:56px;font-size:26px;color:#F4F5F7">95</span><span style="font-size:28px;font-weight:700;color:#F4F5F7">Independent TV</span>
+</div>
+<span style="font-size:20px;color:#8A909C">Unfocused / focused · scale 1.03 (rows are wide, so 1.08 would overflow)</span>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<span style="font-size:20px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#8A909C">Button</span>
+<div style="display:flex;gap:28px">
+<div style="height:72px;padding:0 36px;border-radius:999px;background:#20242D;display:flex;align-items:center;font-size:26px;font-weight:700;color:#F4F5F7">Try again</div>
+<div style="height:72px;padding:0 36px;border-radius:999px;background:{{accent}};display:flex;align-items:center;font-size:26px;font-weight:800;color:{{onAccent}};transform:scale(1.06);box-shadow:0 12px 28px rgba(0,0,0,0.55)">Next channel</div>
+</div>
+<span style="font-size:20px;color:#8A909C">Unfocused / focused: fills with accent</span>
+<span style="font-size:20px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#8A909C;margin-top:20px">Category rail item</span>
+<div style="display:flex;gap:20px;align-items:center">
+<div style="height:60px;padding:0 24px;border-radius:12px;display:flex;align-items:center;font-size:26px;font-weight:600;color:#B4B9C4">Hindi</div>
+<div style="height:60px;padding:0 24px;border-radius:12px;display:flex;align-items:center;gap:12px;font-size:26px;font-weight:700;color:{{accent}}"><span style="width:8px;height:8px;border-radius:4px;background:{{accent}}"></span>Bangla News</div>
+<div style="height:60px;padding:0 24px;border-radius:12px;display:flex;align-items:center;font-size:26px;font-weight:700;color:#F4F5F7;background:#232833;box-shadow:0 0 0 3px {{accent}}">Sports</div>
+</div>
+<span style="font-size:20px;color:#8A909C">Idle · selected (current) · focused</span>
+</div>
+</div>
+<div style="font-size:21px;line-height:1.5;color:#B4B9C4;max-width:1500px"><b style="color:#F4F5F7">Compose:</b> tv-material3 Card / ClickableSurface with scale = focusedScale 1.08f, border = Border(BorderStroke(3.dp/2, accent), inset = 2.dp, shape), glow = Glow(accent.copy(.35f), 20.dp). Coloured shadows are ignored below Android 9, so the glow falls back to a radial-gradient drawBehind. That fallback is the default on Android 7–8.</div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;align-items:baseline;gap:24px"><h2 style="margin:0;font-size:40px;font-weight:700">Motion</h2><span style="font-size:24px;color:#8A909C">Only alpha and translate/scale on GPU layers (graphicsLayer). No animated backgrounds.</span></div>
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px">
+<sc-for list="{{motion}}" as="m" hint-placeholder-count="8">
+<div style="display:flex;flex-direction:column;gap:8px;padding:22px 24px;border-radius:16px;background:#111318;border:1px solid #1C1F27">
+<span class="tok" style="font-size:21px;color:{{accent}}">{{m.name}}</span>
+<span style="font-size:28px;font-weight:700">{{m.v}}</span>
+<span style="font-size:20px;line-height:1.45;color:#B4B9C4">{{m.use}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#FFB23F","options":["#FFB23F","#FF4F8B","#36D6E7"]},"$preview":{"width":1920,"height":4960}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { pick: null }; }
+  renderVals() {
+    const OPTS = [
+      { hex:'#FFB23F', on:'#1B1204', name:'Marigold', tag:'Recommended', why:'Warm like gada phul garlands at a wedding. Easiest to see from across a room and on both cool news sets and green cricket fields.' },
+      { hex:'#FF4F8B', on:'#22050F', name:'Rickshaw pink', tag:'Bold', why:'Taken from Dhaka rickshaw art. Very lively, but it can clash with red channel logos and breaking-news graphics.' },
+      { hex:'#36D6E7', on:'#03191C', name:'Monsoon cyan', tag:'Cool', why:'Fresh and techy. Calm in a dark room, but it reads less "local" and is harder to spot on blue newsroom video.' }
+    ];
+    const accent = this.state.pick ?? this.props.accent ?? '#FFB23F';
+    const cur = OPTS.find(o => o.hex.toLowerCase() === String(accent).toLowerCase());
+    const onAccent = cur ? cur.on : '#111111';
+    const h = String(accent).replace('#','');
+    const r = parseInt(h.slice(0,2),16), g = parseInt(h.slice(2,4),16), b = parseInt(h.slice(4,6),16);
+    const glow = 'rgba(' + r + ',' + g + ',' + b + ',0.35)';
+    const accents = OPTS.map(o => ({ ...o,
+      ring: o.hex.toLowerCase() === String(accent).toLowerCase() ? '0 0 0 4px #08090C, 0 0 0 7px ' + o.hex : '0 0 0 1px #232733',
+      pick: () => this.setState({ pick: o.hex }) }));
+    const colors = [
+      { name:'bg.base', hex:'#08090C', fill:'#08090C', role:'background' },
+      { name:'surface.1', hex:'#111318', fill:'#111318', role:'surface' },
+      { name:'surface.2', hex:'#181B22', fill:'#181B22', role:'surfaceContainer' },
+      { name:'surface.3', hex:'#20242D', fill:'#20242D', role:'surfaceContainerHigh' },
+      { name:'surface.focus', hex:'#232833', fill:'#232833', role:'focused row fill' },
+      { name:'outline', hex:'#2A2F3A', fill:'#2A2F3A', role:'outlineVariant' },
+      { name:'text.primary', hex:'#F4F5F7', fill:'#F4F5F7', role:'onSurface · 17.9:1' },
+      { name:'text.secondary', hex:'#B4B9C4', fill:'#B4B9C4', role:'onSurfaceVariant · 9.6:1' },
+      { name:'text.tertiary', hex:'#8A909C', fill:'#8A909C', role:'outline text · 5.9:1' },
+      { name:'accent', hex:String(accent).toUpperCase(), fill:accent, role:'primary' },
+      { name:'on.accent', hex:onAccent, fill:onAccent, role:'onPrimary' },
+      { name:'accent.glow', hex:'accent 35%', fill:glow, role:'focus glow' },
+      { name:'signal.smooth', hex:'#5BE49B', fill:'#5BE49B', role:'3 bars · Smooth' },
+      { name:'signal.ok', hex:'#8EC5FF', fill:'#8EC5FF', role:'2 bars · OK' },
+      { name:'signal.weak', hex:'#FF8A70', fill:'#FF8A70', role:'1 bar · Weak' },
+      { name:'scrim.panel', hex:'#0C0D11 · 90%', fill:'rgba(12,13,17,0.9)', role:'glass.panel fill' },
+      { name:'scrim.edge', hex:'#08090C 88→0%', fill:'linear-gradient(90deg,rgba(8,9,12,0.88),rgba(8,9,12,0))', role:'video edge scrim' },
+      { name:'hairline', hex:'#FFFFFF · 9%', fill:'rgba(255,255,255,0.09)', role:'glass border' }
+    ];
+    const types = [
+      { name:'display', tv:'64 / 32sp', ph:'32sp', px:'64px', w:800, bw:700, ls:'-0.02em', latin:'Continue watching', bangla:'দেখা চালিয়ে যান' },
+      { name:'headline', tv:'48 / 24sp', ph:'26sp', px:'48px', w:800, bw:600, ls:'-0.01em', latin:'Independent TV', bangla:'খবর ২৪' },
+      { name:'title.large', tv:'36 / 18sp', ph:'20sp', px:'36px', w:700, bw:600, ls:'0', latin:'Bangla News · 16 channels', bangla:'বাংলা সংবাদ' },
+      { name:'title', tv:'30 / 15sp', ph:'17sp', px:'30px', w:700, bw:600, ls:'0', latin:'Weak signal, switched to backup link', bangla:'ব্যাকআপ লিংক চালু' },
+      { name:'body', tv:'26 / 13sp', ph:'15sp', px:'26px', w:500, bw:500, ls:'0', latin:'Showing channels from 3 hours ago', bangla:'৩ ঘণ্টা আগের তালিকা' },
+      { name:'label', tv:'24 / 12sp', ph:'13sp', px:'24px', w:700, bw:600, ls:'0.04em', latin:'LIVE · HD · Link 1 of 3', bangla:'লাইভ · লিংক ১/৩' },
+      { name:'numeral', tv:'28 / 14sp', ph:'15sp', px:'28px', w:700, bw:600, ls:'0', latin:'085  097  125  2,058', bangla:'৮৫  ৯৭  ১২৫' }
+    ];
+    const spaces = [
+      { name:'space.xs', v:'4 dp', w:'8px', use:'icon ↔ label' },
+      { name:'space.s', v:'8 dp', w:'16px', use:'inside chips, badges' },
+      { name:'space.m', v:'12 dp', w:'24px', use:'card grid gap' },
+      { name:'space.l', v:'16 dp', w:'32px', use:'panel padding' },
+      { name:'space.xl', v:'24 dp', w:'48px', use:'TV overscan safe margin' },
+      { name:'space.2xl', v:'32 dp', w:'64px', use:'between Home rows' },
+      { name:'row.height', v:'40 dp', w:'80px', use:'switcher / settings row' },
+      { name:'card.w', v:'120 dp', w:'240px', use:'TV channel card (16:10)' }
+    ];
+    const radii = [
+      { name:'xs', v:'4 dp', px:'8px' }, { name:'s', v:'6 dp', px:'12px' }, { name:'m', v:'8 dp', px:'16px' }, { name:'l', v:'12 dp', px:'24px' }, { name:'pill', v:'50%', px:'999px' }
+    ];
+    const motion = [
+      { name:'motion.focus', v:'150 ms', use:'Focus scale + ring. FastOutSlowIn (0.4, 0, 0.2, 1).' },
+      { name:'motion.panelIn', v:'220 ms', use:'Switcher / info panel slides 64 dp + fades. Emphasized decel (0.05, 0.7, 0.1, 1).' },
+      { name:'motion.panelOut', v:'160 ms', use:'Panels leave. Emphasized accel (0.3, 0, 0.8, 0.15).' },
+      { name:'motion.banner', v:'200 ms in · 4 s hold', use:'Banner rises 24 dp. Hold resets on any key press.' },
+      { name:'motion.zapTick', v:'90 ms', use:'Each name in the zap ticker slides 100% vertically. Tune 600 ms after the last key press.' },
+      { name:'motion.numberCommit', v:'1.5 s', use:'Number box waits for more digits, then tunes. OK tunes at once.' },
+      { name:'motion.logoFade', v:'180 ms', use:'Logo cross-fades over the monogram tile once it loads (Coil crossfade).' },
+      { name:'motion.toast', v:'200 ms · 3 s', use:'Status pill fades in, stays 3 s, fades out. Never more than one at a time.' }
+    ];
+    return { accent, onAccent, glow, accents, colors, types, spaces, radii, motion };
+  }
+}
+</script>
+</body>
+</html>
