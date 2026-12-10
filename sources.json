@@ -1,34 +1,766 @@
 {
-  "_note": "Playlists to merge. Each is fetched fresh on every build. Add or remove entries freely; 'repo' + 'path' become a raw.githubusercontent.com URL, or give a full 'url' instead.",
+  "_note": "Playlists to merge, fetched fresh on every build. repo+path become a raw.githubusercontent.com URL (or give a full url). \"only\": \"bangla\" keeps just Bangladeshi/Indian Bangla channels from a big mixed list. Entries after the first 29 were found by a wide GitHub search on 2026-12-10 and picked for the extra backup links they add.",
   "sources": [
-    { "repo": "abusaeeidx/Mrgify-BDIX-IPTV", "path": "playlist.m3u" },
-    { "repo": "abusaeeidx/T-Sports-Playlist-Auto-Update", "path": "combine_playlist.m3u" },
-    { "repo": "ashik4u/mrgify-clean", "path": "playlist.m3u" },
-    { "repo": "saeidrahmanbd/BDIX-IPTV", "path": "IPTV-Playlist.m3u" },
-    { "repo": "time2shine/Rokon-IPTV", "path": "playlist.m3u" },
-    { "repo": "tunnabri-ops/BDIX-IPTV", "path": "bdix/playlist.m3u" },
-    { "repo": "tunnabri-ops/bdstreamhub-admin", "path": "channels.m3u" },
-    { "repo": "tunnabri-ops/iptv-bangladesh", "path": "playlist_bangladesh.m3u8" },
-    { "repo": "shakil159951/bdix", "path": "playlist.m3u" },
-    { "repo": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV", "path": "SHAHRIYAR-LIVE-TV-APP.m3u" },
-    { "repo": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV", "path": "SHAHRIYAR-LIVE-TV.m3u" },
-    { "repo": "Mrbotrx/BD-OTT-PLAYLIST", "path": "output/BD-KB-IT.m3u" },
-    { "repo": "Mrbotrx/BD-OTT-PLAYLIST", "path": "kb_go_playlist.m3u8" },
-    { "repo": "Mrbotrx/BD-OTT-PLAYLIST", "path": "india/India_vip.m3u" },
-    { "repo": "Mrbotrx/BDXI_KB", "path": "playlists/BDXI.m3u8" },
-    { "repo": "Mrbotrx/BDXI_KB", "path": "playlists/Bangladesh.m3u8" },
-    { "repo": "Mrbotrx/BDXI_KB", "path": "KBC/KBC_playlist.m3u" },
-    { "repo": "Mrbotrx/VIP-m3u-playlist", "path": "Vip playlists/vip_kbpro.m3u8" },
-    { "repo": "SC-MX02/IPTV-BD", "path": "CustomPlaylist/CustomPlaylist_1.m3u" },
-    { "repo": "safiqsamir0-hash/IPTV-Playlist2", "path": "IPTV-Playlist-clean.m3u" },
-    { "repo": "marufmoinuddin/iptv", "path": "tv.m3u" },
-    { "repo": "marufmoinuddin/iptv", "path": "sportzfy.m3u" },
-    { "repo": "AhasanSheikhBangladeshi/iptv", "path": "BD TV README.m3u" },
-    { "repo": "alltvbd/bd_iptv", "path": "mytv.m3u" },
-    { "repo": "justjibon/NAZ-IPTV", "path": "playlist.m3u" },
-    { "repo": "ayaannm2007/turagnet-bdix-livetv", "path": "turagnet-bdix-livetv.m3u" },
-    { "repo": "rmia41735-commits/BDIX-Live-TV", "path": "Sport_S1.m3u" },
-    { "repo": "ishtee/bangla-iptv", "path": "bangla-iptv-list.m3u" },
-    { "repo": "TariqueRahman/bangladesh-iptv-live-tv", "path": "South_Asian_Live_TV_US.m3u" }
+    {
+      "repo": "abusaeeidx/Mrgify-BDIX-IPTV",
+      "path": "playlist.m3u"
+    },
+    {
+      "repo": "abusaeeidx/T-Sports-Playlist-Auto-Update",
+      "path": "combine_playlist.m3u"
+    },
+    {
+      "repo": "ashik4u/mrgify-clean",
+      "path": "playlist.m3u"
+    },
+    {
+      "repo": "saeidrahmanbd/BDIX-IPTV",
+      "path": "IPTV-Playlist.m3u"
+    },
+    {
+      "repo": "time2shine/Rokon-IPTV",
+      "path": "playlist.m3u"
+    },
+    {
+      "repo": "tunnabri-ops/BDIX-IPTV",
+      "path": "bdix/playlist.m3u"
+    },
+    {
+      "repo": "tunnabri-ops/bdstreamhub-admin",
+      "path": "channels.m3u"
+    },
+    {
+      "repo": "tunnabri-ops/iptv-bangladesh",
+      "path": "playlist_bangladesh.m3u8"
+    },
+    {
+      "repo": "shakil159951/bdix",
+      "path": "playlist.m3u"
+    },
+    {
+      "repo": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV",
+      "path": "SHAHRIYAR-LIVE-TV-APP.m3u"
+    },
+    {
+      "repo": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV",
+      "path": "SHAHRIYAR-LIVE-TV.m3u"
+    },
+    {
+      "repo": "Mrbotrx/BD-OTT-PLAYLIST",
+      "path": "output/BD-KB-IT.m3u"
+    },
+    {
+      "repo": "Mrbotrx/BD-OTT-PLAYLIST",
+      "path": "kb_go_playlist.m3u8"
+    },
+    {
+      "repo": "Mrbotrx/BD-OTT-PLAYLIST",
+      "path": "india/India_vip.m3u"
+    },
+    {
+      "repo": "Mrbotrx/BDXI_KB",
+      "path": "playlists/BDXI.m3u8"
+    },
+    {
+      "repo": "Mrbotrx/BDXI_KB",
+      "path": "playlists/Bangladesh.m3u8"
+    },
+    {
+      "repo": "Mrbotrx/BDXI_KB",
+      "path": "KBC/KBC_playlist.m3u"
+    },
+    {
+      "repo": "Mrbotrx/VIP-m3u-playlist",
+      "path": "Vip playlists/vip_kbpro.m3u8"
+    },
+    {
+      "repo": "SC-MX02/IPTV-BD",
+      "path": "CustomPlaylist/CustomPlaylist_1.m3u"
+    },
+    {
+      "repo": "safiqsamir0-hash/IPTV-Playlist2",
+      "path": "IPTV-Playlist-clean.m3u"
+    },
+    {
+      "repo": "marufmoinuddin/iptv",
+      "path": "tv.m3u"
+    },
+    {
+      "repo": "marufmoinuddin/iptv",
+      "path": "sportzfy.m3u"
+    },
+    {
+      "repo": "AhasanSheikhBangladeshi/iptv",
+      "path": "BD TV README.m3u"
+    },
+    {
+      "repo": "alltvbd/bd_iptv",
+      "path": "mytv.m3u"
+    },
+    {
+      "repo": "justjibon/NAZ-IPTV",
+      "path": "playlist.m3u"
+    },
+    {
+      "repo": "ayaannm2007/turagnet-bdix-livetv",
+      "path": "turagnet-bdix-livetv.m3u"
+    },
+    {
+      "repo": "rmia41735-commits/BDIX-Live-TV",
+      "path": "Sport_S1.m3u"
+    },
+    {
+      "repo": "ishtee/bangla-iptv",
+      "path": "bangla-iptv-list.m3u"
+    },
+    {
+      "repo": "TariqueRahman/bangladesh-iptv-live-tv",
+      "path": "South_Asian_Live_TV_US.m3u"
+    },
+    {
+      "repo": "SC-MX02/IPTV-BD",
+      "path": "all_tv_playlist.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "arif626/26-02-22",
+      "path": "Main/Arif.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "ahan443/FAST-IPTV",
+      "path": "ap2s_playlist.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "Zaman-Topu/Ip-tv-Collection",
+      "path": "FINAL_IPTV_ACTIVE.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "ahan443/FreeHunter",
+      "path": "iptv121.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "freedish2024/personal-project.sr",
+      "path": "JAGOBD.m3u8",
+      "only": "bangla"
+    },
+    {
+      "repo": "ryuzein/Pandawa-Eazy-Tools",
+      "path": "IPTV/bola.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "pk5002/12345",
+      "path": "Pk2 28-12.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "iptvjs/m3u",
+      "path": "BD.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "SudipMHX/jolsha-tv",
+      "path": "app/src/main/assets/sample_playlist.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "iptvmaxmupro/Iptvmaxm3upro",
+      "path": "24_10_26.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "mpshimul/MasterLinkTV",
+      "path": "raw_m3u/BD.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "ahan443/FAST-IPTV",
+      "path": "rft45.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "farhad04/LiveTv-m3u",
+      "path": "KB Live Tv 121 Channel v1.2.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "FCNch/E-Fiber",
+      "path": "tv_fcn.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "freedish2024/personal-project.sr",
+      "path": "All bangla and.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "jahidkex/MY-TV",
+      "path": "combined_playlist.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "farhad04/LiveTv-m3u",
+      "path": "Aynaott.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "Rubayet123/BDLive",
+      "path": "bdix.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "mehedihasandipu31/Mehediiptv",
+      "path": "BD Update Iptv.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "Ferozmolla/iptv-free",
+      "path": "data/playlist.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "Zaman-Topu/Ip-tv-Collection",
+      "path": "FINAL_IPTV_GEO.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "13balvinder/Bs",
+      "path": "TV Network-594.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "myfriendqaz/LiveTVCollector",
+      "path": "LiveTV/Bangladesh/LiveTV.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "srshehab71/SRB-Tv-Zone",
+      "path": "srbtv.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "mehedihasandipu31/Mehediiptv",
+      "path": "Iptv.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "junguler/m3u-radio-music-playlists",
+      "path": "+merged+/b/bangladesh.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "phisher98/Utils",
+      "path": "15APR2024.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "freedish2024/personal-project.sr",
+      "path": "AAAAAA.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "eklins/FDTV",
+      "path": "zz/IPTV20230523 IPTVMedia.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "starottbdofficial/premium",
+      "path": "03_09_26_02_47.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "ahan443/FAST-IPTV",
+      "path": "ecy676.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "FCNch/E-Fiber",
+      "path": "raw.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "FCNch/E-Fiber",
+      "path": "Ebox.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "FCNch/E-Fiber",
+      "path": "Net.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "freedish2024/personal-project.sr",
+      "path": "All ch.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "srshehab71/SRB-Tv-Zone",
+      "path": "srbtv4.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "bugsfreeweb/LiveTVCollector",
+      "path": "BugsfreeStreams/Output/StreamLinks-BD.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "freedish2024/personal-project.sr",
+      "path": "All channel contry bangla.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "Rubayet123/BDLive",
+      "path": "bdix-old.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "bugsfreeweb/LiveTVCollector",
+      "path": "SpecialLinks/BANGLADESH/Unknown/SpecialLinks.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "mehedihasandipu31/Mehediiptv",
+      "path": "FreeIptv.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "sm-monirulislam/SM-IPTV",
+      "path": "mov_iptv_bd.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "sarsx3/tv-api",
+      "path": "community/20-09-26_Link-3.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "badalbd53/Rocket-OTV",
+      "path": "badal.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "mehedihasandipu31/Mehediiptv",
+      "path": "Latestiptv.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "minortigers1-cyber/itcorner",
+      "path": "tv.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "nehalmahamuddev/SM-IPTV-Category-Playlists-Auto-Sync",
+      "path": "output/combined.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "FCNch/E-Fiber",
+      "path": "ssrbtv.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "moajzim47/moajzimofficials",
+      "path": "It's-Unique-Hex-Customer-MoAj-STREAMZ-PLAY.M3U",
+      "only": "bangla"
+    },
+    {
+      "repo": "zaeboba/portable_config",
+      "path": "iptv/Bengali.ben.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "FCNch/Enet-Fiber",
+      "path": "masic.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "kilirushi/iptv",
+      "path": "in.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "RhqAB/TV",
+      "path": "Home.m3u8",
+      "only": "bangla"
+    },
+    {
+      "repo": "freedish2024/personal-project.sr",
+      "path": "Mix.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "FCNch/E-Fiber",
+      "path": "tv.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "FCNch/E-Fiber",
+      "path": "tvch.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "FCNch/E-Fiber",
+      "path": "tv_ch.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "ahan443/FreeHunter",
+      "path": "hh68.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "FCNch/E-Fiber",
+      "path": "1488.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "FCNch/E-Fiber",
+      "path": "Iptv.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "IMApurbo/IMApurbo.github.io",
+      "path": "2.m3u8",
+      "only": "bangla"
+    },
+    {
+      "repo": "myfriendqaz/LiveTVCollector",
+      "path": "SpecialLinks/Unknown/Unknown/SpecialLinks.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "FCNch/E-Fiber",
+      "path": "bd.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "freedish2024/personal-project.sr",
+      "path": "Mp.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "Ferozmolla/iptv-free",
+      "path": "data/Premium Live.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "SArun61/IPTV",
+      "path": "WebTV360.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "amazeyourself/m3u",
+      "path": "roarzone.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "mehedihasandipu31/Mehediiptv",
+      "path": "JADOO2.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "SArun61/IPTV",
+      "path": "Jio.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "junguler/m3u-radio-music-playlists",
+      "path": "+merged+/b/bengali.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "ahan443/FAST-IPTV",
+      "path": "paidserver.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "myfriendqaz/LiveTVCollector",
+      "path": "SpecialLinks/Unknown/Unknown/SpecialLinks3.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "starottbdofficial/premium",
+      "path": "starott premium.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "FCNch/Enet-Fiber",
+      "path": "channels.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "FCNch/Enet-Fiber",
+      "path": "ssrbtv.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "ahan443/FAST-IPTV",
+      "path": "5dzx_m3u.m3u8",
+      "only": "bangla"
+    },
+    {
+      "repo": "freedish2024/personal-project.sr",
+      "path": "All abc bangla.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "abusaeeidx/BDxTV",
+      "path": "channels_pl2.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "sm-monirulislam/SM-IPTV",
+      "path": "bdix_tset.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "ahan443/FAST-IPTV",
+      "path": "m3u_world_4k.m3u8",
+      "only": "bangla"
+    },
+    {
+      "repo": "masumbill/bdiptv",
+      "path": "movies.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "mehedihasandipu31/Mehediiptv",
+      "path": "Toffee.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "eishakilei-bd08/eitv",
+      "path": "ETV.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "darkbd404/darkbd404.github.io",
+      "path": "S-Live_TV/channels.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "shakil951/proxy-enable",
+      "path": "playlist.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "parpali/vivi",
+      "path": "output/Albania.m3u8",
+      "only": "bangla"
+    },
+    {
+      "repo": "sm-monirulislam/SM-IPTV",
+      "path": "SM All TV.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "mehedihasandipu31/Mehediiptv",
+      "path": "Ayna OTT.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "ryuzein/Pandawa-Eazy-Tools",
+      "path": "IPTV/bolaku.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "junguler/m3u-radio-music-playlists",
+      "path": "+merged+/b/bangla.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "nehalmahamuddev/SM-IPTV-Category-Playlists-Auto-Sync",
+      "path": "playlists/sm_latest/all.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "srhady/Hady",
+      "path": "Own.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "masumbill/bdiptv",
+      "path": "mix.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "devfahim00/TvCore",
+      "path": "assets/demo_playlist.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "ahan443/FAST-IPTV",
+      "path": "direct_M3u.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "axnus2/Live24X",
+      "path": "homess.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "Network-pirate/BD-IPTV",
+      "path": "playlist.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "KaneenApp/NeuroSources",
+      "path": "playlist/b1otto-Biostar_TV_World.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "ryuzein/Pandawa-Eazy-Tools",
+      "path": "IPTV/bd_jagobd.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "sarsx3/tv-api",
+      "path": "Tv 4.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "AssadikBitul/playlist",
+      "path": "bdnews.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "mehedihasandipu31/Mehediiptv",
+      "path": "New Update Iptv.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "Iqbalftr/Iqbalftr",
+      "path": "freeactv.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "eishakilei-bd08/eitv",
+      "path": "e.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "arbd24/img",
+      "path": "tv/2.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "amazeyourself/m3u",
+      "path": "tangotv.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "freedish2024/personal-project.sr",
+      "path": "#@@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#EXTM3U.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "ahan443/FreeHunter",
+      "path": "161126.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "srshehab71/SRB-Tv-Zone",
+      "path": "srbtv3.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "sm-monirulislam/SM-IPTV",
+      "path": "akash_all_player.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "MRM3UK/New-try",
+      "path": "playlist.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "ahan443/FreeHunter",
+      "path": "3010261.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "sarsx3/aladin430",
+      "path": "playlists/hk-tv.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "AshrafulMahbeer/bdiptv.code",
+      "path": "channels.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "stablesports711-hue/stable-sports-iptv",
+      "path": "STABLE-SPORTS TV.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "ahan443/FAST-IPTV",
+      "path": "Internal(1).m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "3Mahin/IPTV",
+      "path": "tv.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "ahan443/FAST-IPTV",
+      "path": "i4tk_m3u.m3u8",
+      "only": "bangla"
+    },
+    {
+      "repo": "Buffer777/SportsTvApi",
+      "path": "premium.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "jahidkex/MY-TV",
+      "path": "fifa26.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "junguler/m3u-radio-music-playlists",
+      "path": "web-radio_directory/Entertainment.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "Md-Shariful-Islam-Himel/btcl_iptv",
+      "path": "IPTV_v28.m3u8",
+      "only": "bangla"
+    },
+    {
+      "repo": "eishakilei-bd08/soha",
+      "path": "bdtv.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "FCNch/Enet-Fiber",
+      "path": "cdn.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "kilirushi/iptv",
+      "path": "us_ythls.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "masud673/masud",
+      "path": "tv.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "iamtareq/iptv",
+      "path": "clubbd.m3u",
+      "only": "bangla"
+    },
+    {
+      "repo": "ahan443/FAST-IPTV",
+      "path": "zpy8.m3u.m3u8",
+      "only": "bangla"
+    }
   ]
 }

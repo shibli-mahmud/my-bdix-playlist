@@ -13,7 +13,7 @@ const CFG = {
   timeoutMs: 10000,
   concurrency: 60,
   perHost: 4,
-  maxPerChannel: 2,          // streams per channel in playlist.m3u (main + backup)
+  maxPerChannel: 1,          // streams per channel in playlist.m3u: 1 = each channel listed exactly once (backups live in channels.json for the app)
   maxPerChannelApp: 5,       // streams per channel in channels.json (the app fails over through these)
   lowBandwidthKbps: 1600,    // a stream "fits low bandwidth" if it has a quality level at or under this
                              // (leaves headroom on a ~2 Mbps line / weak 2.4 GHz Wi-Fi)
@@ -26,13 +26,15 @@ const CFG = {
 const CATEGORIES = ['Live Events', 'Bangla', 'Bangla News', 'Sports', 'Indian Bangla', 'Hindi', 'English',
   'Movies', 'News', 'Kids', 'Documentary', 'Music', 'Religious', 'Radio', 'Others'];
 
-const BD_NEWS = /somoy|jamuna|independent|ekattor|71 tv|channel ?24|dbc|^news ?24$|atn news|ekhon|bangla ?vision news|desh tv news|rtv news|ntv news|channel i news|ekushey|btv news|jago news|city news|bbc bangla/i;
+const BD_NEWS = /somoy|jamuna|independent|ekattor|71 tv|channel ?24|dbc|^news ?24$|atn news|ekhon|bangla ?vision news|desh tv news|rtv news|ntv news|channel i news|btv news|jago news|city news|bbc bangla/i;
 const INDIAN_BANGLA = /jalsha|zee bangla|colors bangla|sun bangla|aakash aath|akash aath|enterr10 bangla|sony aath|ruposhi bangla|abp ananda|ananda barta|\br ?plus\b|calcutta|kolkata|zee 24 ghanta|tv9 bangla|news18 bangla|dd bangla|sangeet bangla|klikk|hoichoi|republic bangla|zillar barta|rctv|news live bangla|news 21 bangla|amar bangla ind|biswa bangla|balurghat/i;
 const BD_CARTOONS = /gopal bhar|motu patlu|doraemon|oggy|shin ?chan|nonta fonta|thakumar jhuli|tenida|ben 10|ninja hattori|nut boltu|lullu|bantul|shiva\b|pakdam|chhota bheem|tom (and|&) jerry|mr\.? bean|cartoon/i;
 const FOREIGN = /telugu|tamil|kannada|malayalam|marathi|punjabi|gujarati|afrique|vitrina|chinese|japan|korea|fashion|arab|turk|urdu|pakistan|nepal|sinhala|\bru\b|russia/i;
 const RELIGIOUS_NAMES = /islam|imam hussein|bhakti|bhakthi|bhajan|gurbani|krsna|krishna|hosanna|grace tv|goodness|god tv|church|ewtn|harvest tv|sandesh|divya|darshan|ahlulbayt|hadi tv|fazal|aradana|awakening|arihant|chintpurni|aastha|sanskar|satsang|ramayan|mahavir|jinvani|paras|ishwar|al ?quran|sunnah|madani|peace tv|iqra|huda/i;
 const BIZ_NEWS = /cnbc|cnn|bloomberg|fox business|al jazeera|bbc world|sky news|euronews|france 24|dw\b|cgtn|nhk|abc news|cbs news|nbc news|ndtv|aaj tak|zee news|abp news|india today|times now|republic/i;
-const ADULT = /adult|xxx|18\+|porn|playboy|brazzers|hustler|redlight|private tv|erotic|\bsexy?\b|vivid/i;
+// Used for sources marked "only": "bangla": keep just Bangladeshi + Indian Bangla channels from big mixed lists.
+const BANGLA_ONLY = /somoy|jamuna|independent tv|ekattor|channel ?24|\bdbc\b|\batn\b|ekhon|\bbtv\b|\bntv\b|\brtv\b|channel i\b|maasranga|boishakhi|bangla ?vision|desh tv|deshi|deepto|nagorik|gazi|asian tv|ekushey|ekushe|\bmy tv\b|mohona|\bsa tv\b|bijoy|ananda|global tv|nexus|green tv|duronto|\bt ?sports\b|bangla|bengali|jalsha|sony aath|aakash aath|akash aath|enterr10|ruposhi|\br ?plus\b|kolkata|calcutta|ghanta|channel 9|channel s\b|banglar|probashi|jago|bioscope|toffee|sangsad|bongo|bd ?news|news ?24|sun bangla|colors bangla|zee bangla/i;
+const ADULT =/adult|xxx|18\+|porn|playboy|brazzers|hustler|redlight|private tv|erotic|\bsexy?\b|vivid/i;
 const JUNK = /promo|welcome|telegram|join us|contact|support us|subscribe|donate|notice|update info|test stream/i;
 
 function classify(group, name) {
@@ -53,16 +55,17 @@ function classify(group, name) {
     return 'Others';
   }
   if (/sport|cricket|football|soccer|tsports|t sports|ipl|bpl|wwe|tennis|fifa/.test(both) || /ten |sony six|star sports|ptv sports|gazi tv|willow|bein|astro cricket|sky sports|tnt sports|fox sports|espn/.test(n)) return 'Sports';
-  if (/kid|cartoon|anim|junior/.test(both) || /duronto|nick|pogo|cartoon|disney|baby|jr\b|hungama|sony yay|discovery kids|da vinci/.test(n)) return 'Kids';
+  if (/animal planet|nat ?geo wild|wild ?earth/.test(n)) return 'Documentary';
+  if (/kid|cartoon|animation|anime\b|junior/.test(both) || /duronto|nick|pogo|cartoon|disney|baby|jr\b|hungama|sony yay|discovery kids|da vinci/.test(n)) return 'Kids';
   if (/relig|islam|quran|peace|madani|makkah|madina|bhakti|aastha|sanskar|hajj/.test(both)) return 'Religious';
   if (/music|song|mtv|9xm|b4u music|zing|mastiii|sangeet|gaan/.test(both)) return 'Music';
-  if (/docu|infotain|wildlife|educat|travel|discovery|nat ?geo|history|animal planet|science|knowledge/.test(both)) return 'Documentary';
+  if (/docu|infotain|wildlife|educat|travel|discovery|nat ?geo|history|animal planet|science|knowledge|\btlc\b|investigation discovery|love nature|curiosity/.test(both)) return 'Documentary';
   if (/bangla|bangladesh/.test(n) && !/news/.test(n)) return 'Bangla';
   if (/news/.test(both)) {
     if (/bangla|bangladesh|\bbd\b/.test(n) && !/india|\bind\b/.test(n)) return 'Bangla News';
     return 'News';
   }
-  if (/movie|cinema|film|hbo|cinemax|\bmovies\b/.test(both)) return 'Movies';
+  if (/movie|cinema|film|hbo|cinemax|\bmovies\b/.test(both) || /sony max|star gold|&\s?pictures|and pictures|zee action|zee classic|sony pix|\bmnx\b|\bmn\+|romedy|\bpix\b|b4u movies|utv movies|utv action|colors cineplex|star movies|sony wah|filmy/.test(n)) return 'Movies';
   if (/hindi|india|bollywood|star plus|zee tv|colors|sony|sab|&tv|star bharat|dangal/.test(both)) return 'Hindi';
   if (/bangla|bangladesh|\bbd\b|bdix|akash|toffee|dhaka|deshi|ftp/.test(g) ||
       /btv|atn|ntv|rtv|channel i|channel s|bangla ?vision|deshi|ekusey|probashi|maasranga|boishakhi|banglavision|desh tv|deepto|nagorik|gazi|asian tv|ekushey|my tv|mohona|sa tv|bijoy|ananda tv|global tv|nexus|green tv|duronto/.test(n)) return 'Bangla';
@@ -240,11 +243,52 @@ function displayName(n) {
   return n.replace(/[\u200b-\u200f\u202a-\u202e\ufeff]/g, '').replace(/^\s*\d{1,4}\s*[.)-]\s*/, '').replace(/\s+(KB|Ind)\s*$/i, '').replace(/\[[^\]]*\]/g, ' ').replace(/\((\d+|\d{3,4}p|backup|bdix|server ?\d*|link ?\d*|[a-z]?\d+)\)/gi, ' ')
     .replace(/(\s*\(\d+\))+/g, ' ').replace(/[|•★♛]+.*$/, '').replace(/\s+/g, ' ').trim() || n.trim();
 }
+// Different playlists spell the same channel differently. Each rule maps a variant onto one canonical name
+// so the channel appears ONCE, with all its links merged behind it. Add more here when you spot duplicates
+// (report.json -> possibleDuplicates lists likely candidates after every build).
+const ALIASES = [
+  [/\bekush(e|ey|ay|ee)\b|\bekusey\b/g, 'ekushey'],
+  [/\bsomoy news\b/g, 'somoy'],
+  [/\bjamuna news\b/g, 'jamuna'],
+  [/\bindependent news\b/g, 'independent'],
+  [/\b(ekattor|ekattur|71)( tv| news)?\b/g, 'ekattor'],
+  [/\bbtv (national|dhaka|world)\b/g, 'btv'],
+  [/\bmasranga|maasrangha\b/g, 'maasranga'],
+  [/\bbangla vision\b/g, 'banglavision'],
+  [/\bt[- ]?sports( \d+)?\b/g, 'tsports'],   // Bangladesh has one T Sports; "T Sports 2/4/7" are relabelled copies
+  [/\bnat ?geo\b|\bnational geographic( channel)?\b/g, 'natgeo'],
+  [/\bnat ?geo wild\b|\bnational geographic wild\b/g, 'natgeowild'],
+  [/\bstar sports one\b/g, 'star sports 1'],
+  [/\bsony ten\b/g, 'sony ten'],
+  [/\bhistory tv ?18\b/g, 'history tv18'],
+  [/\bcolors bangla\b/g, 'colors bangla'],
+  [/\bjalsha movies\b/g, 'star jalsha movies'],
+  [/^jalsha( bangla)?( bd)?$/g, 'star jalsha'],
+  [/\bal ?jazeera english\b/g, 'al jazeera'],
+  [/\s+-\s+aq$/g, ''],                                  // "- AQ" is a source tag, not part of the name
+  [/\buttrakhand\b/g, 'uttarakhand'],
+  [/\bdrisya\b/g, 'drishya'],
+  [/\bxtream sports\b/g, 'xtrem sports'],
+  [/\bnews18 bangla news\b/g, 'news18 bangla'],
+  [/^bbc news \(uk\)$/g, 'bbc news'],
+  [/^ndtv( news| 24x7)$/g, 'ndtv'],
+];
 function channelKey(n) {
-  return displayName(n).toLowerCase()
-    .replace(/\b(fhd|uhd|4k|sd|1080p?|720p?|480p?|360p?|live|backup|bdix|tv|channel|official|bd|bangladesh|server|link|hevc|h265)\b/g, ' ')
+  let s = displayName(n).toLowerCase().replace(/&/g, ' and ');
+  for (const [re, to] of ALIASES) s = s.replace(re, to);
+  return s
+    // quality / format / marketing words never make a different channel: NTV and NTV HD are the same channel
+    .replace(/\b(hd|fhd|uhd|4k|sd|hq|1080p?|720p?|480p?|360p?|live|backup|bdix|tv|channel|official|bd|bangladesh|server|link|hevc|h265|hls|stream)\b/g, ' ')
     .replace(/[^a-z0-9ঀ-৿]+/g, '').trim();
 }
+const levenshtein = (a, b) => {
+  if (Math.abs(a.length - b.length) > 2) return 3;
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return d[a.length][b.length];
+};
 
 // ---------------------------------------------------------------- main
 // --no-test : reuse results from the last run (tested.json) and only redo naming/categories/output.
@@ -253,21 +297,29 @@ const CACHE = path.join(DIR, 'tested.json');
 const sources = NO_TEST ? [] : JSON.parse(fs.readFileSync(path.join(DIR, 'sources.json'), 'utf8')).sources;
 let all = [];
 let sourceStats = [];
-for (const s of sources) {
-  const url = s.url || `https://raw.githubusercontent.com/${s.repo}/HEAD/${s.path.split('/').map(encodeURIComponent).join('/')}`;
-  const label = s.repo ? `${s.repo}/${s.path}` : s.url;
-  try {
-    const r = await fetch(url, { headers: { 'User-Agent': 'playlist-builder' } });
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    const items = parseM3U(await r.text(), label);
-    all.push(...items);
-    sourceStats.push({ source: label, entries: items.length });
-    console.error(`source ok   ${String(items.length).padStart(5)}  ${label}`);
-  } catch (err) {
-    sourceStats.push({ source: label, error: err.message });
-    console.error(`source FAIL        ${label}: ${err.message}`);
+const fetched = new Array(sources.length);
+let srcNext = 0;
+await Promise.all(Array.from({ length: 8 }, async () => {      // download sources 8 at a time
+  while (srcNext < sources.length) {
+    const idx = srcNext++, s = sources[idx];
+    const url = s.url || `https://raw.githubusercontent.com/${s.repo}/HEAD/${s.path.split('/').map(encodeURIComponent).join('/')}`;
+    const label = s.repo ? `${s.repo}/${s.path}` : s.url;
+    try {
+      const r = await fetch(url, { headers: { 'User-Agent': 'playlist-builder' }, signal: AbortSignal.timeout(60000) });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      let items = parseM3U(await r.text(), label);
+      if (s.only === 'bangla') items = items.filter(e => BANGLA_ONLY.test(e.name) || /bangla|bangladesh|bdix|\bbd\b/i.test(e.group));
+      fetched[idx] = items;
+      sourceStats[idx] = { source: label, entries: items.length };
+    } catch (err) {
+      fetched[idx] = [];
+      sourceStats[idx] = { source: label, error: err.message };
+      console.error(`source FAIL  ${label}: ${err.message}`);
+    }
   }
-}
+}));
+for (const items of fetched) all.push(...items);   // keep sources.json order (earlier sources win duplicates)
+if (sources.length) console.error(`sources: ${sourceStats.filter(s => !s.error).length}/${sources.length} downloaded`);
 
 let before = all.length;
 let todo;
@@ -314,6 +366,12 @@ for (const e of working) {
 const fitsLow = e => !!e.needKbps && e.needKbps <= CFG.lowBandwidthKbps;
 const score = e => (fitsLow(e) ? 2e6 : 0) + (e.smooth ? 1e6 : 0) + Math.min(e.height || 0, 1080) * 500
   + (e.type === 'hls' ? 1e5 : e.type === 'direct' ? 5e4 : 0) - Math.min(e.startMs, 30000);
+// How widely carried each channel is (number of playlist entries naming it, working or not): used to order
+// channels the first time a category gets numbered, so well-known channels get the low numbers.
+const popularity = new Map();
+for (const e of todo) for (const n of [e.name, ...(e.alsoNamed || []).map(x => x[1])]) {
+  const k = channelKey(n); popularity.set(k, (popularity.get(k) || 0) + 1);
+}
 const final = [];
 for (const [key, list] of channels) {
   list.sort((a, b) => score(b) - score(a));
@@ -325,16 +383,69 @@ for (const [key, list] of channels) {
     if (c !== 'Others') votes[c] = (votes[c] || 0) + (channelKey(n) === key ? 3 : 1);   // a channel's own name outweighs other labels on the same link
   }
   const category = Object.entries(votes).sort((a, b) => b[1] - a[1])[0]?.[0] || 'Others';
-  const name = displayName(best.name);
+  // Name: the spelling most sources use, without "HD/FHD" (quality is shown as a badge instead), shortest on ties.
+  const nameVotes = {};
+  for (const e of list) for (const [, n] of [[e.group, e.name], ...(e.alsoNamed || [])]) {
+    if (channelKey(n) !== key) continue;
+    const clean = displayName(n).replace(/\s*\b(F?HD|UHD|4K|SD|HQ|1080p|720p)\b\s*/gi, ' ').replace(/\s+/g, ' ').trim();
+    if (clean) nameVotes[clean] = (nameVotes[clean] || 0) + 1;
+  }
+  const name = Object.entries(nameVotes).sort((a, b) => b[1] - a[1] || a[0].length - b[0].length)[0]?.[0] || displayName(best.name);
+  const hd = list.some(e => (e.height || 0) >= 720) || list.some(e => /\b(F?HD|UHD|4K|1080p|720p)\b/i.test(e.name));
   const logo = list.find(e => e.logo)?.logo || '';
   const streams = list.slice(0, CFG.maxPerChannelApp).map(e => ({
     url: e.url, headers: e.headers, kodiprops: e.kodi, type: e.type, smooth: e.smooth,
     lowBandwidth: fitsLow(e), height: e.height || 0, variants: e.variants || [],
     speedKbps: e.speedKbps, bitrateKbps: e.needKbps, startMs: e.startMs, source: e.source,
   }));
-  final.push({ id: key, name, category, logo, tvgId: list.find(e => e.tvgId)?.tvgId || '', streams });
+  final.push({ id: key, name, category, hd, logo, tvgId: list.find(e => e.tvgId)?.tvgId || '', streams, popularity: popularity.get(key) || 1 });
 }
-final.sort((a, b) => CATEGORIES.indexOf(a.category) - CATEGORIES.indexOf(b.category) || a.name.localeCompare(b.name));
+
+// ---------------------------------------------------------------- cable-style channel numbers
+// Each category owns a number range. A channel keeps its number forever (stored in channel-numbers.json),
+// so "Somoy TV = 202" stays true after every update. New channels get the next free number in their range;
+// the first time a category is numbered, the most widely carried channels (in the most playlists) come first.
+const NUMBER_RANGES = {
+  'Live Events': [1, 99], 'Bangla': [101, 299], 'Bangla News': [301, 399], 'Sports': [401, 799],
+  'Indian Bangla': [801, 899], 'Hindi': [901, 1199], 'English': [1201, 1499], 'Movies': [1501, 1699],
+  'News': [1701, 2099], 'Kids': [2101, 2399], 'Documentary': [2401, 2599], 'Music': [2601, 2899],
+  'Religious': [2901, 3099], 'Radio': [3101, 3199], 'Others': [3201, 3999],
+};
+const NUMBERS_FILE = path.join(DIR, 'channel-numbers.json');
+const numbers = fs.existsSync(NUMBERS_FILE) ? JSON.parse(fs.readFileSync(NUMBERS_FILE, 'utf8')) : {};
+// Live events are one-off matches that expire within hours: they are numbered fresh (1, 2, 3...) every build, never stored.
+for (const [id, v] of Object.entries(numbers)) if (v.category === 'Live Events') delete numbers[id];
+const usedNumbers = new Set(Object.values(numbers).map(v => v.number));
+for (const ch of final) {
+  const saved = numbers[ch.id];
+  const [lo, hi] = NUMBER_RANGES[ch.category];
+  // keep the saved number unless the channel moved to another category (then renumber within the new range)
+  if (saved && saved.number >= lo && saved.number <= hi) ch.number = saved.number;
+}
+const toNumber = final.filter(ch => !ch.number)
+  .sort((a, b) => b.popularity - a.popularity || a.name.localeCompare(b.name));
+for (const ch of toNumber) {
+  const [lo, hi] = NUMBER_RANGES[ch.category];
+  let n = lo; while (n <= hi && usedNumbers.has(n)) n++;
+  if (n > hi) { n = 4001; while (usedNumbers.has(n)) n++; }     // range full: overflow area
+  ch.number = n; usedNumbers.add(n);
+}
+for (const ch of final) if (ch.category !== 'Live Events') numbers[ch.id] = { number: ch.number, name: ch.name, category: ch.category };
+fs.writeFileSync(NUMBERS_FILE, JSON.stringify(Object.fromEntries(Object.entries(numbers).sort((a, b) => a[1].number - b[1].number)), null, 1));
+final.sort((a, b) => a.number - b.number);
+
+// Likely duplicates the alias rules missed (same category, names 1 letter apart or one containing the other).
+const possibleDuplicates = [];
+for (const c of CATEGORIES) {
+  const inCat = final.filter(ch => ch.category === c);
+  for (let i = 0; i < inCat.length; i++) for (let j = i + 1; j < inCat.length; j++) {
+    const a = inCat[i].id, b = inCat[j].id;
+    if (a.length < 4 || b.length < 4) continue;
+    if (a.replace(/\d+/g, '') === b.replace(/\d+/g, '')) continue;   // ESPN 3 vs ESPN 4: different channels
+    if (levenshtein(a, b) <= 1 || ((a.startsWith(b) || b.startsWith(a)) && Math.abs(a.length - b.length) <= 4 && !/\d$/.test(a) && !/\d$/.test(b)))
+      possibleDuplicates.push(`${c}: ${inCat[i].name}  <->  ${inCat[j].name}`);
+  }
+}
 
 // ---------------------------------------------------------------- write outputs
 const stamp = new Date().toISOString();
@@ -342,7 +453,7 @@ const m3u = ['#EXTM3U', `# Merged & tested BD IPTV playlist - built ${stamp}`, `
 for (const ch of final) {
   ch.streams.slice(0, CFG.maxPerChannel).forEach((s, i) => {
     const title = i === 0 ? ch.name : `${ch.name} (Backup)`;
-    m3u.push(`#EXTINF:-1 tvg-id="${ch.tvgId}" tvg-name="${ch.name.replace(/"/g, "'")}" tvg-logo="${ch.logo}" group-title="${ch.category}",${title}`);
+    m3u.push(`#EXTINF:-1 tvg-chno="${ch.number}" tvg-id="${ch.tvgId}" tvg-name="${ch.name.replace(/"/g, "'")}" tvg-logo="${ch.logo}" group-title="${ch.category}",${title}`);
     if (s.headers['User-Agent']) m3u.push(`#EXTVLCOPT:http-user-agent=${s.headers['User-Agent']}`);
     if (s.headers.Referer) m3u.push(`#EXTVLCOPT:http-referrer=${s.headers.Referer}`);
     if (s.headers.Cookie || s.headers.Origin) {
@@ -360,7 +471,7 @@ fs.writeFileSync(path.join(DIR, 'channels.json'), JSON.stringify({ updated: stam
 const strip = o => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== '' && v !== false && !(Array.isArray(v) && !v.length) && !(v && typeof v === 'object' && !Array.isArray(v) && !Object.keys(v).length)));
 fs.writeFileSync(path.join(DIR, 'channels.min.json'), JSON.stringify({
   v: 1, updated: stamp, categories: usedCats,
-  channels: final.map(ch => strip({ id: ch.id, n: ch.name, c: usedCats.indexOf(ch.category), l: ch.logo, s: ch.streams.map(s => strip({
+  channels: final.map(ch => strip({ id: ch.id, no: ch.number, n: ch.name, c: usedCats.indexOf(ch.category), hd: ch.hd, l: ch.logo, s: ch.streams.map(s => strip({
     u: s.url, h: s.headers, k: s.kodiprops, t: s.type, lb: s.lowBandwidth, sm: s.smooth, p: s.height || undefined, b: s.bitrateKbps || undefined,
     q: s.variants.map(v => [v.kbps, v.height, v.codecs]),
   })) })),
@@ -373,8 +484,9 @@ for (const e of todo.filter(x => !x.ok)) errs[e.err] = (errs[e.err] || 0) + 1;
 fs.writeFileSync(path.join(DIR, 'report.json'), JSON.stringify({
   built: stamp, sources: sourceStats, totals: { entries: before, testedUrls: todo.length, workingUrls: working.length,
     channels: final.length, smoothChannels: final.filter(c => c.streams[0].smooth).length },
-  perCategory: perCat, failureReasons: Object.fromEntries(Object.entries(errs).sort((a, b) => b[1] - a[1])),
+  perCategory: perCat, possibleDuplicates, failureReasons: Object.fromEntries(Object.entries(errs).sort((a, b) => b[1] - a[1])),
 }, null, 2));
 
 console.log(`\nDone in ${Math.round((Date.now() - tStart) / 1000)}s: ${working.length}/${todo.length} stream URLs work -> ${final.length} channels`);
 for (const c of CATEGORIES) if (perCat[c]) console.log(`  ${c.padEnd(14)} ${perCat[c]}`);
+console.log(`possible duplicates to review: ${possibleDuplicates.length} (see report.json)`);

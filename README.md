@@ -14,6 +14,25 @@ Every stream is **tested from my own network** before it goes in, so the list on
 | `build.mjs` | Fetches sources, removes duplicates, tests every stream, sorts into categories, writes the files above. |
 | `update.ps1` | Runs `build.mjs` and pushes the result to GitHub. |
 
+## Channel lineup rules (cable-TV style)
+
+- **Every channel appears once**, in exactly one category. All its working links (from every source) are merged behind it;
+  `playlist.m3u` carries the best link, `channels.json` carries up to 5 for automatic failover in the app.
+- "NTV" and "NTV HD", "Ekushe TV" and "Ekushey TV", "Somoy TV" and "Somoy News" are treated as one channel.
+  Spelling variants are listed in `ALIASES` in `build.mjs`; after each build `report.json -> possibleDuplicates` lists
+  pairs that *might* still be the same channel, so new aliases can be added.
+- **Fixed channel numbers** like a cable box, stored in `channel-numbers.json` (commit this file; numbers never change):
+
+  | Range | Category | Range | Category |
+  |---|---|---|---|
+  | 1-99 | Live Events (renumbered each build) | 1501-1699 | Movies |
+  | 101-299 | Bangla | 1701-2099 | News |
+  | 301-399 | Bangla News | 2101-2399 | Kids |
+  | 401-799 | Sports | 2401-2599 | Documentary |
+  | 801-899 | Indian Bangla | 2601-2899 | Music |
+  | 901-1199 | Hindi | 2901-3099 | Religious |
+  | 1201-1499 | English | 3101-3199 / 3201-3999 | Radio / Others |
+
 ## Commands
 
 ```powershell
