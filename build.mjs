@@ -15,6 +15,8 @@ const CFG = {
   perHost: 4,
   maxPerChannel: 2,          // streams per channel in playlist.m3u (main + backup)
   maxPerChannelApp: 5,       // streams per channel in channels.json (the app fails over through these)
+  lowBandwidthKbps: 1600,    // a stream "fits low bandwidth" if it has a quality level at or under this
+                             // (leaves headroom on a ~2 Mbps line / weak 2.4 GHz Wi-Fi)
   smoothFactor: 1.2,         // download speed must be >= 1.2x the stream bitrate to count as smooth
   defaultUA: 'Mozilla/5.0 (Linux; Android 12; Android TV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36',
 };
@@ -160,21 +162,30 @@ async function probe(e) {
   const headers = { 'User-Agent': CFG.defaultUA, ...e.headers };
   const t0 = Date.now();
   let url = e.url.replace(/#.*$/, '');
-  let bitrate = 0;
+  let bitrate = 0, variants = [], height = 0;
   for (let depth = 0; depth < 5; depth++) {
     const r = await get(url, headers, 512 * 1024);
     const head = r.buf.slice(0, 512).toString('utf8').trimStart();
     if (head.startsWith('#EXTM3U')) {
       const pl = r.buf.toString('utf8');
       const ls = pl.split(/\r?\n/).map(l => l.trim());
-      if (pl.includes('#EXT-X-STREAM-INF')) {           // master: take the lowest-bitrate variant (what TV apps start with)
-        let best = null;
+      if (pl.includes('#EXT-X-STREAM-INF')) {
+        // master playlist: record every quality level, then test the one a slow (~2 Mbps) connection would play:
+        // the sharpest variant that fits the low-bandwidth budget, or the lightest one if none fits.
+        variants = [];
         for (let i = 0; i < ls.length; i++) if (ls[i].startsWith('#EXT-X-STREAM-INF')) {
-          const bw = attrNum(ls[i], 'BANDWIDTH'); const uri = ls.slice(i + 1).find(l => l && !l.startsWith('#'));
-          if (uri && (!best || (bw && bw < best.bw))) best = { bw, uri };
+          const uri = ls.slice(i + 1).find(l => l && !l.startsWith('#'));
+          const res = (ls[i].match(/RESOLUTION=(\d+)x(\d+)/) || []);
+          const codecs = (ls[i].match(/CODECS="([^"]*)"/) || [])[1] || '';
+          if (uri) variants.push({ kbps: Math.round(attrNum(ls[i], 'BANDWIDTH') / 1000), height: +res[2] || 0, codecs, uri });
         }
-        if (!best) throw new Error('empty master playlist');
-        bitrate = best.bw; url = new URL(best.uri, r.finalUrl).href; continue;
+        if (!variants.length) throw new Error('empty master playlist');
+        const fitting = variants.filter(v => v.kbps && v.kbps <= CFG.lowBandwidthKbps).sort((a, b) => b.height - a.height || b.kbps - a.kbps);
+        const pick = fitting[0] || [...variants].sort((a, b) => (a.kbps || 1e9) - (b.kbps || 1e9))[0];
+        bitrate = pick.kbps * 1000; height = pick.height;
+        url = new URL(pick.uri, r.finalUrl).href;
+        variants = variants.map(({ uri, ...v }) => v);
+        continue;
       }
       // media playlist: fetch the newest segment and time it
       let segUri = null, dur = 0;
@@ -189,10 +200,17 @@ async function probe(e) {
       if (seg.buf.length < 2048) throw new Error('segment too small');
       const speedKbps = seg.buf.length * 8 / Math.max(seg.dlMs, 1);
       const needKbps = seg.buf.length < 4 * 1024 * 1024 && dur > 0 ? seg.buf.length * 8 / dur / 1000 : bitrate / 1000;
-      return { type: 'hls', speedKbps: Math.round(speedKbps), needKbps: Math.round(needKbps), startMs: Date.now() - t0 };
+      return { type: 'hls', speedKbps: Math.round(speedKbps), needKbps: Math.round(needKbps), startMs: Date.now() - t0, variants, height };
     }
     if (/^<\?xml|^<MPD/i.test(head) && /<MPD/i.test(r.buf.toString('utf8', 0, 4096))) {
-      return { type: 'dash', speedKbps: 0, needKbps: 0, startMs: Date.now() - t0 };   // manifest reachable; DRM keys kept as-is
+      // manifest reachable; DRM keys kept as-is. Record video quality levels from the manifest.
+      const mpd = r.buf.toString('utf8');
+      const reps = [...mpd.matchAll(/<Representation\b[^>]*>/g)].map(m => m[0])
+        .filter(t => /height=/.test(t) || /video/.test(t))
+        .map(t => ({ kbps: Math.round(attrNum(t.replace(/"/g, ''), 'bandwidth') / 1000), height: attrNum(t.replace(/"/g, ''), 'height'), codecs: (t.match(/codecs="([^"]*)"/) || [])[1] || '' }))
+        .filter(v => v.kbps);
+      const fit = reps.filter(v => v.kbps <= CFG.lowBandwidthKbps).sort((a, b) => b.height - a.height)[0];
+      return { type: 'dash', speedKbps: 0, needKbps: fit ? fit.kbps : 0, startMs: Date.now() - t0, variants: reps, height: fit ? fit.height : 0 };
     }
     if (/^<(!doctype|html)/i.test(head)) throw new Error('got a web page, not video');
     if (r.buf.length < 16 * 1024) throw new Error('stream sent too little data');
@@ -288,7 +306,14 @@ for (const e of working) {
   if (!channels.has(key)) channels.set(key, []);
   channels.get(key).push(e);
 }
-const score = e => (e.smooth ? 1e6 : 0) + (e.type === 'hls' ? 1e5 : e.type === 'direct' ? 5e4 : 0) - e.startMs;
+// Ranking, most important first:
+//  1. fits a ~2 Mbps connection (has a quality level at or under lowBandwidthKbps)
+//  2. downloaded comfortably faster than its bitrate ("smooth")
+//  3. sharpest picture within that budget
+//  4. HLS (adaptive) over plain streams, then fastest start
+const fitsLow = e => !!e.needKbps && e.needKbps <= CFG.lowBandwidthKbps;
+const score = e => (fitsLow(e) ? 2e6 : 0) + (e.smooth ? 1e6 : 0) + Math.min(e.height || 0, 1080) * 500
+  + (e.type === 'hls' ? 1e5 : e.type === 'direct' ? 5e4 : 0) - Math.min(e.startMs, 30000);
 const final = [];
 for (const [key, list] of channels) {
   list.sort((a, b) => score(b) - score(a));
@@ -304,6 +329,7 @@ for (const [key, list] of channels) {
   const logo = list.find(e => e.logo)?.logo || '';
   const streams = list.slice(0, CFG.maxPerChannelApp).map(e => ({
     url: e.url, headers: e.headers, kodiprops: e.kodi, type: e.type, smooth: e.smooth,
+    lowBandwidth: fitsLow(e), height: e.height || 0, variants: e.variants || [],
     speedKbps: e.speedKbps, bitrateKbps: e.needKbps, startMs: e.startMs, source: e.source,
   }));
   final.push({ id: key, name, category, logo, tvgId: list.find(e => e.tvgId)?.tvgId || '', streams });
@@ -328,7 +354,17 @@ for (const ch of final) {
   });
 }
 fs.writeFileSync(path.join(DIR, 'playlist.m3u'), m3u.join('\n') + '\n', 'utf8');
-fs.writeFileSync(path.join(DIR, 'channels.json'), JSON.stringify({ updated: stamp, categories: CATEGORIES.filter(c => final.some(ch => ch.category === c)), channels: final }, null, 2));
+const usedCats = CATEGORIES.filter(c => final.some(ch => ch.category === c));
+fs.writeFileSync(path.join(DIR, 'channels.json'), JSON.stringify({ updated: stamp, categories: usedCats, channels: final }, null, 2));
+// Compact version for the app: no debug fields, no whitespace, so it downloads fast on slow connections.
+const strip = o => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== '' && v !== false && !(Array.isArray(v) && !v.length) && !(v && typeof v === 'object' && !Array.isArray(v) && !Object.keys(v).length)));
+fs.writeFileSync(path.join(DIR, 'channels.min.json'), JSON.stringify({
+  v: 1, updated: stamp, categories: usedCats,
+  channels: final.map(ch => strip({ id: ch.id, n: ch.name, c: usedCats.indexOf(ch.category), l: ch.logo, s: ch.streams.map(s => strip({
+    u: s.url, h: s.headers, k: s.kodiprops, t: s.type, lb: s.lowBandwidth, sm: s.smooth, p: s.height || undefined, b: s.bitrateKbps || undefined,
+    q: s.variants.map(v => [v.kbps, v.height, v.codecs]),
+  })) })),
+}));
 
 const perCat = {};
 for (const ch of final) perCat[ch.category] = (perCat[ch.category] || 0) + 1;
