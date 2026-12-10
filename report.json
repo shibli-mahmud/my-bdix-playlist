@@ -1,0 +1,183 @@
+{
+  "built": "2026-12-10T16:25:40.596Z",
+  "sources": [
+    {
+      "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u",
+      "entries": 328
+    },
+    {
+      "source": "abusaeeidx/T-Sports-Playlist-Auto-Update/combine_playlist.m3u",
+      "entries": 12
+    },
+    {
+      "source": "ashik4u/mrgify-clean/playlist.m3u",
+      "entries": 311
+    },
+    {
+      "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u",
+      "entries": 1641
+    },
+    {
+      "source": "time2shine/Rokon-IPTV/playlist.m3u",
+      "entries": 1436
+    },
+    {
+      "source": "tunnabri-ops/BDIX-IPTV/bdix/playlist.m3u",
+      "entries": 315
+    },
+    {
+      "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u",
+      "entries": 601
+    },
+    {
+      "source": "tunnabri-ops/iptv-bangladesh/playlist_bangladesh.m3u8",
+      "entries": 11
+    },
+    {
+      "source": "shakil159951/bdix/playlist.m3u",
+      "entries": 601
+    },
+    {
+      "source": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/SHAHRIYAR-LIVE-TV-APP.m3u",
+      "entries": 506
+    },
+    {
+      "source": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/SHAHRIYAR-LIVE-TV.m3u",
+      "entries": 397
+    },
+    {
+      "source": "Mrbotrx/BD-OTT-PLAYLIST/output/BD-KB-IT.m3u",
+      "entries": 114
+    },
+    {
+      "source": "Mrbotrx/BD-OTT-PLAYLIST/kb_go_playlist.m3u8",
+      "entries": 16
+    },
+    {
+      "source": "Mrbotrx/BD-OTT-PLAYLIST/india/India_vip.m3u",
+      "entries": 394
+    },
+    {
+      "source": "Mrbotrx/BDXI_KB/playlists/BDXI.m3u8",
+      "entries": 813
+    },
+    {
+      "source": "Mrbotrx/BDXI_KB/playlists/Bangladesh.m3u8",
+      "entries": 27
+    },
+    {
+      "source": "Mrbotrx/BDXI_KB/KBC/KBC_playlist.m3u",
+      "entries": 723
+    },
+    {
+      "source": "Mrbotrx/VIP-m3u-playlist/Vip playlists/vip_kbpro.m3u8",
+      "entries": 220
+    },
+    {
+      "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u",
+      "entries": 924
+    },
+    {
+      "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u",
+      "entries": 1379
+    },
+    {
+      "source": "marufmoinuddin/iptv/tv.m3u",
+      "entries": 1744
+    },
+    {
+      "source": "marufmoinuddin/iptv/sportzfy.m3u",
+      "entries": 57
+    },
+    {
+      "source": "AhasanSheikhBangladeshi/iptv/BD TV README.m3u",
+      "entries": 141
+    },
+    {
+      "source": "alltvbd/bd_iptv/mytv.m3u",
+      "entries": 101
+    },
+    {
+      "source": "justjibon/NAZ-IPTV/playlist.m3u",
+      "entries": 127
+    },
+    {
+      "source": "ayaannm2007/turagnet-bdix-livetv/turagnet-bdix-livetv.m3u",
+      "entries": 77
+    },
+    {
+      "source": "rmia41735-commits/BDIX-Live-TV/Sport_S1.m3u",
+      "entries": 37
+    },
+    {
+      "source": "ishtee/bangla-iptv/bangla-iptv-list.m3u",
+      "entries": 12
+    },
+    {
+      "source": "TariqueRahman/bangladesh-iptv-live-tv/South_Asian_Live_TV_US.m3u",
+      "entries": 143
+    }
+  ],
+  "totals": {
+    "entries": 13208,
+    "testedUrls": 5532,
+    "workingUrls": 2906,
+    "channels": 2058,
+    "smoothChannels": 1761
+  },
+  "perCategory": {
+    "Live Events": 1,
+    "Bangla": 83,
+    "Bangla News": 16,
+    "Sports": 310,
+    "Indian Bangla": 38,
+    "Hindi": 189,
+    "English": 274,
+    "Movies": 135,
+    "News": 350,
+    "Kids": 168,
+    "Documentary": 103,
+    "Music": 176,
+    "Religious": 108,
+    "Radio": 15,
+    "Others": 92
+  },
+  "failureReasons": {
+    "timeout": 1582,
+    "HTTP 404": 412,
+    "HTTP 403": 328,
+    "ENOTFOUND": 106,
+    "HTTP 451": 38,
+    "HTTP 400": 26,
+    "UND_ERR_SOCKET": 21,
+    "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR": 17,
+    "CERT_HAS_EXPIRED": 13,
+    "HTTP 512": 9,
+    "stream sent too little data": 7,
+    "HTTP 500": 7,
+    "ECONNREFUSED": 6,
+    "HTTP 429": 6,
+    "HTTP 503": 5,
+    "HTTP 401": 5,
+    "HTTP 504": 4,
+    "EAI_AGAIN": 4,
+    "no segments": 3,
+    "ECONNRESET": 3,
+    "HTTP 530": 3,
+    "ERR_TLS_CERT_ALTNAME_INVALID": 3,
+    "UNABLE_TO_GET_ISSUER_CERT_LOCALLY": 2,
+    "got a web page, not video": 2,
+    "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE": 2,
+    "HTTP 502": 2,
+    "Request cannot be constructed from a URL that includes credentials: https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8": 1,
+    "fetch failed": 1,
+    "Request cannot be constructed from a URL that includes credentials: https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/playlist.m3u8": 1,
+    "Request cannot be constructed from a URL that includes credentials: https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/gnnnews-181/playlist.m3u8": 1,
+    "Request cannot be constructed from a URL that includes credentials: https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/Neo-110/playlist.m3u8": 1,
+    "Request cannot be constructed from a URL that includes credentials: https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/lhrrang-179/playlist.m3u8": 1,
+    "Request cannot be constructed from a URL that includes credentials: https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/time-news-172/playlist.m3u8": 1,
+    "UNABLE_TO_VERIFY_LEAF_SIGNATURE": 1,
+    "Cannot read properties of null (reading 'getReader')": 1,
+    "HTTP 513": 1
+  }
+}
