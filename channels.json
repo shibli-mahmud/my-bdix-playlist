@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:25:40.596Z",
+  "updated": "2026-12-10T16:39:15.193Z",
   "categories": [
     "Live Events",
     "Bangla",
@@ -86,6 +86,17 @@
           "bitrateKbps": 1440,
           "startMs": 4367,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://103.172.152.218:8086/0.ts",
+          "headers": {},
+          "kodiprops": [],
+          "type": "direct",
+          "smooth": true,
+          "speedKbps": 1104,
+          "bitrateKbps": 0,
+          "startMs": 4433,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -117,6 +128,17 @@
           "bitrateKbps": 935,
           "startMs": 6962,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 6032,
+          "bitrateKbps": 1027,
+          "startMs": 13209,
+          "source": "Mrbotrx/BD-OTT-PLAYLIST/output/BD-KB-IT.m3u"
         }
       ]
     },
@@ -647,6 +669,28 @@
           "bitrateKbps": 147,
           "startMs": 2571,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2060,
+          "bitrateKbps": 1674,
+          "startMs": 5000,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 3440,
+          "bitrateKbps": 4938,
+          "startMs": 8063,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -718,6 +762,17 @@
           "bitrateKbps": 2130,
           "startMs": 21211,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 2222,
+          "bitrateKbps": 4497,
+          "startMs": 6236,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -748,6 +803,28 @@
           "speedKbps": 8062,
           "bitrateKbps": 2156,
           "startMs": 2505,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4939,
+          "bitrateKbps": 2565,
+          "startMs": 5279,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://app.ncare.live/live-orgin/channels.stream/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1351,
+          "bitrateKbps": 2137,
+          "startMs": 10947,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -820,6 +897,28 @@
           "bitrateKbps": 1019,
           "startMs": 3617,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2708,
+          "bitrateKbps": 1332,
+          "startMs": 6774,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 3727,
+          "bitrateKbps": 5768,
+          "startMs": 4762,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -1133,6 +1232,17 @@
           "bitrateKbps": 1627,
           "startMs": 4976,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://190.93.224.42/GLOBAL/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 6927,
+          "bitrateKbps": 5853,
+          "startMs": 6585,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -1346,6 +1456,17 @@
           "bitrateKbps": 537,
           "startMs": 6289,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 4855,
+          "bitrateKbps": 4604,
+          "startMs": 7392,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -1377,6 +1498,39 @@
           "bitrateKbps": 936,
           "startMs": 2055,
           "source": "Mrbotrx/BD-OTT-PLAYLIST/output/BD-KB-IT.m3u"
+        },
+        {
+          "url": "https://mtv.sunplex.live/MAASRANGA/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4947,
+          "bitrateKbps": 2017,
+          "startMs": 3695,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 3185,
+          "bitrateKbps": 5755,
+          "startMs": 5587,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://103.118.76.228/MAASRANGA-TVtest/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1539,
+          "bitrateKbps": 1961,
+          "startMs": 8830,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -1521,6 +1675,17 @@
           "bitrateKbps": 1180,
           "startMs": 6922,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/XMpHxfjhxdhxjh/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 6338,
+          "bitrateKbps": 1278,
+          "startMs": 11449,
+          "source": "Mrbotrx/BD-OTT-PLAYLIST/output/BD-KB-IT.m3u"
         }
       ]
     },
@@ -1583,6 +1748,17 @@
           "bitrateKbps": 1324,
           "startMs": 15148,
           "source": "Mrbotrx/BD-OTT-PLAYLIST/output/BD-KB-IT.m3u"
+        },
+        {
+          "url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/411.ts",
+          "headers": {},
+          "kodiprops": [],
+          "type": "direct",
+          "smooth": true,
+          "speedKbps": 559,
+          "bitrateKbps": 0,
+          "startMs": 9323,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -1685,6 +1861,39 @@
           "bitrateKbps": 890,
           "startMs": 3743,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5332,
+          "bitrateKbps": 1548,
+          "startMs": 3768,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen5.aynaott.com/xV4jEfdbtundrhurntd/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5539,
+          "bitrateKbps": 2733,
+          "startMs": 4544,
+          "source": "Mrbotrx/BD-OTT-PLAYLIST/output/BD-KB-IT.m3u"
+        },
+        {
+          "url": "https://cdn4.skygo.mn/live/disk1/NTVHD/DASH-FTA/NTVHD.mpd",
+          "headers": {},
+          "kodiprops": [],
+          "type": "dash",
+          "smooth": true,
+          "speedKbps": 0,
+          "bitrateKbps": 0,
+          "startMs": 2770,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -1867,6 +2076,28 @@
           "bitrateKbps": 4326,
           "startMs": 461,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "http://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 36133,
+          "bitrateKbps": 4363,
+          "startMs": 512,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3415,
+          "bitrateKbps": 1243,
+          "startMs": 2086,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -1918,6 +2149,39 @@
           "bitrateKbps": 1487,
           "startMs": 1315,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen5.aynaott.com/ba47dHpDk3Se/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5187,
+          "bitrateKbps": 1497,
+          "startMs": 3733,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/rtv/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4159,
+          "bitrateKbps": 1497,
+          "startMs": 4479,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 6493,
+          "bitrateKbps": 6821,
+          "startMs": 4380,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -2344,6 +2608,17 @@
           "bitrateKbps": 1492,
           "startMs": 11905,
           "source": "Mrbotrx/BD-OTT-PLAYLIST/output/BD-KB-IT.m3u"
+        },
+        {
+          "url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/423.ts",
+          "headers": {},
+          "kodiprops": [],
+          "type": "direct",
+          "smooth": true,
+          "speedKbps": 2196,
+          "bitrateKbps": 0,
+          "startMs": 4461,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -2406,6 +2681,17 @@
           "bitrateKbps": 4176,
           "startMs": 6560,
           "source": "AhasanSheikhBangladeshi/iptv/BD TV README.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/KGdZEdA7qzsdtjusdrjhadjhdh/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 13262,
+          "bitrateKbps": 1369,
+          "startMs": 11694,
+          "source": "Mrbotrx/BD-OTT-PLAYLIST/output/BD-KB-IT.m3u"
         }
       ]
     },
@@ -2437,6 +2723,17 @@
           "bitrateKbps": 767,
           "startMs": 5309,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/dsrhshRnsfmjsfj/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4597,
+          "bitrateKbps": 1666,
+          "startMs": 12277,
+          "source": "Mrbotrx/BD-OTT-PLAYLIST/output/BD-KB-IT.m3u"
         }
       ]
     },
@@ -2488,6 +2785,17 @@
           "bitrateKbps": 4176,
           "startMs": 4906,
           "source": "AhasanSheikhBangladeshi/iptv/BD TV README.m3u"
+        },
+        {
+          "url": "https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1746,
+          "bitrateKbps": 1203,
+          "startMs": 8190,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -3081,6 +3389,17 @@
           "bitrateKbps": 47,
           "startMs": 3482,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2715,
+          "bitrateKbps": 1025,
+          "startMs": 6020,
+          "source": "Mrbotrx/BD-OTT-PLAYLIST/output/BD-KB-IT.m3u"
         }
       ]
     },
@@ -3111,6 +3430,17 @@
           "speedKbps": 7905,
           "bitrateKbps": 4047,
           "startMs": 7911,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://s.only4.tv/5588/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1743,
+          "bitrateKbps": 2060,
+          "startMs": 10764,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -3295,6 +3625,39 @@
           "speedKbps": 936,
           "bitrateKbps": 364,
           "startMs": 6117,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1305,
+          "bitrateKbps": 370,
+          "startMs": 6197,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 915,
+          "bitrateKbps": 370,
+          "startMs": 6373,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 885,
+          "bitrateKbps": 370,
+          "startMs": 6691,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -3767,6 +4130,39 @@
           "bitrateKbps": 768,
           "startMs": 866,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 35194,
+          "bitrateKbps": 4890,
+          "startMs": 1167,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/tracks-v1a1/mono.ts.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 24459,
+          "bitrateKbps": 0,
+          "startMs": 1474,
+          "source": "TariqueRahman/bangladesh-iptv-live-tv/South_Asian_Live_TV_US.m3u"
+        },
+        {
+          "url": "https://d1nj4u39ja4cn0.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/418.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5245,
+          "bitrateKbps": 806,
+          "startMs": 4320,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -4044,6 +4440,39 @@
           "bitrateKbps": 1199,
           "startMs": 1163,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/280/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 22185,
+          "bitrateKbps": 3508,
+          "startMs": 1304,
+          "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
+        },
+        {
+          "url": "https://mumbai-edge.smartplaytv.in/DDSports/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 20908,
+          "bitrateKbps": 2763,
+          "startMs": 1308,
+          "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
+        },
+        {
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5576,
+          "bitrateKbps": 403,
+          "startMs": 1688,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -4195,6 +4624,17 @@
           "bitrateKbps": 957,
           "startMs": 2006,
           "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
+        },
+        {
+          "url": "https://d29uu6lcvq8u18.cloudfront.net/out/v1/0fc428527c0b4981900340462bc9e390/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 7901,
+          "bitrateKbps": 1043,
+          "startMs": 2710,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -4226,6 +4666,39 @@
           "bitrateKbps": 1340,
           "startMs": 1551,
           "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://tvsen5.aynaott.com/espn/index.m3u8?e=1780847979&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=c587eb7032072ce7e4af45ef1f798063",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 6712,
+          "bitrateKbps": 1429,
+          "startMs": 2152,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen5.aynaott.com/espn/index.m3u8?e=1784102528&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d701f3665e12964090ddd656a9a89c29",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4396,
+          "bitrateKbps": 1340,
+          "startMs": 3109,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://s2.bufaloweb.com/bufalo5/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 816,
+          "bitrateKbps": 674,
+          "startMs": 7050,
+          "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
         }
       ]
     },
@@ -4339,6 +4812,17 @@
           "bitrateKbps": 2815,
           "startMs": 6153,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://181.78.49.113:9999/play/a07e/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1196,
+          "bitrateKbps": 2679,
+          "startMs": 8711,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -4401,6 +4885,28 @@
           "bitrateKbps": 0,
           "startMs": 7840,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://s2.bufaloweb.com/bufalo7/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1588,
+          "bitrateKbps": 2755,
+          "startMs": 6343,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://181.78.49.113:9999/play/a07f/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1751,
+          "bitrateKbps": 4567,
+          "startMs": 11014,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -4431,6 +4937,39 @@
           "speedKbps": 714,
           "bitrateKbps": 0,
           "startMs": 7221,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://s2.bufaloweb.com/bufalo8/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 838,
+          "bitrateKbps": 2912,
+          "startMs": 8230,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://45.228.234.30:16000/play/a00r/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1120,
+          "bitrateKbps": 1704,
+          "startMs": 10538,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://38.226.49.253:8000/play/a05p/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 848,
+          "bitrateKbps": 2375,
+          "startMs": 12288,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -4714,6 +5253,17 @@
           "bitrateKbps": 3502,
           "startMs": 6546,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 665,
+          "bitrateKbps": 610,
+          "startMs": 7176,
+          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
         }
       ]
     },
@@ -4856,6 +5406,28 @@
           "bitrateKbps": 759,
           "startMs": 4991,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1858,
+          "bitrateKbps": 1087,
+          "startMs": 6948,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 882,
+          "bitrateKbps": 1215,
+          "startMs": 11376,
+          "source": "marufmoinuddin/iptv/tv.m3u"
         }
       ]
     },
@@ -5089,6 +5661,24 @@
           "bitrateKbps": 960,
           "startMs": 3732,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/enc/ajfoeddkbz/out/v1/b78800b9b2304879b15843f455836829/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "kodiprops": [
+            "#KODIPROP:inputstream=inputstream.adaptive",
+            "#KODIPROP:inputstream.adaptive.manifest_type=mpd",
+            "#KODIPROP:inputstream.adaptive.license_type=clearkey",
+            "#KODIPROP:inputstream.adaptive.license_key=f6564ec2aee819046328a0e153be574d:ff46a8a1031eb27ef22576a077c98ab7"
+          ],
+          "type": "dash",
+          "smooth": true,
+          "speedKbps": 0,
+          "bitrateKbps": 0,
+          "startMs": 400,
+          "source": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/SHAHRIYAR-LIVE-TV-APP.m3u"
         }
       ]
     },
@@ -5140,6 +5730,17 @@
           "bitrateKbps": 1177,
           "startMs": 2619,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1780847979&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=83fb0b4247b216514fb08e44af64bee0",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3937,
+          "bitrateKbps": 1125,
+          "startMs": 2895,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -5201,6 +5802,17 @@
           "speedKbps": 4306,
           "bitrateKbps": 926,
           "startMs": 3654,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://amg01074-fueltv-fueltvemeaen-sportstribal-n7krp.amagi.tv/ts-eu-w1-n2/playlist/amg01074-fueltv-fueltvemeaen-sportstribal/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2548,
+          "bitrateKbps": 998,
+          "startMs": 6492,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -5316,6 +5928,17 @@
           "bitrateKbps": 0,
           "startMs": 7037,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://45.5.116.228:8000/play/a0h1/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1697,
+          "bitrateKbps": 2526,
+          "startMs": 8290,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
         }
       ]
     },
@@ -5447,6 +6070,17 @@
           "bitrateKbps": 839,
           "startMs": 3557,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://sportstri-hncfree-sportstribal-rb7j8.amagi.tv/playlist/sportstri-hncfree-sportstribal/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3622,
+          "bitrateKbps": 957,
+          "startMs": 3995,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
         }
       ]
     },
@@ -6642,6 +7276,39 @@
           "bitrateKbps": 1461,
           "startMs": 329,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1059,
+          "bitrateKbps": 170,
+          "startMs": 2025,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5400,
+          "bitrateKbps": 1562,
+          "startMs": 3494,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://103.16.24.4:8083/4.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5528,
+          "bitrateKbps": 4206,
+          "startMs": 4176,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -6854,6 +7521,39 @@
           "speedKbps": 3481,
           "bitrateKbps": 411,
           "startMs": 3547,
+          "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
+        },
+        {
+          "url": "https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2491,
+          "bitrateKbps": 341,
+          "startMs": 6034,
+          "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
+        },
+        {
+          "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2475,
+          "bitrateKbps": 642,
+          "startMs": 6918,
+          "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
+        },
+        {
+          "url": "https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1170,
+          "bitrateKbps": 439,
+          "startMs": 7869,
           "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
         }
       ]
@@ -7379,6 +8079,28 @@
           "bitrateKbps": 0,
           "startMs": 90,
           "source": "marufmoinuddin/iptv/sportzfy.m3u"
+        },
+        {
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zbc6muqib6/out/v1/f5774813052f4d5499e7611d0db33b2f/cenc.mpd",
+          "headers": {},
+          "kodiprops": [],
+          "type": "dash",
+          "smooth": true,
+          "speedKbps": 0,
+          "bitrateKbps": 0,
+          "startMs": 465,
+          "source": "marufmoinuddin/iptv/sportzfy.m3u"
+        },
+        {
+          "url": "https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd",
+          "headers": {},
+          "kodiprops": [],
+          "type": "dash",
+          "smooth": true,
+          "speedKbps": 0,
+          "bitrateKbps": 0,
+          "startMs": 4925,
+          "source": "marufmoinuddin/iptv/sportzfy.m3u"
         }
       ]
     },
@@ -7721,6 +8443,39 @@
           "bitrateKbps": 446,
           "startMs": 2947,
           "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
+        },
+        {
+          "url": "https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 10778,
+          "bitrateKbps": 5208,
+          "startMs": 3058,
+          "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
+        },
+        {
+          "url": "https://sportsgrid-klowdtv.amagi.tv/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4075,
+          "bitrateKbps": 617,
+          "startMs": 3921,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://mumbai-edge.smartplaytv.in/SportsGrid/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 8028,
+          "bitrateKbps": 5008,
+          "startMs": 4381,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
         }
       ]
     },
@@ -8124,6 +8879,17 @@
           "bitrateKbps": 0,
           "startMs": 3019,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/130714.ts",
+          "headers": {},
+          "kodiprops": [],
+          "type": "direct",
+          "smooth": true,
+          "speedKbps": 1674,
+          "bitrateKbps": 0,
+          "startMs": 4068,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -8154,6 +8920,28 @@
           "speedKbps": 4671,
           "bitrateKbps": 2062,
           "startMs": 4783,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/talkSPORT/index.m3u8?e=1784102522&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=a3506be66a1595e3d3572c6fc3547dc7",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4050,
+          "bitrateKbps": 2180,
+          "startMs": 5854,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1026,
+          "bitrateKbps": 1183,
+          "startMs": 10286,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
@@ -8589,6 +9377,28 @@
           "bitrateKbps": 1037,
           "startMs": 1989,
           "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
+        },
+        {
+          "url": "https://tracesportstars-klowdtv.amagi.tv/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2432,
+          "bitrateKbps": 410,
+          "startMs": 2901,
+          "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
+        },
+        {
+          "url": "https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2698,
+          "bitrateKbps": 1863,
+          "startMs": 3353,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
         }
       ]
     },
@@ -8640,6 +9450,17 @@
           "bitrateKbps": 927,
           "startMs": 2658,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen7.aynaott.com/tsn1/index.m3u8?e=1784102517&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=875a4be5959340b6ce790a1dcac84130",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2515,
+          "bitrateKbps": 750,
+          "startMs": 3185,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -8671,6 +9492,17 @@
           "bitrateKbps": 843,
           "startMs": 2302,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen7.aynaott.com/tsn2/index.m3u8?e=1784102518&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7cba9240a1b91322266a3f7c57824bb3",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2935,
+          "bitrateKbps": 1221,
+          "startMs": 4223,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -8702,6 +9534,17 @@
           "bitrateKbps": 900,
           "startMs": 2525,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen7.aynaott.com/tsn3/index.m3u8?e=1784102519&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7198307d4f6898a7cd02e15c336fa0ae",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3007,
+          "bitrateKbps": 1407,
+          "startMs": 4707,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -9146,6 +9989,17 @@
           "bitrateKbps": 4782,
           "startMs": 10474,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://181.78.211.244:8005/play/a0am/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1693,
+          "bitrateKbps": 4161,
+          "startMs": 13626,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
         }
       ]
     },
@@ -9477,6 +10331,28 @@
           "bitrateKbps": 3265,
           "startMs": 698,
           "source": "TariqueRahman/bangladesh-iptv-live-tv/South_Asian_Live_TV_US.m3u"
+        },
+        {
+          "url": "https://amg01412-xiaomiasia-abpananda-xiaomi-lzyzw.amagi.tv/playlist/amg01412-xiaomiasia-abpananda-xiaomi/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 28852,
+          "bitrateKbps": 630,
+          "startMs": 1058,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://amg01448-samsungin-abpananda-samsungin-ad-pw.amagi.tv/playlist/amg01448-samsungin-abpananda-samsungin/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2616,
+          "bitrateKbps": 581,
+          "startMs": 3886,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -9681,6 +10557,39 @@
           "bitrateKbps": 516,
           "startMs": 3803,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 924,
+          "bitrateKbps": 271,
+          "startMs": 4510,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/197/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 8354,
+          "bitrateKbps": 3543,
+          "startMs": 18357,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://103.175.73.12:8080/live/197/197_0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 2068,
+          "bitrateKbps": 2158,
+          "startMs": 5798,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -9712,6 +10621,28 @@
           "bitrateKbps": 827,
           "startMs": 6623,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4281,
+          "bitrateKbps": 3435,
+          "startMs": 7465,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://iptvlive.ahmed-bd-org.workers.dev/enter-10-bangla-1/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 2376,
+          "bitrateKbps": 3545,
+          "startMs": 9469,
+          "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
         }
       ]
     },
@@ -9813,6 +10744,39 @@
           "speedKbps": 12885,
           "bitrateKbps": 1455,
           "startMs": 1188,
+          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/kolkatatv/index.m3u8?e=1780847980&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=5da5b79dbbab2f972e3dba45540b88cf",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5252,
+          "bitrateKbps": 1305,
+          "startMs": 2547,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/kolkatatv/index.m3u8?e=1784102634&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7dd61eff112afc871fa5ff030faacde9",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 10236,
+          "bitrateKbps": 1310,
+          "startMs": 46092,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://cdn.ottlive.co.in/kolkatatv/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 530,
+          "bitrateKbps": 513,
+          "startMs": 9966,
           "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
         }
       ]
@@ -9996,6 +10960,39 @@
           "bitrateKbps": 540,
           "startMs": 752,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/cd43b1d37c5c1d920dcaccd8e7dfd3d0/0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3274,
+          "bitrateKbps": 686,
+          "startMs": 2277,
+          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "http://103.175.73.12:8080/live/198/198_0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4732,
+          "bitrateKbps": 2188,
+          "startMs": 2677,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/5552ef1c-ee8a-4743-8321-08b260d3b1f3/0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3085,
+          "bitrateKbps": 726,
+          "startMs": 3226,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -10107,6 +11104,28 @@
           "bitrateKbps": 728,
           "startMs": 2845,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2439,
+          "bitrateKbps": 1997,
+          "startMs": 6800,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/cd43b1d37c5c1d920dcaccd8e7dfd3d0/2.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 5264,
+          "bitrateKbps": 5061,
+          "startMs": 6622,
+          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
         }
       ]
     },
@@ -10138,6 +11157,28 @@
           "bitrateKbps": 1259,
           "startMs": 2780,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://live-stream.utkalbongo.com/utkalbongo/stream9/hls/sanandanewslive.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 7764,
+          "bitrateKbps": 2782,
+          "startMs": 3288,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://115.187.41.216:8080/sanandatv.ts",
+          "headers": {},
+          "kodiprops": [],
+          "type": "direct",
+          "smooth": true,
+          "speedKbps": 1278,
+          "bitrateKbps": 0,
+          "startMs": 3512,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -10168,6 +11209,28 @@
           "speedKbps": 16420,
           "bitrateKbps": 2291,
           "startMs": 1187,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/379/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 33264,
+          "bitrateKbps": 1861,
+          "startMs": 1385,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1486,
+          "bitrateKbps": 1997,
+          "startMs": 10215,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -10313,6 +11376,39 @@
           "bitrateKbps": 650,
           "startMs": 789,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://vg-tv9yupp.vgcdn.net/vglive-sk-349214/v1/019dfcc139501567ee93770f7da98/019dfcc65a271ea55784752988543/main.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 17180,
+          "bitrateKbps": 447,
+          "startMs": 1602,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://amg01106-amg01106c1-amgplt0747.playout.now3.amagi.tv/amg01106c1/hls.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4540,
+          "bitrateKbps": 490,
+          "startMs": 2728,
+          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/playlist/amg01448-samsungin-tv9bangla-samsungin/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4447,
+          "bitrateKbps": 461,
+          "startMs": 3101,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -10344,6 +11440,28 @@
           "bitrateKbps": 517,
           "startMs": 1599,
           "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://d2dsoyvkr33m05.cloudfront.net/index_5.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 12368,
+          "bitrateKbps": 1783,
+          "startMs": 1951,
+          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://d2dsoyvkr33m05.cloudfront.net/index_1.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 21266,
+          "bitrateKbps": 1648,
+          "startMs": 7122,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -10374,6 +11492,39 @@
           "speedKbps": 8753,
           "bitrateKbps": 899,
           "startMs": 2274,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5081,
+          "bitrateKbps": 899,
+          "startMs": 2450,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ahan443/vibe-tv/refs/heads/main/ZeeBanglaHD.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3958,
+          "bitrateKbps": 899,
+          "startMs": 2607,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://103.16.24.4:8083/12.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4711,
+          "bitrateKbps": 3095,
+          "startMs": 4628,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -10637,6 +11788,17 @@
           "bitrateKbps": 2070,
           "startMs": 1026,
           "source": "TariqueRahman/bangladesh-iptv-live-tv/South_Asian_Live_TV_US.m3u"
+        },
+        {
+          "url": "https://anjan.vstream.online/anjanorg/ngrp:anjan_hdall/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1143,
+          "bitrateKbps": 767,
+          "startMs": 7598,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -10963,6 +12125,17 @@
           "bitrateKbps": 1780,
           "startMs": 8306,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://lamhas.net/bollywoodmasala/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1481,
+          "bitrateKbps": 1805,
+          "startMs": 10670,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -11287,6 +12460,39 @@
           "bitrateKbps": 534,
           "startMs": 4452,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/17/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1823,
+          "bitrateKbps": 1280,
+          "startMs": 4714,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://streams.tangotv.in/DANGAL/ORIGIN/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2707,
+          "bitrateKbps": 2001,
+          "startMs": 13880,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://live-dangal.akamaized.net/liveabr/pub-iodang10p4al/live_720p/chunks.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 4464,
+          "bitrateKbps": 3735,
+          "startMs": 8266,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -11318,6 +12524,39 @@
           "bitrateKbps": 613,
           "startMs": 1813,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/18/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 8034,
+          "bitrateKbps": 952,
+          "startMs": 1934,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/U8SSRsqP/index.m3u8?e=1784102594&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=e51e1a1419a8e13a78b319b915184125",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 17862,
+          "bitrateKbps": 1318,
+          "startMs": 6428,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "http://103.175.73.12:8080/live/18/18_0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 2537,
+          "bitrateKbps": 2219,
+          "startMs": 5154,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -11348,6 +12587,17 @@
           "speedKbps": 894,
           "bitrateKbps": 299,
           "startMs": 3723,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://cdn.pishow.tv/ott/live/32/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1247,
+          "bitrateKbps": 546,
+          "startMs": 3724,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -11617,6 +12867,28 @@
           "bitrateKbps": 403,
           "startMs": 1752,
           "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4411,
+          "bitrateKbps": 393,
+          "startMs": 2875,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/575/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 4206,
+          "bitrateKbps": 6085,
+          "startMs": 7960,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -11648,6 +12920,28 @@
           "bitrateKbps": 543,
           "startMs": 1545,
           "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ceda14583477426aa162a65392d8ea07/index_6.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 10352,
+          "bitrateKbps": 2345,
+          "startMs": 1777,
+          "source": "AhasanSheikhBangladeshi/iptv/BD TV README.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/119/119_0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5722,
+          "bitrateKbps": 3511,
+          "startMs": 3216,
+          "source": "Mrbotrx/BD-OTT-PLAYLIST/india/India_vip.m3u"
         }
       ]
     },
@@ -11699,6 +12993,28 @@
           "bitrateKbps": 278,
           "startMs": 784,
           "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e8c3741f8c154d3185831f4e31777fb2/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2249,
+          "bitrateKbps": 424,
+          "startMs": 2640,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://cdn.pishow.tv/ott/live/1617/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 961,
+          "bitrateKbps": 629,
+          "startMs": 4483,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -11730,6 +13046,17 @@
           "bitrateKbps": 1269,
           "startMs": 2079,
           "source": "AhasanSheikhBangladeshi/iptv/BD TV README.m3u"
+        },
+        {
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2448,
+          "bitrateKbps": 366,
+          "startMs": 2610,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -11761,6 +13088,17 @@
           "bitrateKbps": 528,
           "startMs": 533,
           "source": "Mrbotrx/VIP-m3u-playlist/Vip playlists/vip_kbpro.m3u8"
+        },
+        {
+          "url": "https://mumbai-edge.smartplaytv.in/DDKisan/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 27704,
+          "bitrateKbps": 1099,
+          "startMs": 1097,
+          "source": "Mrbotrx/BDXI_KB/playlists/BDXI.m3u8"
         }
       ]
     },
@@ -11791,6 +13129,17 @@
           "speedKbps": 1663,
           "bitrateKbps": 426,
           "startMs": 4095,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://cdn.pishow.tv/ott/live/31/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4119,
+          "bitrateKbps": 540,
+          "startMs": 5095,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -11958,6 +13307,17 @@
           "bitrateKbps": 947,
           "startMs": 5116,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/384/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 9530,
+          "bitrateKbps": 5716,
+          "startMs": 13952,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -11988,6 +13348,28 @@
           "speedKbps": 5356,
           "bitrateKbps": 254,
           "startMs": 1031,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/5b6bbbf682b741ecbe279f75a4a9a3e6/index.m3u8?",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2086,
+          "bitrateKbps": 366,
+          "startMs": 1668,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://cdn.pishow.tv/ott/live/34/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3880,
+          "bitrateKbps": 552,
+          "startMs": 6018,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -12326,6 +13708,28 @@
           "bitrateKbps": 1406,
           "startMs": 2874,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3679,
+          "bitrateKbps": 690,
+          "startMs": 4656,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://103.175.73.12:8080/live/159/159_0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1755,
+          "bitrateKbps": 2282,
+          "startMs": 6897,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -12356,6 +13760,17 @@
           "speedKbps": 1561,
           "bitrateKbps": 832,
           "startMs": 6706,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/471/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 4801,
+          "bitrateKbps": 4181,
+          "startMs": 17744,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -12672,6 +14087,39 @@
           "bitrateKbps": 2186,
           "startMs": 2612,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://cdn.pishow.tv/ott/live/1459/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4654,
+          "bitrateKbps": 532,
+          "startMs": 2752,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://tvsen3.aynaott.com/VamXuQH8/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2339,
+          "bitrateKbps": 1025,
+          "startMs": 3912,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4568,
+          "bitrateKbps": 3574,
+          "startMs": 7314,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -12703,6 +14151,39 @@
           "bitrateKbps": 142,
           "startMs": 2945,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://streams.tangotv.in/GOLDMINESBOLLYWOOD/ORIGIN/tracks-v1a1/mono.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3153,
+          "bitrateKbps": 2021,
+          "startMs": 5261,
+          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "http://103.175.73.12:8080/live/52/52_0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 2637,
+          "bitrateKbps": 2275,
+          "startMs": 4743,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://streams.tangotv.in/GOLDMINESBOLLYWOOD/ORIGIN/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1759,
+          "bitrateKbps": 1993,
+          "startMs": 7948,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -12885,6 +14366,17 @@
           "bitrateKbps": 485,
           "startMs": 3242,
           "source": "Mrbotrx/BD-OTT-PLAYLIST/india/India_vip.m3u"
+        },
+        {
+          "url": "https://cdn.ottlive.co.in/indiadailylive/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1312,
+          "bitrateKbps": 473,
+          "startMs": 5242,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
         }
       ]
     },
@@ -13009,6 +14501,17 @@
           "bitrateKbps": 2284,
           "startMs": 517,
           "source": "TariqueRahman/bangladesh-iptv-live-tv/South_Asian_Live_TV_US.m3u"
+        },
+        {
+          "url": "https://d1msejlow1t3l4.cloudfront.net/fta/jantv/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 6511,
+          "bitrateKbps": 2287,
+          "startMs": 2466,
+          "source": "Mrbotrx/BDXI_KB/playlists/BDXI.m3u8"
         }
       ]
     },
@@ -13262,6 +14765,39 @@
           "bitrateKbps": 1462,
           "startMs": 1414,
           "source": "justjibon/NAZ-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/23/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2577,
+          "bitrateKbps": 844,
+          "startMs": 2930,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2431,
+          "bitrateKbps": 1974,
+          "startMs": 6616,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8?e=1784102598&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=a7992b8a768b673dd9befef8df89c6e8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 8962,
+          "bitrateKbps": 1090,
+          "startMs": 52909,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -13292,6 +14828,39 @@
           "speedKbps": 4521,
           "bitrateKbps": 561,
           "startMs": 1429,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/mazhavilmanorama_nim_https/050522/mazhavilmanorama/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 6083,
+          "bitrateKbps": 514,
+          "startMs": 1483,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ad6c59acd03b4b5a9928e32d7fee66db/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1845,
+          "bitrateKbps": 335,
+          "startMs": 4904,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://mmtv-vglivessai.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/f8a0827f-030f-4a0d-b7e5-338996c09a5b/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2378,
+          "bitrateKbps": 679,
+          "startMs": 5985,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -13654,6 +15223,17 @@
           "speedKbps": 7180,
           "bitrateKbps": 953,
           "startMs": 1989,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://streams.tangotv.in/RENGONI/ORIGIN/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 2232,
+          "bitrateKbps": 1965,
+          "startMs": 6059,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -14889,6 +16469,28 @@
           "bitrateKbps": 1386,
           "startMs": 2540,
           "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://amg01412-xiaomiasia-zeebusiness-xiaomi-ywrtm.amagi.tv/playlist/amg01412-xiaomiasia-zeebusiness-xiaomi/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1608,
+          "bitrateKbps": 523,
+          "startMs": 4696,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee_business/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/af1b3fa3-f56d-4741-9c63-78409a798988/main.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 478,
+          "bitrateKbps": 481,
+          "startMs": 9763,
+          "source": "Mrbotrx/BD-OTT-PLAYLIST/india/India_vip.m3u"
         }
       ]
     },
@@ -15081,6 +16683,17 @@
           "speedKbps": 5690,
           "bitrateKbps": 1083,
           "startMs": 2991,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4011,
+          "bitrateKbps": 2017,
+          "startMs": 5833,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -15313,6 +16926,17 @@
           "bitrateKbps": 2203,
           "startMs": 8218,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://mumt07.tangotv.in/zHjX9OFlAMRITATV/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1454,
+          "bitrateKbps": 2003,
+          "startMs": 7521,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -15404,6 +17028,17 @@
           "bitrateKbps": 1209,
           "startMs": 3904,
           "source": "Mrbotrx/BD-OTT-PLAYLIST/output/BD-KB-IT.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/axs/index.m3u8?e=1780847980&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=711bab9ddc41121997a8b0d03debfd8c",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 28807,
+          "bitrateKbps": 1083,
+          "startMs": 9289,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -15835,6 +17470,17 @@
           "bitrateKbps": 1149,
           "startMs": 1249,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://tvsen7.aynaott.com/cbs/index.m3u8?e=1780847981&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=dd992418727a4beb7700d3f66a1442bf",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 11984,
+          "bitrateKbps": 989,
+          "startMs": 4002,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -16097,6 +17743,17 @@
           "bitrateKbps": 914,
           "startMs": 1101,
           "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://tvsen7.aynaott.com/cooking/index.m3u8?e=1780847981&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=0c3f908f622061595c88a70a67b7247e",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 8053,
+          "bitrateKbps": 1122,
+          "startMs": 4975,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -16128,6 +17785,28 @@
           "bitrateKbps": 446,
           "startMs": 3261,
           "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://d2fm99ft1zcnjm.cloudfront.net/playlist/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4229,
+          "bitrateKbps": 434,
+          "startMs": 3281,
+          "source": "marufmoinuddin/iptv/tv.m3u"
+        },
+        {
+          "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2790,
+          "bitrateKbps": 458,
+          "startMs": 4918,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -16301,6 +17980,39 @@
           "bitrateKbps": 1525,
           "startMs": 762,
           "source": "TariqueRahman/bangladesh-iptv-live-tv/South_Asian_Live_TV_US.m3u"
+        },
+        {
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1890,
+          "bitrateKbps": 394,
+          "startMs": 3272,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 6418,
+          "bitrateKbps": 3489,
+          "startMs": 6039,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/15/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5334,
+          "bitrateKbps": 4369,
+          "startMs": 16932,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -16483,6 +18195,17 @@
           "bitrateKbps": 800,
           "startMs": 1299,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://tvsen7.aynaott.com/epix/index.m3u8?e=1780847981&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=ef086dd0b1c0820b3b1c1a65600f1565",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 12155,
+          "bitrateKbps": 905,
+          "startMs": 5732,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -16605,6 +18328,17 @@
           "bitrateKbps": 1162,
           "startMs": 7550,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/foodnetwork/index.m3u8?e=1784102622&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=dabd0667017770543635be4bb1f63c22",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 48128,
+          "bitrateKbps": 1023,
+          "startMs": 20787,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -16707,6 +18441,17 @@
           "bitrateKbps": 1154,
           "startMs": 2663,
           "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://tvsen7.aynaott.com/fx/index.m3u8?e=1780847981&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=9f957279640ace7e1fc638e45a40f814",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 15052,
+          "bitrateKbps": 823,
+          "startMs": 6429,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -16798,6 +18543,17 @@
           "bitrateKbps": 1072,
           "startMs": 1454,
           "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://tvsen7.aynaott.com/hgtv/index.m3u8?e=1780847981&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=9f3275d51e45d5d3feb7ec7e56a00513",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 6653,
+          "bitrateKbps": 1335,
+          "startMs": 2126,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -17019,6 +18775,39 @@
           "speedKbps": 2165,
           "bitrateKbps": 638,
           "startMs": 4290,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/HUM/TV1/chunks_dvr.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2732,
+          "bitrateKbps": 1274,
+          "startMs": 6458,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://j6nfugukcl.gpcdn.net/tile_3/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 5009,
+          "bitrateKbps": 4834,
+          "startMs": 4799,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 590,
+          "bitrateKbps": 543,
+          "startMs": 11226,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -17366,6 +19155,17 @@
           "bitrateKbps": 881,
           "startMs": 1640,
           "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://tvsen7.aynaott.com/laff/index.m3u8?e=1780847981&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=fd928611e8eba753f0b737d7d54f2c1b",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 10900,
+          "bitrateKbps": 1554,
+          "startMs": 2365,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -18718,6 +20518,28 @@
           "bitrateKbps": 1038,
           "startMs": 6379,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://pitaara-lg.vgcdn.net/v1/vglive-sk-217489/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1321,
+          "bitrateKbps": 1038,
+          "startMs": 6878,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://vglivessai.akamaized.net/ptnr-lgtv/title-Pitaara_Comedy_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5a5410c0-1b79-4adc-9243-0139b249798b/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2715,
+          "bitrateKbps": 1056,
+          "startMs": 7656,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -19206,6 +21028,28 @@
           "bitrateKbps": 698,
           "startMs": 3191,
           "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/RDSSocialTV/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2769,
+          "bitrateKbps": 520,
+          "startMs": 4482,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/RDSSocialTV/index.m3u8?e=1780847980&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=1e9c55bd05614cdc47f30f6d8324b4c3",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 28825,
+          "bitrateKbps": 539,
+          "startMs": 9465,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -19483,6 +21327,39 @@
           "bitrateKbps": 501,
           "startMs": 1596,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/274/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4969,
+          "bitrateKbps": 1802,
+          "startMs": 2577,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://streams.tangotv.in/SHEMAROOTV/ORIGIN/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 6561,
+          "bitrateKbps": 2138,
+          "startMs": 3487,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://airtelapp.shemaroo.com/shemarootv/smil:shemarootvadp.smil/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5992,
+          "bitrateKbps": 2926,
+          "startMs": 6238,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -19513,6 +21390,39 @@
           "speedKbps": 26657,
           "bitrateKbps": 302,
           "startMs": 615,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://streams.tangotv.in/SHEMAROOUMANG/ORIGIN/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3385,
+          "bitrateKbps": 1997,
+          "startMs": 5636,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://airtelapp.shemaroo.com/shemarooumang/smil:shemarooumangadp.smil/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5842,
+          "bitrateKbps": 1628,
+          "startMs": 7430,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://mumt04.tangotv.in/m18aqlK4SHEMAROOUMANG/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1344,
+          "bitrateKbps": 1985,
+          "startMs": 27908,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -19685,6 +21595,17 @@
           "bitrateKbps": 2807,
           "startMs": 2439,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4597,
+          "bitrateKbps": 2803,
+          "startMs": 5192,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -20169,6 +22090,28 @@
           "bitrateKbps": 865,
           "startMs": 1734,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/tlc_hd/index.m3u8?e=1784102621&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=032b2c039214b5eb81d1d06aac66a512",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1887,
+          "bitrateKbps": 776,
+          "startMs": 40062,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://travelxp-travelxp-1-nz.samsung.wurl.tv/1200.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 989,
+          "bitrateKbps": 953,
+          "startMs": 8489,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -20512,6 +22455,17 @@
           "speedKbps": 2617,
           "bitrateKbps": 540,
           "startMs": 2023,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/223/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 7184,
+          "bitrateKbps": 3205,
+          "startMs": 3213,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -20966,6 +22920,17 @@
           "bitrateKbps": 1193,
           "startMs": 3155,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/ytv/index.m3u8?e=1784102618&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=984e9148885e8c2f8cc1fbbf456eaa27",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 43131,
+          "bitrateKbps": 860,
+          "startMs": 21485,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -21217,6 +23182,17 @@
           "bitrateKbps": 949,
           "startMs": 9174,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb543d19796c678e9cd43e66d2ef49a6f97d1fde1d6988693eb5518975d1073184bdfad39112b12d148f57d667656b554477ba599e2054a08b28d308706312779d86b17dc9ea4a4bed855a352bb17a0e32af5844927c4c278abe545bd37ff12e0615b10a3b046bc0b808fe254fc4815c8a62208caada7c3b285d599f0c08e1a557a7a983357ff1540e6a8c79bf1d3295907cac8a45ffd5804be51ad821a54bc0b0d1b1e165e7a60db7646598522c4d3072898503f3833de49ef2e15eed10962477bf398ab3876594e11ab869272081d240ea01c19920ce4c38b5049741be31e0408706bde842acacf48a0c1179ecfc0a307ce0c9a984ee2d73a53ead9dbf893a3cb8e6047442fe68da09222cdfa89843ca9043d6952b97bb64187791c315dbaeb385eea28405c9769d89a7ce4f252406280b8848bae004994ef97dbbc5072e4c4726fec2b5a553589688043438b51b6ecc167e75665fe91899da9f/38/1280x720_2657600/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 2430,
+          "bitrateKbps": 2394,
+          "startMs": 7300,
+          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
         }
       ]
     },
@@ -21530,6 +23506,28 @@
           "bitrateKbps": 1848,
           "startMs": 8146,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 2310,
+          "bitrateKbps": 2202,
+          "startMs": 8492,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://mumt06.tangotv.in/qYyB8fXVB4UMOVIES/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1868,
+          "bitrateKbps": 2057,
+          "startMs": 10145,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -21581,6 +23579,39 @@
           "bitrateKbps": 468,
           "startMs": 1164,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/646/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5884,
+          "bitrateKbps": 3396,
+          "startMs": 3835,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://streams.tangotv.in/BHOJPURICINEMA/ORIGIN/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3015,
+          "bitrateKbps": 2503,
+          "startMs": 7372,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1850,
+          "bitrateKbps": 655,
+          "startMs": 7810,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -22185,6 +24216,39 @@
           "bitrateKbps": 154,
           "startMs": 2237,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://cdn.pishow.tv/ott/live/1461/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 901,
+          "bitrateKbps": 539,
+          "startMs": 3459,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2525,
+          "bitrateKbps": 2001,
+          "startMs": 6097,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/FsD43fcG/index.m3u8?e=1784102593&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=5da1770fba3540984206a834fafb382a",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 16456,
+          "bitrateKbps": 1025,
+          "startMs": 30177,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -22431,6 +24495,39 @@
           "bitrateKbps": 1445,
           "startMs": 2476,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen3.aynaott.com/u3NjUrny/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2812,
+          "bitrateKbps": 1019,
+          "startMs": 4002,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://190.108.91.206:9050/play/a035/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 971,
+          "bitrateKbps": 1439,
+          "startMs": 7194,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://45.228.234.30:16000/play/a009/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1861,
+          "bitrateKbps": 2905,
+          "startMs": 7543,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -22723,6 +24820,17 @@
           "speedKbps": 2224,
           "bitrateKbps": 2278,
           "startMs": 4737,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://streams.tangotv.in/MANORANJANGRAND/ORIGIN/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1606,
+          "bitrateKbps": 2009,
+          "startMs": 9506,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -23099,6 +25207,17 @@
           "bitrateKbps": 782,
           "startMs": 3538,
           "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
+        },
+        {
+          "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2590,
+          "bitrateKbps": 932,
+          "startMs": 11211,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -23149,6 +25268,28 @@
           "speedKbps": 5306,
           "bitrateKbps": 5947,
           "startMs": 7634,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://jmp2.uk/stvp-IN46000140Q",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 2390,
+          "bitrateKbps": 2132,
+          "startMs": 8111,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-r5hupcym5oehh/ece6e311-8eb0-4fdf-8378-d337cba07ec2/0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 4136,
+          "bitrateKbps": 5947,
+          "startMs": 9150,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -23241,6 +25382,17 @@
           "bitrateKbps": 1805,
           "startMs": 2602,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://mumt05.tangotv.in/87NeALx2OSCARMOVIESBHOJPURI/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1974,
+          "bitrateKbps": 2009,
+          "startMs": 9820,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -23291,6 +25443,39 @@
           "speedKbps": 12406,
           "bitrateKbps": 1941,
           "startMs": 1397,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://pitaara-lg.vgcdn.net/v1/vglive-sk-326599/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3169,
+          "bitrateKbps": 993,
+          "startMs": 3452,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index_5.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 6355,
+          "bitrateKbps": 2388,
+          "startMs": 3460,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://d3i5c1nmken8bh.cloudfront.net/Live/Pitaara_TV_SCTE/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2806,
+          "bitrateKbps": 993,
+          "startMs": 4159,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -23434,6 +25619,28 @@
           "bitrateKbps": 1628,
           "startMs": 1001,
           "source": "TariqueRahman/bangladesh-iptv-live-tv/South_Asian_Live_TV_US.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/21/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 19386,
+          "bitrateKbps": 1800,
+          "startMs": 1605,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://mumt04.tangotv.in/m18aqlK4SHEMAROOJOSH/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1655,
+          "bitrateKbps": 2033,
+          "startMs": 27747,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -23485,6 +25692,28 @@
           "bitrateKbps": 838,
           "startMs": 623,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3892,
+          "bitrateKbps": 324,
+          "startMs": 1534,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index_8.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 10160,
+          "bitrateKbps": 1321,
+          "startMs": 1946,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -23535,6 +25764,28 @@
           "speedKbps": 12708,
           "bitrateKbps": 1032,
           "startMs": 1057,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 7424,
+          "bitrateKbps": 1695,
+          "startMs": 1512,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/151.ts",
+          "headers": {},
+          "kodiprops": [],
+          "type": "direct",
+          "smooth": true,
+          "speedKbps": 2300,
+          "bitrateKbps": 0,
+          "startMs": 3483,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -24206,6 +26457,28 @@
           "bitrateKbps": 1008,
           "startMs": 1579,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://103.175.73.12:8080/live/270/270_0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4307,
+          "bitrateKbps": 2287,
+          "startMs": 2661,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/967.ts",
+          "headers": {},
+          "kodiprops": [],
+          "type": "direct",
+          "smooth": true,
+          "speedKbps": 531,
+          "bitrateKbps": 0,
+          "startMs": 9826,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -24519,6 +26792,17 @@
           "bitrateKbps": 439,
           "startMs": 1157,
           "source": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/SHAHRIYAR-LIVE-TV-APP.m3u"
+        },
+        {
+          "url": "https://mumt04.tangotv.in/m18aqlK4AAJKIKHABAR/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5187,
+          "bitrateKbps": 2025,
+          "startMs": 4608,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
         }
       ]
     },
@@ -24672,6 +26956,28 @@
           "bitrateKbps": 994,
           "startMs": 2671,
           "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2055,
+          "bitrateKbps": 357,
+          "startMs": 11795,
+          "source": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/SHAHRIYAR-LIVE-TV-APP.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/AbcNews/index.m3u8?e=1784102541&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=52b8ba78cc6aa66f187f91e92fe8f52c",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4865,
+          "bitrateKbps": 690,
+          "startMs": 51130,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -25054,6 +27360,17 @@
           "bitrateKbps": 918,
           "startMs": 548,
           "source": "TariqueRahman/bangladesh-iptv-live-tv/South_Asian_Live_TV_US.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/594/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 16272,
+          "bitrateKbps": 1373,
+          "startMs": 1567,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
         }
       ]
     },
@@ -25105,6 +27422,28 @@
           "bitrateKbps": 1936,
           "startMs": 1795,
           "source": "TariqueRahman/bangladesh-iptv-live-tv/South_Asian_Live_TV_US.m3u"
+        },
+        {
+          "url": "https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 975,
+          "bitrateKbps": 389,
+          "startMs": 2923,
+          "source": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/SHAHRIYAR-LIVE-TV-APP.m3u"
+        },
+        {
+          "url": "https://amg01412-xiaomiasia-abpnews-xiaomi-szg3x.amagi.tv/ts-eu-w1-n2/playlist/amg01412-xiaomiasia-abpnews-xiaomi/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3723,
+          "bitrateKbps": 717,
+          "startMs": 4992,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
         }
       ]
     },
@@ -25678,6 +28017,28 @@
           "bitrateKbps": 0,
           "startMs": 7112,
           "source": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/SHAHRIYAR-LIVE-TV-APP.m3u"
+        },
+        {
+          "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1852,
+          "bitrateKbps": 616,
+          "startMs": 10920,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://j6nfugukcl.gpcdn.net/tile_7/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 3788,
+          "bitrateKbps": 6154,
+          "startMs": 8738,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -26199,6 +28560,17 @@
           "bitrateKbps": 556,
           "startMs": 1426,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/bloombergtv/index.m3u8?e=1784102539&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=f3fc3aaf7592e99b0e130d2c47373099",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 12880,
+          "bitrateKbps": 397,
+          "startMs": 40708,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -26370,6 +28742,17 @@
           "bitrateKbps": 631,
           "startMs": 2080,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://english-livebkali.cgtn.com/live/doccgtn_1.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4526,
+          "bitrateKbps": 1976,
+          "startMs": 7364,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -26845,6 +29228,17 @@
           "bitrateKbps": 1833,
           "startMs": 2145,
           "source": "Mrbotrx/BDXI_KB/playlists/BDXI.m3u8"
+        },
+        {
+          "url": "https://fta.ektv.in/live/117/117_0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 15424,
+          "bitrateKbps": 3925,
+          "startMs": 2417,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
         }
       ]
     },
@@ -26960,6 +29354,17 @@
           "bitrateKbps": 876,
           "startMs": 5107,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4177,
+          "bitrateKbps": 1523,
+          "startMs": 5605,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -27122,6 +29527,17 @@
           "bitrateKbps": 1012,
           "startMs": 2805,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/fox5/index.m3u8?e=1784102545&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=664911dcae498c56f125594ce7372f6f",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 12459,
+          "bitrateKbps": 1033,
+          "startMs": 40674,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -27537,6 +29953,39 @@
           "bitrateKbps": 995,
           "startMs": 2130,
           "source": "TariqueRahman/bangladesh-iptv-live-tv/South_Asian_Live_TV_US.m3u"
+        },
+        {
+          "url": "https://cdn.pishow.tv/ott/live/1041/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 19207,
+          "bitrateKbps": 523,
+          "startMs": 2475,
+          "source": "Mrbotrx/VIP-m3u-playlist/Vip playlists/vip_kbpro.m3u8"
+        },
+        {
+          "url": "https://tvsen7.aynaott.com/HindiKhabar/index.m3u8?e=1784102554&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=815bee841efa174fe7bce8b61da9833e",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3210,
+          "bitrateKbps": 783,
+          "startMs": 3010,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://d1msejlow1t3l4.cloudfront.net/fta/hindikhabar/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2928,
+          "bitrateKbps": 2273,
+          "startMs": 4284,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
         }
       ]
     },
@@ -27793,6 +30242,17 @@
           "bitrateKbps": 324,
           "startMs": 3374,
           "source": "Mrbotrx/BD-OTT-PLAYLIST/india/India_vip.m3u"
+        },
+        {
+          "url": "https://feeds.intoday.in/hltapps/api/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2857,
+          "bitrateKbps": 270,
+          "startMs": 5605,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -29105,6 +31565,17 @@
           "bitrateKbps": 1745,
           "startMs": 1190,
           "source": "Mrbotrx/BDXI_KB/playlists/BDXI.m3u8"
+        },
+        {
+          "url": "https://d1msejlow1t3l4.cloudfront.net/fta/news1india/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2804,
+          "bitrateKbps": 2124,
+          "startMs": 3641,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
         }
       ]
     },
@@ -29269,6 +31740,17 @@
           "bitrateKbps": 801,
           "startMs": 1233,
           "source": "Mrbotrx/BDXI_KB/playlists/BDXI.m3u8"
+        },
+        {
+          "url": "https://cdn.pishow.tv/ott/live/10009/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1885,
+          "bitrateKbps": 505,
+          "startMs": 1482,
+          "source": "Mrbotrx/VIP-m3u-playlist/Vip playlists/vip_kbpro.m3u8"
         }
       ]
     },
@@ -29371,6 +31853,17 @@
           "bitrateKbps": 343,
           "startMs": 7523,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3075,
+          "bitrateKbps": 612,
+          "startMs": 8067,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -29422,6 +31915,17 @@
           "bitrateKbps": 1114,
           "startMs": 2847,
           "source": "Mrbotrx/BDXI_KB/playlists/BDXI.m3u8"
+        },
+        {
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1852,
+          "bitrateKbps": 286,
+          "startMs": 6141,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -29728,6 +32232,17 @@
           "bitrateKbps": 157,
           "startMs": 4314,
           "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 389,
+          "bitrateKbps": 165,
+          "startMs": 5386,
+          "source": "Mrbotrx/BD-OTT-PLAYLIST/india/India_vip.m3u"
         }
       ]
     },
@@ -30044,6 +32559,17 @@
           "bitrateKbps": 442,
           "startMs": 1904,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://amg01106-amg01106c3-amgplt0747.playout.now3.amagi.tv/amg01106c3/hls.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4394,
+          "bitrateKbps": 456,
+          "startMs": 3559,
+          "source": "Mrbotrx/BDXI_KB/playlists/BDXI.m3u8"
         }
       ]
     },
@@ -30663,6 +33189,17 @@
           "bitrateKbps": 363,
           "startMs": 2393,
           "source": "Mrbotrx/BDXI_KB/playlists/BDXI.m3u8"
+        },
+        {
+          "url": "https://cdn.pishow.tv/ott/live/1053/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1203,
+          "bitrateKbps": 542,
+          "startMs": 3532,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
         }
       ]
     },
@@ -30907,6 +33444,28 @@
           "bitrateKbps": 1032,
           "startMs": 1741,
           "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://amg00663-skynews-skynewsau-samsungau-r7n40.amagi.tv/playlist/amg00663-skynews-skynewsau-samsungau/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 9270,
+          "bitrateKbps": 1151,
+          "startMs": 2066,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen5.aynaott.com/skynews/index.m3u8?e=1784102543&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=adcd9273f21cb19a982ad314a5367a29",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2024,
+          "bitrateKbps": 976,
+          "startMs": 5424,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -31173,6 +33732,17 @@
           "bitrateKbps": 2234,
           "startMs": 5236,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://stream.ottlive.co.in/taratv/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3077,
+          "bitrateKbps": 2226,
+          "startMs": 6086,
+          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
         }
       ]
     },
@@ -31284,6 +33854,28 @@
           "bitrateKbps": 304,
           "startMs": 2457,
           "source": "Mrbotrx/BD-OTT-PLAYLIST/india/India_vip.m3u"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/TimesNowNavbharat.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1427,
+          "bitrateKbps": 1039,
+          "startMs": 2677,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/295/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3176,
+          "bitrateKbps": 2017,
+          "startMs": 4622,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
         }
       ]
     },
@@ -31930,6 +34522,28 @@
           "bitrateKbps": 488,
           "startMs": 1256,
           "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        },
+        {
+          "url": "http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1261,
+          "bitrateKbps": 429,
+          "startMs": 5070,
+          "source": "Mrbotrx/BDXI_KB/playlists/BDXI.m3u8"
+        },
+        {
+          "url": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 6321,
+          "bitrateKbps": 3178,
+          "startMs": 6114,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -32152,6 +34766,17 @@
           "bitrateKbps": 3354,
           "startMs": 2759,
           "source": "Mrbotrx/BD-OTT-PLAYLIST/india/India_vip.m3u"
+        },
+        {
+          "url": "https://amg01412-xiaomiasia-zeenews-xiaomi-nkeug.amagi.tv/playlist/amg01412-xiaomiasia-zeenews-xiaomi/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1771,
+          "bitrateKbps": 491,
+          "startMs": 5777,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
         }
       ]
     },
@@ -32334,6 +34959,28 @@
           "bitrateKbps": 1808,
           "startMs": 3600,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2656,
+          "bitrateKbps": 598,
+          "startMs": 3833,
+          "source": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/SHAHRIYAR-LIVE-TV-APP.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/3abnkids/index.m3u8?e=1784102588&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=3a88dd05abf3d2a88da7c3754b99c5e6",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 13794,
+          "bitrateKbps": 1830,
+          "startMs": 7329,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -32555,6 +35202,17 @@
           "speedKbps": 979,
           "bitrateKbps": 849,
           "startMs": 10223,
+          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/2c0c7ee0-9bd0-4a78-8719-57daf38309a0/0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 737,
+          "bitrateKbps": 1055,
+          "startMs": 12509,
           "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
         }
       ]
@@ -32827,6 +35485,28 @@
           "bitrateKbps": 1490,
           "startMs": 2470,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen5.aynaott.com/cartoonnetwork/index.m3u8?e=1784102579&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=9563d33da06516fd262e9156a110a8d8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4373,
+          "bitrateKbps": 1002,
+          "startMs": 2722,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "http://live.balajibroadband.com:3500/live/816.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2176,
+          "bitrateKbps": 157,
+          "startMs": 8770,
+          "source": "alltvbd/bd_iptv/mytv.m3u"
         }
       ]
     },
@@ -33195,6 +35875,17 @@
           "bitrateKbps": 1044,
           "startMs": 1673,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen5.aynaott.com/discoveryfamily/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2634,
+          "bitrateKbps": 814,
+          "startMs": 5353,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -33246,6 +35937,28 @@
           "bitrateKbps": 918,
           "startMs": 3095,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://tvsen7.aynaott.com/disney/index.m3u8?e=1780847982&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=55dd48449a0f32655a5501f36a973e51",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 14137,
+          "bitrateKbps": 934,
+          "startMs": 3607,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "http://212.5.144.156:8080/disney/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1408,
+          "bitrateKbps": 882,
+          "startMs": 5199,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -33317,6 +36030,17 @@
           "bitrateKbps": 918,
           "startMs": 3256,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "http://190.93.224.42/DISNEY-JR/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1303,
+          "bitrateKbps": 904,
+          "startMs": 5881,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -34141,6 +36865,39 @@
           "bitrateKbps": 373,
           "startMs": 2309,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://dq2a9ghraf7sw.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zxq18dopv0o6q/f62a204a-8643-4d69-bdcc-2aefbc4bcb0f/0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4861,
+          "bitrateKbps": 748,
+          "startMs": 2561,
+          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/MoonbugKids/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2371,
+          "bitrateKbps": 390,
+          "startMs": 3422,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/MoonbugKids/index.m3u8?e=1780847982&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=659a35919308cc2eec9d08b8603c1baa",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 6666,
+          "bitrateKbps": 395,
+          "startMs": 4434,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -34303,6 +37060,17 @@
           "bitrateKbps": 631,
           "startMs": 2894,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 932,
+          "bitrateKbps": 825,
+          "startMs": 10088,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
         }
       ]
     },
@@ -34425,6 +37193,17 @@
           "bitrateKbps": 1172,
           "startMs": 5505,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "http://41.205.93.154/NICKTOONS/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 3963,
+          "bitrateKbps": 3756,
+          "startMs": 8278,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -34939,6 +37718,39 @@
           "bitrateKbps": 2803,
           "startMs": 1314,
           "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/202/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 21416,
+          "bitrateKbps": 2775,
+          "startMs": 1321,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 15264,
+          "bitrateKbps": 2832,
+          "startMs": 1536,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://mumbai-edge.smartplaytv.in/RongeenTV/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 9959,
+          "bitrateKbps": 2755,
+          "startMs": 3203,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -35562,6 +38374,28 @@
           "bitrateKbps": 2752,
           "startMs": 5242,
           "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=36",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 8295,
+          "bitrateKbps": 1089,
+          "startMs": 7511,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://d1eg24xrsfr6kv.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/tg/tg/tg.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4097,
+          "bitrateKbps": 1067,
+          "startMs": 8046,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -35593,6 +38427,28 @@
           "bitrateKbps": 2688,
           "startMs": 3265,
           "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://d3i6upqaqzosi1.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9k42dil136v1e-prod/tg/jr_us/tg_jr_us.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2782,
+          "bitrateKbps": 1051,
+          "startMs": 4907,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 8239,
+          "bitrateKbps": 1129,
+          "startMs": 8033,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -35864,6 +38720,17 @@
           "bitrateKbps": 913,
           "startMs": 3488,
           "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://zoomoo-samsungau.amagi.tv/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2038,
+          "bitrateKbps": 897,
+          "startMs": 10654,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -36266,6 +39133,17 @@
           "bitrateKbps": 419,
           "startMs": 7473,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://d3u3pfhhvuad9k.cloudfront.net/playlist/amg00793-bbcstudios-bbcearta-lgus/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 500,
+          "bitrateKbps": 424,
+          "startMs": 9041,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -37565,6 +40443,17 @@
           "bitrateKbps": 1093,
           "startMs": 663,
           "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/natgeo/index.m3u8?e=1780847981&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=ddbfdc676b54062b2053e7187fa347e9",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 6615,
+          "bitrateKbps": 930,
+          "startMs": 1501,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -37928,6 +40817,28 @@
           "speedKbps": 8691,
           "bitrateKbps": 934,
           "startMs": 1873,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/travelxp/index.m3u8?e=1780847981&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=c36d5d42dd5d6d5f48fc2919c57b8eeb",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4767,
+          "bitrateKbps": 818,
+          "startMs": 3654,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/travelxp/index.m3u8?e=1784102608&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=2d204479cea4c71c2290102ae4d75ea1",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 39742,
+          "bitrateKbps": 858,
+          "startMs": 4701,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
@@ -38402,6 +41313,17 @@
           "bitrateKbps": 1997,
           "startMs": 6551,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/771/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1833,
+          "bitrateKbps": 1844,
+          "startMs": 7370,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -38473,6 +41395,39 @@
           "bitrateKbps": 1423,
           "startMs": 2711,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8?e=1784102591&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=6ff3e5a92d4d71f3fc281780d3831c05",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 28318,
+          "bitrateKbps": 1856,
+          "startMs": 5149,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/70fca4d1-156e-4c03-baa4-9a4b602e33d5/0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1433,
+          "bitrateKbps": 903,
+          "startMs": 11687,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/161/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1216,
+          "bitrateKbps": 1661,
+          "startMs": 9888,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -38504,6 +41459,39 @@
           "bitrateKbps": 2134,
           "startMs": 6153,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://cdn.pishow.tv/ott/live/1613/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 651,
+          "bitrateKbps": 523,
+          "startMs": 7622,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1633,
+          "bitrateKbps": 989,
+          "startMs": 8019,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://streams.tangotv.in/9XTASHAN/ORIGIN/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2488,
+          "bitrateKbps": 2009,
+          "startMs": 8432,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -38534,6 +41522,39 @@
           "speedKbps": 15260,
           "bitrateKbps": 1130,
           "startMs": 1828,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://wiselp.wiseplayout.com/9XM/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1101,
+          "bitrateKbps": 482,
+          "startMs": 5806,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://103.175.73.12:8080/live/155/155_0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1510,
+          "bitrateKbps": 2298,
+          "startMs": 8030,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://wiselp.wiseplayout.com/9XM/HD1080/HD1080.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 2848,
+          "bitrateKbps": 3259,
+          "startMs": 9314,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -38766,6 +41787,39 @@
           "bitrateKbps": 1854,
           "startMs": 5029,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2337,
+          "bitrateKbps": 1805,
+          "startMs": 7606,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://103.175.73.12:8080/live/44/44_0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 2114,
+          "bitrateKbps": 2200,
+          "startMs": 6164,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://mumt06.tangotv.in/qYyB8fXVB4UKADAK/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1968,
+          "bitrateKbps": 1965,
+          "startMs": 10551,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -38797,6 +41851,39 @@
           "bitrateKbps": 1778,
           "startMs": 3996,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/b4u_music.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4154,
+          "bitrateKbps": 1741,
+          "startMs": 5129,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://103.175.73.12:8080/live/157/157_0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 2358,
+          "bitrateKbps": 2223,
+          "startMs": 5152,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://103.175.73.12:8080/live/157/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 2487,
+          "bitrateKbps": 2223,
+          "startMs": 6018,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -38827,6 +41914,39 @@
           "speedKbps": 5820,
           "bitrateKbps": 1821,
           "startMs": 3728,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://mcncdndigital.com/balleballetv/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2956,
+          "bitrateKbps": 1816,
+          "startMs": 6776,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3407,
+          "bitrateKbps": 1771,
+          "startMs": 6831,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/365/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4267,
+          "bitrateKbps": 1762,
+          "startMs": 10328,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -39039,6 +42159,28 @@
           "bitrateKbps": 455,
           "startMs": 7226,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://103.175.73.12:8080/live/378/378_0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 2337,
+          "bitrateKbps": 2214,
+          "startMs": 5589,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/378/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 947,
+          "bitrateKbps": 1232,
+          "startMs": 8377,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -39109,6 +42251,28 @@
           "speedKbps": 3261,
           "bitrateKbps": 1115,
           "startMs": 6079,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/469/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5515,
+          "bitrateKbps": 4081,
+          "startMs": 6159,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://jmp2.uk/stvp-IN8000196E",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2717,
+          "bitrateKbps": 1115,
+          "startMs": 6385,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -39342,6 +42506,17 @@
           "speedKbps": 4538,
           "bitrateKbps": 2337,
           "startMs": 5460,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://mumt04.tangotv.in/m18aqlK4INSYNC/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1668,
+          "bitrateKbps": 2013,
+          "startMs": 14849,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -39687,6 +42862,17 @@
           "bitrateKbps": 1170,
           "startMs": 2496,
           "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/mtv/index.m3u8?e=1780847981&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=2b566b3ffcc75a95d2bca7d8404663a0",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3655,
+          "bitrateKbps": 1170,
+          "startMs": 3394,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -39872,6 +43058,28 @@
           "bitrateKbps": 1776,
           "startMs": 1775,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://103.175.73.12:8080/live/158/158_0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5150,
+          "bitrateKbps": 2208,
+          "startMs": 2506,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1522,
+          "bitrateKbps": 2049,
+          "startMs": 8796,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -40002,6 +43210,17 @@
           "speedKbps": 1773,
           "bitrateKbps": 972,
           "startMs": 6216,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://cc-up9j649x4thrj.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-up9j649x4thrj/f935ee75-bf1b-4bf6-a30c-1f096a0083c5/0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 3373,
+          "bitrateKbps": 4629,
+          "startMs": 8581,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -40316,6 +43535,17 @@
           "bitrateKbps": 338,
           "startMs": 1656,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://iptvlive.ahmed-bd-org.workers.dev/ptc-music-1/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3931,
+          "bitrateKbps": 366,
+          "startMs": 3048,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -40367,6 +43597,17 @@
           "bitrateKbps": 534,
           "startMs": 1435,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/240/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3554,
+          "bitrateKbps": 1668,
+          "startMs": 2648,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -40397,6 +43638,17 @@
           "speedKbps": 1710,
           "bitrateKbps": 658,
           "startMs": 27736,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://legitpro.co.in/punjabihits/punjabihits/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 6215,
+          "bitrateKbps": 6900,
+          "startMs": 6892,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -41033,6 +44285,28 @@
           "bitrateKbps": 489,
           "startMs": 3146,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e11b0319-52e8-4190-ab03-3931cc68eac9/abaf5dd31bdd29562e84e9df1a7a6b33/0.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1167,
+          "bitrateKbps": 485,
+          "startMs": 4323,
+          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://server.thelegitpro.in/tabbarhits/tabbarhits/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 10971,
+          "bitrateKbps": 10670,
+          "startMs": 3839,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -41526,6 +44800,17 @@
           "bitrateKbps": 967,
           "startMs": 1770,
           "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
+        },
+        {
+          "url": "https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 3093,
+          "bitrateKbps": 1061,
+          "startMs": 7975,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -41921,6 +45206,17 @@
           "bitrateKbps": 949,
           "startMs": 1708,
           "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://d2n3779oy6efpi.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5rxuagztow0k3/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4732,
+          "bitrateKbps": 1110,
+          "startMs": 7228,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -42052,6 +45348,17 @@
           "bitrateKbps": 429,
           "startMs": 2941,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 5486,
+          "bitrateKbps": 5798,
+          "startMs": 5901,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -42102,6 +45409,39 @@
           "speedKbps": 4142,
           "bitrateKbps": 797,
           "startMs": 2143,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 4968,
+          "bitrateKbps": 1793,
+          "startMs": 2566,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5697,
+          "bitrateKbps": 797,
+          "startMs": 2744,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://d2esfk1pb9cdob.cloudfront.net/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 7835,
+          "bitrateKbps": 817,
+          "startMs": 4437,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -42616,6 +45956,17 @@
           "bitrateKbps": 1567,
           "startMs": 7953,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://aryqtvm.aryzap.com/v1/0183ea2a0eec0b8ed5941a38bc76/0183ea2a4e470b8ed5aa4d793457/ARYQTVH264_1080p.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 6525,
+          "bitrateKbps": 2229,
+          "startMs": 8934,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -42839,6 +46190,28 @@
           "speedKbps": 2417,
           "bitrateKbps": 1078,
           "startMs": 4662,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1917,
+          "bitrateKbps": 1792,
+          "startMs": 7878,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://app.ncare.live/live-orgin/deentv.stream/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1354,
+          "bitrateKbps": 1216,
+          "startMs": 11972,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -43777,6 +47150,17 @@
           "bitrateKbps": 1044,
           "startMs": 1929,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://tvsen7.aynaott.com/MadaniTV/index.m3u8?e=1784102568&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=53ed67e964fe885411421a49f01856fb",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 5415,
+          "bitrateKbps": 1361,
+          "startMs": 3232,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
         }
       ]
     },
@@ -43847,6 +47231,17 @@
           "speedKbps": 720,
           "bitrateKbps": 662,
           "startMs": 5473,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1453,
+          "bitrateKbps": 1239,
+          "startMs": 6995,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -44167,6 +47562,28 @@
           "bitrateKbps": 4295,
           "startMs": 6885,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://vodzong.mjunoon.tv:8087/streamtest/SaudiQuran-142/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 921,
+          "bitrateKbps": 581,
+          "startMs": 14263,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://download.quranicaudio.com/qdc/abdurrahmaan_as_sudais/murattal/96.mp3",
+          "headers": {},
+          "kodiprops": [],
+          "type": "direct",
+          "smooth": true,
+          "speedKbps": 954,
+          "bitrateKbps": 0,
+          "startMs": 5442,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ]
     },
@@ -45242,6 +48659,17 @@
           "bitrateKbps": 302,
           "startMs": 4140,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/680/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 8211,
+          "bitrateKbps": 3028,
+          "startMs": 10811,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -45292,6 +48720,17 @@
           "speedKbps": 1123,
           "bitrateKbps": 530,
           "startMs": 3307,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://fta.ektv.in/live/679/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 8880,
+          "bitrateKbps": 4734,
+          "startMs": 18440,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
@@ -46139,6 +49578,28 @@
           "bitrateKbps": 537,
           "startMs": 3016,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3e22a9c278db4e3eb779afd42e41b0a6/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 2088,
+          "bitrateKbps": 306,
+          "startMs": 3112,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://mumt04.tangotv.in/m18aqlK4PTCPUNJABI/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "speedKbps": 1263,
+          "bitrateKbps": 2005,
+          "startMs": 10060,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]
     },
@@ -46169,6 +49630,17 @@
           "speedKbps": 9103,
           "bitrateKbps": 2013,
           "startMs": 2692,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6e14bac6d0384e129521a4d005188bfb/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "speedKbps": 1841,
+          "bitrateKbps": 278,
+          "startMs": 2699,
           "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
         }
       ]

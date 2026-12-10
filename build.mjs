@@ -13,7 +13,8 @@ const CFG = {
   timeoutMs: 10000,
   concurrency: 60,
   perHost: 4,
-  maxPerChannel: 2,          // keep best N working streams per channel (main + backup)
+  maxPerChannel: 2,          // streams per channel in playlist.m3u (main + backup)
+  maxPerChannelApp: 5,       // streams per channel in channels.json (the app fails over through these)
   smoothFactor: 1.2,         // download speed must be >= 1.2x the stream bitrate to count as smooth
   defaultUA: 'Mozilla/5.0 (Linux; Android 12; Android TV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36',
 };
@@ -301,7 +302,7 @@ for (const [key, list] of channels) {
   const category = Object.entries(votes).sort((a, b) => b[1] - a[1])[0]?.[0] || 'Others';
   const name = displayName(best.name);
   const logo = list.find(e => e.logo)?.logo || '';
-  const streams = list.slice(0, CFG.maxPerChannel).map(e => ({
+  const streams = list.slice(0, CFG.maxPerChannelApp).map(e => ({
     url: e.url, headers: e.headers, kodiprops: e.kodi, type: e.type, smooth: e.smooth,
     speedKbps: e.speedKbps, bitrateKbps: e.needKbps, startMs: e.startMs, source: e.source,
   }));
@@ -313,7 +314,7 @@ final.sort((a, b) => CATEGORIES.indexOf(a.category) - CATEGORIES.indexOf(b.categ
 const stamp = new Date().toISOString();
 const m3u = ['#EXTM3U', `# Merged & tested BD IPTV playlist - built ${stamp}`, `# ${final.length} channels; only streams that played on the build machine's network are included.`];
 for (const ch of final) {
-  ch.streams.forEach((s, i) => {
+  ch.streams.slice(0, CFG.maxPerChannel).forEach((s, i) => {
     const title = i === 0 ? ch.name : `${ch.name} (Backup)`;
     m3u.push(`#EXTINF:-1 tvg-id="${ch.tvgId}" tvg-name="${ch.name.replace(/"/g, "'")}" tvg-logo="${ch.logo}" group-title="${ch.category}",${title}`);
     if (s.headers['User-Agent']) m3u.push(`#EXTVLCOPT:http-user-agent=${s.headers['User-Agent']}`);
