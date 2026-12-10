@@ -38,7 +38,8 @@ Most viewers use **budget Android TV boxes**: Android 7-9 (some Android 5-6) tha
 - **Make picture quality visible and controllable:**
   - a small resolution badge (SD / HD / FHD, or "720p") in the channel banner
   - a **Quality** option in the player's right panel and in Settings: **Auto (recommended)**, **Data saver** (caps at ~480p, for 2 Mbps lines), **Best quality**
-  - when the stream drops to a lower quality on its own because the connection is weak, a small calm hint like "Lower quality to keep playing". Never a modal.
+  - **Auto** always aims for the sharpest picture the connection can hold *right now*: it starts fast at a modest quality, climbs to HD/Full HD within seconds when the network is good, and steps down instead of freezing when it weakens. 2 Mbps is the floor it must survive, not a cap.
+  - quality changes are mostly silent. At most a brief, subtle badge change (e.g. "HD" fading in when it climbs to 720p+). If it has to drop because the connection is weak, show a small calm hint like "Lower quality to keep playing". Never a modal.
 - **Show the connection state** in one simple glanceable way (e.g. a 3-bar signal icon, Smooth / OK / Weak), not technical numbers. Numbers (kbps, link source) live only in an "advanced info" view.
 
 ---

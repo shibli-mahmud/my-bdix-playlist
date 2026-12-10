@@ -358,14 +358,21 @@ for (const e of working) {
   if (!channels.has(key)) channels.set(key, []);
   channels.get(key).push(e);
 }
-// Ranking, most important first:
-//  1. fits a ~2 Mbps connection (has a quality level at or under lowBandwidthKbps)
+// Goal: the sharpest picture the viewer's connection can hold at any moment. The app's player switches between a
+// link's quality levels on the fly (best -> better -> good), so the most valuable link is one with a WIDE quality
+// ladder: a light level that still plays on a slow line (~2 Mbps) AND sharp levels (720p/1080p) to climb to when
+// the network is good. Ranking, most important first:
+//  1. adaptive ladder that covers both slow and fast connections
 //  2. downloaded comfortably faster than its bitrate ("smooth")
-//  3. sharpest picture within that budget
-//  4. HLS (adaptive) over plain streams, then fastest start
+//  3. highest resolution available
+//  4. still plays on a slow line at all (fallback for single-quality links)
+//  5. HLS over plain streams, then fastest start
+// The app re-ranks on each device using the speed it actually measures (variants are kept in channels.json).
 const fitsLow = e => !!e.needKbps && e.needKbps <= CFG.lowBandwidthKbps;
-const score = e => (fitsLow(e) ? 2e6 : 0) + (e.smooth ? 1e6 : 0) + Math.min(e.height || 0, 1080) * 500
-  + (e.type === 'hls' ? 1e5 : e.type === 'direct' ? 5e4 : 0) - Math.min(e.startMs, 30000);
+const maxHeight = e => Math.max(e.height || 0, ...(e.variants || []).map(v => v.height || 0));
+const wideLadder = e => (e.variants || []).length >= 2 && fitsLow(e) && maxHeight(e) >= 720;
+const score = e => (wideLadder(e) ? 3e6 : 0) + (e.smooth ? 1e6 : 0) + Math.min(maxHeight(e), 1080) * 500
+  + (fitsLow(e) ? 4e5 : 0) + (e.type === 'hls' ? 1e5 : e.type === 'direct' ? 5e4 : 0) - Math.min(e.startMs, 30000);
 // How widely carried each channel is (number of playlist entries naming it, working or not): used to order
 // channels the first time a category gets numbered, so well-known channels get the low numbers.
 const popularity = new Map();
@@ -395,7 +402,7 @@ for (const [key, list] of channels) {
   const logo = list.find(e => e.logo)?.logo || '';
   const streams = list.slice(0, CFG.maxPerChannelApp).map(e => ({
     url: e.url, headers: e.headers, kodiprops: e.kodi, type: e.type, smooth: e.smooth,
-    lowBandwidth: fitsLow(e), height: e.height || 0, variants: e.variants || [],
+    lowBandwidth: fitsLow(e), adaptive: wideLadder(e), height: e.height || 0, maxHeight: maxHeight(e), variants: e.variants || [],
     speedKbps: e.speedKbps, bitrateKbps: e.needKbps, startMs: e.startMs, source: e.source,
   }));
   final.push({ id: key, name, category, hd, logo, tvgId: list.find(e => e.tvgId)?.tvgId || '', streams, popularity: popularity.get(key) || 1 });
@@ -472,7 +479,7 @@ const strip = o => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== 
 fs.writeFileSync(path.join(DIR, 'channels.min.json'), JSON.stringify({
   v: 1, updated: stamp, categories: usedCats,
   channels: final.map(ch => strip({ id: ch.id, no: ch.number, n: ch.name, c: usedCats.indexOf(ch.category), hd: ch.hd, l: ch.logo, s: ch.streams.map(s => strip({
-    u: s.url, h: s.headers, k: s.kodiprops, t: s.type, lb: s.lowBandwidth, sm: s.smooth, p: s.height || undefined, b: s.bitrateKbps || undefined,
+    u: s.url, h: s.headers, k: s.kodiprops, t: s.type, lb: s.lowBandwidth, ad: s.adaptive, mh: s.maxHeight || undefined, sm: s.smooth, p: s.height || undefined, b: s.bitrateKbps || undefined,
     q: s.variants.map(v => [v.kbps, v.height, v.codecs]),
   })) })),
 }));
