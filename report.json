@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-10T16:39:15.193Z",
+  "built": "2026-12-10T18:39:56.566Z",
   "sources": [
     {
       "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u",
@@ -116,68 +116,719 @@
     {
       "source": "TariqueRahman/bangladesh-iptv-live-tv/South_Asian_Live_TV_US.m3u",
       "entries": 143
+    },
+    {
+      "source": "SC-MX02/IPTV-BD/all_tv_playlist.m3u",
+      "entries": 2055
+    },
+    {
+      "source": "arif626/26-02-22/Main/Arif.m3u",
+      "entries": 245
+    },
+    {
+      "source": "ahan443/FAST-IPTV/ap2s_playlist.m3u",
+      "entries": 345
+    },
+    {
+      "source": "Zaman-Topu/Ip-tv-Collection/FINAL_IPTV_ACTIVE.m3u",
+      "entries": 506
+    },
+    {
+      "source": "ahan443/FreeHunter/iptv121.m3u",
+      "entries": 210
+    },
+    {
+      "source": "freedish2024/personal-project.sr/JAGOBD.m3u8",
+      "entries": 377
+    },
+    {
+      "source": "ryuzein/Pandawa-Eazy-Tools/IPTV/bola.m3u",
+      "entries": 231
+    },
+    {
+      "source": "pk5002/12345/Pk2 28-12.m3u",
+      "entries": 234
+    },
+    {
+      "source": "iptvjs/m3u/BD.m3u",
+      "entries": 230
+    },
+    {
+      "source": "SudipMHX/jolsha-tv/app/src/main/assets/sample_playlist.m3u",
+      "entries": 96
+    },
+    {
+      "source": "iptvmaxmupro/Iptvmaxm3upro/24_10_26.m3u",
+      "entries": 186
+    },
+    {
+      "source": "mpshimul/MasterLinkTV/raw_m3u/BD.m3u",
+      "entries": 221
+    },
+    {
+      "source": "ahan443/FAST-IPTV/rft45.m3u",
+      "entries": 271
+    },
+    {
+      "source": "farhad04/LiveTv-m3u/KB Live Tv 121 Channel v1.2.m3u",
+      "entries": 236
+    },
+    {
+      "source": "FCNch/E-Fiber/tv_fcn.m3u",
+      "entries": 92
+    },
+    {
+      "source": "freedish2024/personal-project.sr/All bangla and.m3u",
+      "entries": 107
+    },
+    {
+      "source": "jahidkex/MY-TV/combined_playlist.m3u",
+      "entries": 244
+    },
+    {
+      "source": "farhad04/LiveTv-m3u/Aynaott.m3u",
+      "entries": 100
+    },
+    {
+      "source": "Rubayet123/BDLive/bdix.m3u",
+      "entries": 72
+    },
+    {
+      "source": "mehedihasandipu31/Mehediiptv/BD Update Iptv.m3u",
+      "entries": 69
+    },
+    {
+      "source": "Ferozmolla/iptv-free/data/playlist.m3u",
+      "entries": 160
+    },
+    {
+      "source": "Zaman-Topu/Ip-tv-Collection/FINAL_IPTV_GEO.m3u",
+      "entries": 84
+    },
+    {
+      "source": "13balvinder/Bs/TV Network-594.m3u",
+      "entries": 184
+    },
+    {
+      "source": "myfriendqaz/LiveTVCollector/LiveTV/Bangladesh/LiveTV.m3u",
+      "entries": 226
+    },
+    {
+      "source": "srshehab71/SRB-Tv-Zone/srbtv.m3u",
+      "entries": 63
+    },
+    {
+      "source": "mehedihasandipu31/Mehediiptv/Iptv.m3u",
+      "entries": 71
+    },
+    {
+      "source": "junguler/m3u-radio-music-playlists/+merged+/b/bangladesh.m3u",
+      "entries": 104
+    },
+    {
+      "source": "phisher98/Utils/15APR2024.m3u",
+      "entries": 92
+    },
+    {
+      "source": "freedish2024/personal-project.sr/AAAAAA.m3u",
+      "entries": 60
+    },
+    {
+      "source": "eklins/FDTV/zz/IPTV20230523 IPTVMedia.m3u",
+      "entries": 71
+    },
+    {
+      "source": "starottbdofficial/premium/03_09_26_02_47.m3u",
+      "entries": 66
+    },
+    {
+      "source": "ahan443/FAST-IPTV/ecy676.m3u",
+      "entries": 70
+    },
+    {
+      "source": "FCNch/E-Fiber/raw.m3u",
+      "entries": 51
+    },
+    {
+      "source": "FCNch/E-Fiber/Ebox.m3u",
+      "entries": 51
+    },
+    {
+      "source": "FCNch/E-Fiber/Net.m3u",
+      "entries": 58
+    },
+    {
+      "source": "freedish2024/personal-project.sr/All ch.m3u",
+      "entries": 108
+    },
+    {
+      "source": "srshehab71/SRB-Tv-Zone/srbtv4.m3u",
+      "entries": 71
+    },
+    {
+      "source": "bugsfreeweb/LiveTVCollector/BugsfreeStreams/Output/StreamLinks-BD.m3u",
+      "entries": 84
+    },
+    {
+      "source": "freedish2024/personal-project.sr/All channel contry bangla.m3u",
+      "entries": 107
+    },
+    {
+      "source": "Rubayet123/BDLive/bdix-old.m3u",
+      "entries": 97
+    },
+    {
+      "source": "bugsfreeweb/LiveTVCollector/SpecialLinks/BANGLADESH/Unknown/SpecialLinks.m3u",
+      "entries": 84
+    },
+    {
+      "source": "mehedihasandipu31/Mehediiptv/FreeIptv.m3u",
+      "entries": 90
+    },
+    {
+      "source": "sm-monirulislam/SM-IPTV/mov_iptv_bd.m3u",
+      "entries": 46
+    },
+    {
+      "source": "sarsx3/tv-api/community/20-09-26_Link-3.m3u",
+      "entries": 189
+    },
+    {
+      "source": "badalbd53/Rocket-OTV/badal.m3u",
+      "entries": 45
+    },
+    {
+      "source": "mehedihasandipu31/Mehediiptv/Latestiptv.m3u",
+      "entries": 50
+    },
+    {
+      "source": "minortigers1-cyber/itcorner/tv.m3u",
+      "entries": 42
+    },
+    {
+      "source": "nehalmahamuddev/SM-IPTV-Category-Playlists-Auto-Sync/output/combined.m3u",
+      "entries": 109
+    },
+    {
+      "source": "FCNch/E-Fiber/ssrbtv.m3u",
+      "entries": 46
+    },
+    {
+      "source": "moajzim47/moajzimofficials/It's-Unique-Hex-Customer-MoAj-STREAMZ-PLAY.M3U",
+      "entries": 40
+    },
+    {
+      "source": "zaeboba/portable_config/iptv/Bengali.ben.m3u",
+      "entries": 54
+    },
+    {
+      "source": "FCNch/Enet-Fiber/masic.m3u",
+      "entries": 53
+    },
+    {
+      "source": "kilirushi/iptv/in.m3u",
+      "entries": 91
+    },
+    {
+      "source": "RhqAB/TV/Home.m3u8",
+      "entries": 110
+    },
+    {
+      "source": "freedish2024/personal-project.sr/Mix.m3u",
+      "entries": 76
+    },
+    {
+      "source": "FCNch/E-Fiber/tv.m3u",
+      "entries": 37
+    },
+    {
+      "source": "FCNch/E-Fiber/tvch.m3u",
+      "entries": 52
+    },
+    {
+      "source": "FCNch/E-Fiber/tv_ch.m3u",
+      "entries": 44
+    },
+    {
+      "source": "ahan443/FreeHunter/hh68.m3u",
+      "entries": 71
+    },
+    {
+      "source": "FCNch/E-Fiber/1488.m3u",
+      "entries": 55
+    },
+    {
+      "source": "FCNch/E-Fiber/Iptv.m3u",
+      "entries": 52
+    },
+    {
+      "source": "IMApurbo/IMApurbo.github.io/2.m3u8",
+      "entries": 42
+    },
+    {
+      "source": "myfriendqaz/LiveTVCollector/SpecialLinks/Unknown/Unknown/SpecialLinks.m3u",
+      "entries": 56
+    },
+    {
+      "source": "FCNch/E-Fiber/bd.m3u",
+      "entries": 45
+    },
+    {
+      "source": "freedish2024/personal-project.sr/Mp.m3u",
+      "entries": 98
+    },
+    {
+      "source": "Ferozmolla/iptv-free/data/Premium Live.m3u",
+      "entries": 171
+    },
+    {
+      "source": "SArun61/IPTV/WebTV360.m3u",
+      "entries": 58
+    },
+    {
+      "source": "amazeyourself/m3u/roarzone.m3u",
+      "entries": 29
+    },
+    {
+      "source": "mehedihasandipu31/Mehediiptv/JADOO2.m3u",
+      "entries": 29
+    },
+    {
+      "source": "SArun61/IPTV/Jio.m3u",
+      "entries": 35
+    },
+    {
+      "source": "junguler/m3u-radio-music-playlists/+merged+/b/bengali.m3u",
+      "entries": 91
+    },
+    {
+      "source": "ahan443/FAST-IPTV/paidserver.m3u",
+      "entries": 36
+    },
+    {
+      "source": "myfriendqaz/LiveTVCollector/SpecialLinks/Unknown/Unknown/SpecialLinks3.m3u",
+      "entries": 54
+    },
+    {
+      "source": "starottbdofficial/premium/starott premium.m3u",
+      "entries": 57
+    },
+    {
+      "source": "FCNch/Enet-Fiber/channels.m3u",
+      "entries": 31
+    },
+    {
+      "source": "FCNch/Enet-Fiber/ssrbtv.m3u",
+      "entries": 32
+    },
+    {
+      "source": "ahan443/FAST-IPTV/5dzx_m3u.m3u8",
+      "entries": 134
+    },
+    {
+      "source": "freedish2024/personal-project.sr/All abc bangla.m3u",
+      "entries": 106
+    },
+    {
+      "source": "abusaeeidx/BDxTV/channels_pl2.m3u",
+      "entries": 24
+    },
+    {
+      "source": "sm-monirulislam/SM-IPTV/bdix_tset.m3u",
+      "entries": 28
+    },
+    {
+      "source": "ahan443/FAST-IPTV/m3u_world_4k.m3u8",
+      "entries": 23
+    },
+    {
+      "source": "masumbill/bdiptv/movies.m3u",
+      "entries": 159
+    },
+    {
+      "source": "mehedihasandipu31/Mehediiptv/Toffee.m3u",
+      "entries": 22
+    },
+    {
+      "source": "eishakilei-bd08/eitv/ETV.m3u",
+      "entries": 100
+    },
+    {
+      "source": "darkbd404/darkbd404.github.io/S-Live_TV/channels.m3u",
+      "entries": 90
+    },
+    {
+      "source": "shakil951/proxy-enable/playlist.m3u",
+      "entries": 22
+    },
+    {
+      "source": "parpali/vivi/output/Albania.m3u8",
+      "entries": 37
+    },
+    {
+      "source": "sm-monirulislam/SM-IPTV/SM All TV.m3u",
+      "entries": 152
+    },
+    {
+      "source": "mehedihasandipu31/Mehediiptv/Ayna OTT.m3u",
+      "entries": 21
+    },
+    {
+      "source": "ryuzein/Pandawa-Eazy-Tools/IPTV/bolaku.m3u",
+      "entries": 47
+    },
+    {
+      "source": "junguler/m3u-radio-music-playlists/+merged+/b/bangla.m3u",
+      "entries": 60
+    },
+    {
+      "source": "nehalmahamuddev/SM-IPTV-Category-Playlists-Auto-Sync/playlists/sm_latest/all.m3u",
+      "entries": 86
+    },
+    {
+      "source": "srhady/Hady/Own.m3u",
+      "entries": 79
+    },
+    {
+      "source": "masumbill/bdiptv/mix.m3u",
+      "entries": 172
+    },
+    {
+      "source": "devfahim00/TvCore/assets/demo_playlist.m3u",
+      "entries": 21
+    },
+    {
+      "source": "ahan443/FAST-IPTV/direct_M3u.m3u",
+      "entries": 98
+    },
+    {
+      "source": "axnus2/Live24X/homess.m3u",
+      "entries": 20
+    },
+    {
+      "source": "Network-pirate/BD-IPTV/playlist.m3u",
+      "entries": 160
+    },
+    {
+      "source": "KaneenApp/NeuroSources/playlist/b1otto-Biostar_TV_World.m3u",
+      "entries": 64
+    },
+    {
+      "source": "ryuzein/Pandawa-Eazy-Tools/IPTV/bd_jagobd.m3u",
+      "entries": 18
+    },
+    {
+      "source": "sarsx3/tv-api/Tv 4.m3u",
+      "entries": 70
+    },
+    {
+      "source": "AssadikBitul/playlist/bdnews.m3u",
+      "entries": 17
+    },
+    {
+      "source": "mehedihasandipu31/Mehediiptv/New Update Iptv.m3u",
+      "entries": 26
+    },
+    {
+      "source": "Iqbalftr/Iqbalftr/freeactv.m3u",
+      "entries": 91
+    },
+    {
+      "source": "eishakilei-bd08/eitv/e.m3u",
+      "entries": 144
+    },
+    {
+      "source": "arbd24/img/tv/2.m3u",
+      "entries": 43
+    },
+    {
+      "source": "amazeyourself/m3u/tangotv.m3u",
+      "entries": 27
+    },
+    {
+      "source": "freedish2024/personal-project.sr/#@@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#EXTM3U.m3u",
+      "entries": 91
+    },
+    {
+      "source": "ahan443/FreeHunter/161126.m3u",
+      "entries": 133
+    },
+    {
+      "source": "srshehab71/SRB-Tv-Zone/srbtv3.m3u",
+      "entries": 62
+    },
+    {
+      "source": "sm-monirulislam/SM-IPTV/akash_all_player.m3u",
+      "entries": 14
+    },
+    {
+      "source": "MRM3UK/New-try/playlist.m3u",
+      "entries": 44
+    },
+    {
+      "source": "ahan443/FreeHunter/3010261.m3u",
+      "entries": 191
+    },
+    {
+      "source": "sarsx3/aladin430/playlists/hk-tv.m3u",
+      "entries": 68
+    },
+    {
+      "source": "AshrafulMahbeer/bdiptv.code/channels.m3u",
+      "entries": 13
+    },
+    {
+      "source": "stablesports711-hue/stable-sports-iptv/STABLE-SPORTS TV.m3u",
+      "entries": 53
+    },
+    {
+      "source": "ahan443/FAST-IPTV/Internal(1).m3u",
+      "entries": 78
+    },
+    {
+      "source": "3Mahin/IPTV/tv.m3u",
+      "entries": 45
+    },
+    {
+      "source": "ahan443/FAST-IPTV/i4tk_m3u.m3u8",
+      "entries": 46
+    },
+    {
+      "source": "Buffer777/SportsTvApi/premium.m3u",
+      "entries": 35
+    },
+    {
+      "source": "jahidkex/MY-TV/fifa26.m3u",
+      "entries": 21
+    },
+    {
+      "source": "junguler/m3u-radio-music-playlists/web-radio_directory/Entertainment.m3u",
+      "entries": 23
+    },
+    {
+      "source": "Md-Shariful-Islam-Himel/btcl_iptv/IPTV_v28.m3u8",
+      "entries": 32
+    },
+    {
+      "source": "eishakilei-bd08/soha/bdtv.m3u",
+      "entries": 114
+    },
+    {
+      "source": "FCNch/Enet-Fiber/cdn.m3u",
+      "entries": 15
+    },
+    {
+      "source": "kilirushi/iptv/us_ythls.m3u",
+      "entries": 36
+    },
+    {
+      "source": "masud673/masud/tv.m3u",
+      "entries": 58
+    },
+    {
+      "source": "iamtareq/iptv/clubbd.m3u",
+      "entries": 10
+    },
+    {
+      "source": "ahan443/FAST-IPTV/zpy8.m3u.m3u8",
+      "entries": 62
     }
   ],
   "totals": {
-    "entries": 13208,
-    "testedUrls": 5532,
-    "workingUrls": 2906,
-    "channels": 2058,
-    "smoothChannels": 1761
+    "entries": 26918,
+    "testedUrls": 13071,
+    "workingUrls": 3317,
+    "channels": 1980,
+    "smoothChannels": 1547
   },
   "perCategory": {
-    "Live Events": 1,
-    "Bangla": 83,
-    "Bangla News": 16,
-    "Sports": 310,
-    "Indian Bangla": 38,
-    "Hindi": 189,
-    "English": 274,
-    "Movies": 135,
-    "News": 350,
-    "Kids": 168,
-    "Documentary": 103,
-    "Music": 176,
-    "Religious": 108,
-    "Radio": 15,
-    "Others": 92
+    "Bangla": 97,
+    "Bangla News": 13,
+    "Sports": 272,
+    "Indian Bangla": 48,
+    "Hindi": 162,
+    "English": 260,
+    "Movies": 104,
+    "News": 354,
+    "Kids": 158,
+    "Documentary": 106,
+    "Music": 173,
+    "Religious": 112,
+    "Radio": 27,
+    "Others": 94
   },
+  "possibleDuplicates": [
+    "Bangla: ATN Bangla  <->  ATN Bangla UK",
+    "Bangla: ATN Bangla  <->  ATN BANGLA USA",
+    "Bangla: Bangla TV  <->  Bangla jago",
+    "Bangla: Bangla TV  <->  U Bangla",
+    "Bangla: Bangla TV  <->  Bangla Plus",
+    "Bangla: Desh TV  <->  Deshi TV",
+    "Bangla: KTV Bangla  <->  ETV BANGLA",
+    "Bangla: KTV Bangla  <->  JTV Bangla",
+    "Bangla: DTV USA  <->  ATV USA",
+    "Bangla: DTV USA  <->  ITV USA",
+    "Bangla: ETV BANGLA  <->  JTV Bangla",
+    "Bangla: ATV USA  <->  ITV USA",
+    "Sports: T Sports  <->  A Sports",
+    "Sports: T Sports  <->  DSPORTS",
+    "Sports: T Sports  <->  M Sports",
+    "Sports: T Sports  <->  CT SPORTS - AQ",
+    "Sports: T Sports  <->  T Sports B 🇧🇩 Bangladesh",
+    "Sports: PTV Sports  <->  CTV SPORTS",
+    "Sports: DD Sports  <->  DSPORTS",
+    "Sports: Espn  <->  ESPNU",
+    "Sports: A Sports  <->  A Spor",
+    "Sports: A Sports  <->  DSPORTS",
+    "Sports: A Sports  <->  M Sports",
+    "Sports: beIN SPORTS XTRA  <->  beIN SPORTS",
+    "Sports: FOX Sports  <->  Fox Sports News",
+    "Sports: KTV Sport Plus  <->  KTV Sport",
+    "Sports: ESPN 6  <->  ESPNU",
+    "Sports: Golf Channel  <->  GOLFPASS",
+    "Sports: NBC Sports  <->  NBC Sports Now",
+    "Sports: ESPN 5  <->  ESPNU",
+    "Sports: NFL Network  <->  NHL Network",
+    "Sports: DSPORTS  <->  M Sports",
+    "Sports: SporTV  <->  Sport 1",
+    "Sports: SporTV  <->  Sport5",
+    "Sports: ESPN 3  <->  ESPNU",
+    "Sports: ESPN 4  <->  ESPNU",
+    "Sports: ESPN 7  <->  ESPNU",
+    "Sports: ESPN2  <->  ESPNU",
+    "Sports: ESPN2  <->  ESPN S2",
+    "Sports: TyC Sports  <->  TyC Sports USA",
+    "Sports: 2TV Sport  <->  KTV Sport",
+    "Sports: 5Sport  <->  X SPORT",
+    "Sports: Fight TV  <->  FightBox",
+    "Sports: TVRI Sport  <->  TVR Sport",
+    "Sports: CT SPORTS - AQ  <->  CTV SPORTS",
+    "Sports: South Africa Vs Bangladesh - A SPORTS - AQ  <->  South Africa Vs Bangladesh - T SPORTS",
+    "Indian Bangla: R Plus Gold  <->  R Plus",
+    "Indian Bangla: R Plus  <->  R Plus News",
+    "Hindi: Sony SAB  <->  Sony TV",
+    "Hindi: Colors  <->  Colors MENA",
+    "Hindi: Sony TV  <->  Sony KAL",
+    "Hindi: Sony TV  <->  Sony Pal",
+    "Hindi: Sony KAL  <->  Sony Pal",
+    "Hindi: Bollywood  <->  Bollywood 4U",
+    "Hindi: Disha TV  <->  Odisha TV",
+    "English: Wild TV  <->  Wild West TV",
+    "English: HGTV  <->  HSTV",
+    "English: Thanthi One  <->  Thanthi TV",
+    "English: Metro TV  <->  Retro TV",
+    "English: Pursuit Channel  <->  PursuitUP",
+    "English: BRIDGE  <->  BRIDGE Rock",
+    "Movies: Movie Sphere  <->  MovieSphere AU",
+    "Movies: Movie Sphere  <->  MovieSphere Gold",
+    "News: News Live  <->  INews",
+    "News: News Live  <->  News 1st",
+    "News: News Live  <->  News J",
+    "News: News Live  <->  Newsmax TV",
+    "News: News Live  <->  T News",
+    "News: News Live  <->  A News",
+    "News: News Live  <->  News Hour",
+    "News: News Live  <->  News Only",
+    "News: News Live  <->  NewsX",
+    "News: News Live  <->  M News",
+    "News: BBC News (UK)  <->  ABC News",
+    "News: DW News  <->  DD News",
+    "News: ABC News  <->  ABP News",
+    "News: ABC News  <->  SABC News",
+    "News: NDTV 24x7  <->  NDTV MP",
+    "News: AccuWeather  <->  AccuWeather NOW",
+    "News: BEK TV News  <->  BRK News",
+    "News: NDTV Profit  <->  NDTV Profit KBCT",
+    "News: 4TV News  <->  ETV News",
+    "News: 4TV News  <->  VTV News",
+    "News: 4TV News  <->  KTV News",
+    "News: CBS News  <->  CBN News",
+    "News: ETV News  <->  VTV News",
+    "News: ETV News  <->  KTV News",
+    "News: GTC News  <->  PTC News",
+    "News: INews  <->  T News",
+    "News: INews  <->  A News",
+    "News: INews  <->  M News",
+    "News: Jantantra TV  <->  Janta TV",
+    "News: News J  <->  NewsX",
+    "News: T News  <->  A News",
+    "News: T News  <->  RT News",
+    "News: T News  <->  M News",
+    "News: TVN News  <->  TV5 News",
+    "News: A News  <->  M News",
+    "News: CBN News  <->  CNN NEWS",
+    "News: VTV News  <->  KTV News",
+    "Kids: Duronto TV  <->  DurontoTV",
+    "Kids: Disney Channel  <->  Disney JR",
+    "Kids: Disney Channel  <->  Disney XD",
+    "Kids: Disney Channel  <->  Disney Channel East",
+    "Kids: Nickjr  <->  Nick Jr CEE",
+    "Kids: PBS Kids  <->  EBS Kids",
+    "Kids: Kartoon Channel!  <->  CARTOON-TV",
+    "Kids: Minimax  <->  Minimax CEE",
+    "Kids: Botflix Kids  <->  Botflix TV",
+    "Documentary: Travel XP  <->  Travel",
+    "Documentary: HISTORY TV  <->  History Hit",
+    "Music: MTV India  <->  HMTV (India)",
+    "Music: Power Turk  <->  PowerTurk Slow",
+    "Religious: MADANI TV  <->  Madani Channel Urdu",
+    "Religious: Islamic TV  <->  Islam TV",
+    "Religious: Channel Divya  <->  Divyavani TV",
+    "Religious: Iqraa  <->  Iqra TV",
+    "Religious: Sanskar TV  <->  Sanskar UK",
+    "Religious: Sanskar TV  <->  Sanskar USA",
+    "Others: PTC Punjabi  <->  PTC Punjabi Gold",
+    "Others: PTC Punjabi  <->  GTC Punjabi",
+    "Others: GTC Punjabi  <->  GTC Punjabi UK",
+    "Others: FashionTV  <->  Fashion TV",
+    "Others: FASHION ONE  <->  Fashion TV"
+  ],
   "failureReasons": {
-    "timeout": 1582,
-    "HTTP 404": 412,
-    "HTTP 403": 328,
-    "ENOTFOUND": 106,
-    "HTTP 451": 38,
-    "HTTP 400": 26,
-    "UND_ERR_SOCKET": 21,
-    "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR": 17,
-    "CERT_HAS_EXPIRED": 13,
-    "HTTP 512": 9,
-    "stream sent too little data": 7,
-    "HTTP 500": 7,
-    "ECONNREFUSED": 6,
-    "HTTP 429": 6,
-    "HTTP 503": 5,
-    "HTTP 401": 5,
-    "HTTP 504": 4,
-    "EAI_AGAIN": 4,
-    "no segments": 3,
-    "ECONNRESET": 3,
-    "HTTP 530": 3,
-    "ERR_TLS_CERT_ALTNAME_INVALID": 3,
-    "UNABLE_TO_GET_ISSUER_CERT_LOCALLY": 2,
-    "got a web page, not video": 2,
-    "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE": 2,
-    "HTTP 502": 2,
+    "timeout": 3455,
+    "HTTP 404": 2302,
+    "ENOTFOUND": 1899,
+    "HTTP 403": 738,
+    "HTTP 401": 255,
+    "ECONNREFUSED": 253,
+    "got a web page, not video": 122,
+    "HTTP 429": 108,
+    "HTTP 512": 53,
+    "EAI_AGAIN": 50,
+    "HTTP 451": 42,
+    "HTTP 503": 40,
+    "stream sent too little data": 37,
+    "HTTP 410": 37,
+    "HTTP 400": 30,
+    "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR": 29,
+    "ECONNRESET": 28,
+    "UND_ERR_SOCKET": 25,
+    "HTTP 500": 20,
+    "HTTP 458": 19,
+    "ERR_TLS_CERT_ALTNAME_INVALID": 17,
+    "HTTP 511": 17,
+    "CERT_HAS_EXPIRED": 16,
+    "HTTP 530": 14,
+    "fetch failed": 12,
+    "HTTP 502": 11,
+    "no segments": 6,
+    "HTTP 504": 6,
+    "UNABLE_TO_GET_ISSUER_CERT_LOCALLY": 6,
+    "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE": 5,
+    "HTTP 513": 4,
+    "HTTP 452": 4,
+    "UNABLE_TO_VERIFY_LEAF_SIGNATURE": 2,
+    "Cannot read properties of null (reading 'getReader')": 2,
+    "HTTP 523": 2,
+    "HTTP 406": 2,
     "Request cannot be constructed from a URL that includes credentials: https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8": 1,
-    "fetch failed": 1,
     "Request cannot be constructed from a URL that includes credentials: https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/playlist.m3u8": 1,
     "Request cannot be constructed from a URL that includes credentials: https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/gnnnews-181/playlist.m3u8": 1,
     "Request cannot be constructed from a URL that includes credentials: https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/Neo-110/playlist.m3u8": 1,
     "Request cannot be constructed from a URL that includes credentials: https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/lhrrang-179/playlist.m3u8": 1,
     "Request cannot be constructed from a URL that includes credentials: https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/time-news-172/playlist.m3u8": 1,
-    "UNABLE_TO_VERIFY_LEAF_SIGNATURE": 1,
-    "Cannot read properties of null (reading 'getReader')": 1,
-    "HTTP 513": 1
+    "Request cannot be constructed from a URL that includes credentials: http://Rochdi@starshare.net/live/Suryaaa/SURYAAAA/3753.ts": 1,
+    "HTTP 402": 1,
+    "HTTP 520": 1,
+    "empty master playlist": 1
   }
 }

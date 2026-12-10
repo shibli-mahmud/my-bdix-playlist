@@ -26,20 +26,20 @@ const CFG = {
 const CATEGORIES = ['Live Events', 'Bangla', 'Bangla News', 'Sports', 'Indian Bangla', 'Hindi', 'English',
   'Movies', 'News', 'Kids', 'Documentary', 'Music', 'Religious', 'Radio', 'Others'];
 
-const BD_NEWS = /somoy|jamuna|independent|ekattor|71 tv|channel ?24|dbc|^news ?24$|atn news|ekhon|bangla ?vision news|desh tv news|rtv news|ntv news|channel i news|btv news|jago news|city news|bbc bangla/i;
-const INDIAN_BANGLA = /jalsha|zee bangla|colors bangla|sun bangla|aakash aath|akash aath|enterr10 bangla|sony aath|ruposhi bangla|abp ananda|ananda barta|\br ?plus\b|calcutta|kolkata|zee 24 ghanta|tv9 bangla|news18 bangla|dd bangla|sangeet bangla|klikk|hoichoi|republic bangla|zillar barta|rctv|news live bangla|news 21 bangla|amar bangla ind|biswa bangla|balurghat/i;
+const BD_NEWS = /somoy|jamuna|independent|ekattor|71 tv|^channel ?24( news)?$|dbc|^news ?24( bangla)?$|atn news|^ekhon( tv)?$|bangla ?vision news|desh tv news|rtv news|ntv news|channel i news|btv news|jago news|city news|bbc bangla/i;
+const INDIAN_BANGLA = /jalsha|zee bangla|colors bangla|sun bangla|aakash aath|akash aath|enterr10 bangla|sony aath|ruposhi bangla|abp ananda|ananda barta|\br ?plus\b|calcutta|kolkata|zee 24 ghanta|tv9 bangla|news18 bangla|dd bangla|sangeet bangla|klikk|hoichoi|republic bangla|zillar barta|rctv|news live bangla|news 21 bangla|amar bangla ind|biswa bangla|balurghat|enter ?r?10|khushboo|amar bangla|rupasi|rupasy|tv ?9 bangla|aakaash|aakash bangla|sananda|ekhon kolkata|jaan bangla|colou?r bangla|shree bangla|ruposhi/i;
 const BD_CARTOONS = /gopal bhar|motu patlu|doraemon|oggy|shin ?chan|nonta fonta|thakumar jhuli|tenida|ben 10|ninja hattori|nut boltu|lullu|bantul|shiva\b|pakdam|chhota bheem|tom (and|&) jerry|mr\.? bean|cartoon/i;
-const FOREIGN = /telugu|tamil|kannada|malayalam|marathi|punjabi|gujarati|afrique|vitrina|chinese|japan|korea|fashion|arab|turk|urdu|pakistan|nepal|sinhala|\bru\b|russia/i;
+const FOREIGN = /[\u0400-\u04ff]|kronehit|telugu|tamil|kannada|malayalam|marathi|punjabi|gujarati|afrique|vitrina|chinese|japan|korea|fashion|arab|turk|urdu|pakistan|nepal|sinhala|\bru\b|russia/i;
 const RELIGIOUS_NAMES = /islam|imam hussein|bhakti|bhakthi|bhajan|gurbani|krsna|krishna|hosanna|grace tv|goodness|god tv|church|ewtn|harvest tv|sandesh|divya|darshan|ahlulbayt|hadi tv|fazal|aradana|awakening|arihant|chintpurni|aastha|sanskar|satsang|ramayan|mahavir|jinvani|paras|ishwar|al ?quran|sunnah|madani|peace tv|iqra|huda/i;
 const BIZ_NEWS = /cnbc|cnn|bloomberg|fox business|al jazeera|bbc world|sky news|euronews|france 24|dw\b|cgtn|nhk|abc news|cbs news|nbc news|ndtv|aaj tak|zee news|abp news|india today|times now|republic/i;
 // Used for sources marked "only": "bangla": keep just Bangladeshi + Indian Bangla channels from big mixed lists.
-const BANGLA_ONLY = /somoy|jamuna|independent tv|ekattor|channel ?24|\bdbc\b|\batn\b|ekhon|\bbtv\b|\bntv\b|\brtv\b|channel i\b|maasranga|boishakhi|bangla ?vision|desh tv|deshi|deepto|nagorik|gazi|asian tv|ekushey|ekushe|\bmy tv\b|mohona|\bsa tv\b|bijoy|ananda|global tv|nexus|green tv|duronto|\bt ?sports\b|bangla|bengali|jalsha|sony aath|aakash aath|akash aath|enterr10|ruposhi|\br ?plus\b|kolkata|calcutta|ghanta|channel 9|channel s\b|banglar|probashi|jago|bioscope|toffee|sangsad|bongo|bd ?news|news ?24|sun bangla|colors bangla|zee bangla/i;
+const BANGLA_ONLY = /somoy|jamuna|independent tv|ekattor|channel ?24|\bdbc\b|^(ntv|rtv|btv|atn)( (hd|bangla|europe|uk|usa|news|national|ctg|chattogram|world|bd))*$|^ekhon( tv)?$|atn bangla|atn news|channel i\b|maasranga|boishakhi|bangla ?vision|desh tv|deshi|deepto|nagorik|gazi|asian tv|ekushey|ekushe|\bmy tv\b|mohona|\bsa tv\b|bijoy|ananda|global tv|nexus|green tv|duronto|\bt ?sports\b|bangla|bengali|jalsha|sony aath|aakash aath|akash aath|enterr10|ruposhi|\br ?plus\b|kolkata|calcutta|ghanta|channel 9|channel s\b|banglar|probashi|jago|bioscope|toffee|sangsad|bongo|bd ?news|news ?24|sun bangla|colors bangla|zee bangla/i;
 const ADULT =/adult|xxx|18\+|porn|playboy|brazzers|hustler|redlight|private tv|erotic|\bsexy?\b|vivid/i;
 const JUNK = /promo|welcome|telegram|join us|contact|support us|subscribe|donate|notice|update info|test stream/i;
 
 function classify(group, name) {
-  const g = (group || '').toLowerCase(), n = (name || '').toLowerCase(), both = g + ' ' + n;
-  if (/radio|\bfm\b/.test(g) || /\bfm\b|radio/.test(n)) return 'Radio';
+  const g = (group || '').toLowerCase(), n = displayName(name || '').toLowerCase(), both = g + ' ' + n;
+  if (/radio|\bfm\b/.test(g) || /\bfm\b|radio|akashvani|^air /.test(n)) return 'Radio';
   if (/event|live match|match ?day/.test(g)) return 'Live Events';
   if (BD_CARTOONS.test(n)) return 'Kids';
   if (BD_NEWS.test(n)) return 'Bangla News';
@@ -68,7 +68,7 @@ function classify(group, name) {
   if (/movie|cinema|film|hbo|cinemax|\bmovies\b/.test(both) || /sony max|star gold|&\s?pictures|and pictures|zee action|zee classic|sony pix|\bmnx\b|\bmn\+|romedy|\bpix\b|b4u movies|utv movies|utv action|colors cineplex|star movies|sony wah|filmy/.test(n)) return 'Movies';
   if (/hindi|india|bollywood|star plus|zee tv|colors|sony|sab|&tv|star bharat|dangal/.test(both)) return 'Hindi';
   if (/bangla|bangladesh|\bbd\b|bdix|akash|toffee|dhaka|deshi|ftp/.test(g) ||
-      /btv|atn|ntv|rtv|channel i|channel s|bangla ?vision|deshi|ekusey|probashi|maasranga|boishakhi|banglavision|desh tv|deepto|nagorik|gazi|asian tv|ekushey|my tv|mohona|sa tv|bijoy|ananda tv|global tv|nexus|green tv|duronto/.test(n)) return 'Bangla';
+      /^(ntv|rtv|btv|atn)( (hd|bangla|europe|uk|usa|news|national|ctg|chattogram|world|bd))*$|channel i\b|channel s\b|bangla ?vision|deshi|ekusey|probashi|maasranga|boishakhi|banglavision|desh tv|deepto|nagorik|gazi|asian tv|ekushey|my tv|mohona|sa tv|bijoy|ananda tv|global tv|nexus|green tv|duronto/.test(n)) return 'Bangla';
   if (/english|international|usa|united states|\buk\b|entertainment|general|series/.test(g)) return 'English';
   return 'Others';
 }
@@ -240,13 +240,35 @@ async function check(e) {
 
 // ---------------------------------------------------------------- names
 function displayName(n) {
-  return n.replace(/[\u200b-\u200f\u202a-\u202e\ufeff]/g, '').replace(/^\s*\d{1,4}\s*[.)-]\s*/, '').replace(/\s+(KB|Ind)\s*$/i, '').replace(/\[[^\]]*\]/g, ' ').replace(/\((\d+|\d{3,4}p|backup|bdix|server ?\d*|link ?\d*|[a-z]?\d+)\)/gi, ' ')
-    .replace(/(\s*\(\d+\))+/g, ' ').replace(/[|•★♛]+.*$/, '').replace(/\s+/g, ' ').trim() || n.trim();
+  return n
+    .replace(/[​-‏‪-‮﻿]/g, '')                  // invisible characters
+    .replace(/^\s*[┃|║]\s*[^┃|║]{1,20}[┃|║]\s*/, '')                     // "┃BANGLA┃ NTV" source tags
+    .replace(/^\s*(BD|PK|IN|UK|US|BAN|BN|IND)\s*[:_|-]\s*/i, '')          // "BD_Somoy TV", "BD: Nagorik"
+    .replace(/^\s*\d{1,4}\s*[.)-]\s*/, '')                                // "039. Ananda TV"
+    .replace(/\[[^\]]*\]/g, ' ')                                          // "[Backup 1]", "[Not 24/7]", "[Geo-blocked]"
+    .replace(/\(\s*(\d+|\d{3,4}p|back-?up\s*\d*|bdix|server ?\d*|link ?\d*|[a-z]?\d+|ads only|geo-?blocked|not 24\/7|hd|sd|fhd)?\s*\)/gi, ' ')  // "(576p)", "( )", "(Back-Up)"
+    .replace(/\s+(KB|Ind)\s*$/i, '')                                       // source suffixes
+    .replace(/\s+-?\s*back-?up\s*\d*\s*$/i, '')                           // trailing "Backup 2"
+    .replace(/[|•★♛]+.*$/, '')
+    .replace(/\s+/g, ' ').trim() || n.trim();
 }
 // Different playlists spell the same channel differently. Each rule maps a variant onto one canonical name
 // so the channel appears ONCE, with all its links merged behind it. Add more here when you spot duplicates
 // (report.json -> possibleDuplicates lists likely candidates after every build).
 const ALIASES = [
+  [/\btv ?9\b/g, 'tv9'], [/^news ?24( bangla)?$/g, 'news24'],
+  [/\b(aakaash|aakash|akash) (aath|ahtt|8)\b/g, 'aakash aath'],
+  [/\benter ?r?10\b/g, 'enterr10'],
+  [/^(akhon|ekhon) kolkata$/g, 'ekhon kolkata'],
+  [/\bcolou?r bangla cinema\b/g, 'colors bangla cinema'],
+  [/^khushboo( bangla)?$/g, 'khushboo bangla'],
+  [/নাগরিক টিভি/g, 'nagorik'], [/বিটিভি চট্টগ্রাম/g, 'btv ctg'], [/বিটিভি নিউজ/g, 'btv news'], [/^বিটিভি$/g, 'btv'],
+  [/সময় টিভি|^সময়$/g, 'somoy'], [/যমুনা টিভি/g, 'jamuna'], [/চ্যানেল আই/g, 'channel i'], [/এনটিভি/g, 'ntv'], [/আরটিভি/g, 'rtv'],
+  [/^(btv )?(sangsad|shangshad|sangshad)( television| tv)?$/g, 'sangsad'],
+  [/^rana cables?( tv)?$/g, 'rana cable'], [/^mytv$/g, 'my tv'], [/^g ?tv( bangla)?$/g, 'gazi tv'], [/\banando\b/g, 'ananda'],
+  [/\b(rupasi|rupasy|ruposhi) bangla\b/g, 'ruposhi bangla'], [/\bjankhar\b/g, 'jhankar'], [/^deshi tv bangla$/g, 'deshi tv'],
+  [/^ntv bangla$/g, 'ntv'], [/^ntv (tv )?uk$/g, 'ntv europe'],
+  [/^sananda tv.*$/g, 'sananda'],
   [/\bekush(e|ey|ay|ee)\b|\bekusey\b/g, 'ekushey'],
   [/\bsomoy news\b/g, 'somoy'],
   [/\bjamuna news\b/g, 'jamuna'],
@@ -262,7 +284,7 @@ const ALIASES = [
   [/\bsony ten\b/g, 'sony ten'],
   [/\bhistory tv ?18\b/g, 'history tv18'],
   [/\bcolors bangla\b/g, 'colors bangla'],
-  [/\bjalsha movies\b/g, 'star jalsha movies'],
+  [/\b(star )?jalsha movi(e|es|s)\b/g, 'star jalsha movies'],
   [/^jalsha( bangla)?( bd)?$/g, 'star jalsha'],
   [/\bal ?jazeera english\b/g, 'al jazeera'],
   [/\s+-\s+aq$/g, ''],                                  // "- AQ" is a source tag, not part of the name
@@ -274,7 +296,8 @@ const ALIASES = [
   [/^ndtv( news| 24x7)$/g, 'ndtv'],
 ];
 function channelKey(n) {
-  let s = displayName(n).toLowerCase().replace(/&/g, ' and ');
+  let s = displayName(n).toLowerCase().replace(/&/g, ' and ')
+    .replace(/\b(hd|fhd|uhd|4k|sd|hq|1080p?|720p?|576p?|480p?|360p?)\b/g, ' ').replace(/\s+/g, ' ').trim();
   for (const [re, to] of ALIASES) s = s.replace(re, to);
   return s
     // quality / format / marketing words never make a different channel: NTV and NTV HD are the same channel
@@ -308,7 +331,7 @@ await Promise.all(Array.from({ length: 8 }, async () => {      // download sourc
       const r = await fetch(url, { headers: { 'User-Agent': 'playlist-builder' }, signal: AbortSignal.timeout(60000) });
       if (!r.ok) throw new Error('HTTP ' + r.status);
       let items = parseM3U(await r.text(), label);
-      if (s.only === 'bangla') items = items.filter(e => BANGLA_ONLY.test(e.name) || /bangla|bangladesh|bdix|\bbd\b/i.test(e.group));
+      if (s.only === 'bangla') items = items.filter(e => BANGLA_ONLY.test(displayName(e.name)) || /bangla|bangladesh|bdix|\bbd\b/i.test(e.group));
       fetched[idx] = items;
       sourceStats[idx] = { source: label, entries: items.length };
     } catch (err) {
@@ -351,7 +374,11 @@ if (NO_TEST) {
 }
 
 // group working streams into channels
-const working = todo.filter(e => e.ok);
+const banglaOnlySources = new Set(JSON.parse(fs.readFileSync(path.join(DIR, 'sources.json'), 'utf8')).sources
+  .filter(s => s.only === 'bangla').map(s => s.repo ? `${s.repo}/${s.path}` : s.url));
+const passesBanglaOnly = e => !/[\u0400-\u04ff]/.test(e.name) && BANGLA_ONLY.test(displayName(e.name)) || /bangla|bangladesh|bdix|\bbd\b/i.test(e.group);
+const isVodFile = e => /\.(mp4|mkv|avi|mov|webm)(\?|$)/i.test(e.url.replace(/#.*$/, '')) || /webdl|web-dl|\.mp4\b/i.test(e.name);
+const working = todo.filter(e => e.ok && !isVodFile(e) && !(banglaOnlySources.has(e.source) && !passesBanglaOnly(e)));
 const channels = new Map();
 for (const e of working) {
   const key = channelKey(e.name) || e.url;
