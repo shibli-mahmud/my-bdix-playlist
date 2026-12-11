@@ -1,11 +1,11 @@
 name: Update playlist
 
-# Every 6 hours on GitHub's servers: re-download every source playlist, test the links, publish.
+# Once a day on GitHub's servers: re-download every source playlist, test the links, publish.
 # The runner is outside Bangladesh, so build.mjs --cloud keeps BDIX-only links that passed on a Bangladeshi
 # network in the last 7 days (run update.ps1 at home now and then to refresh those).
 on:
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '17 21 * * *'   # once a day, 03:17 Bangladesh time
   workflow_dispatch:
 
 permissions:

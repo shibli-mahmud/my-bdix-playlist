@@ -14,7 +14,7 @@ const CFG = {
   concurrency: 60,
   perHost: 4,
   maxPerChannel: 1,          // streams per channel in playlist.m3u: 1 = each channel listed exactly once (backups live in channels.json for the app)
-  maxPerChannelApp: 5,       // streams per channel in channels.json (the app fails over through these)
+  maxPerChannelApp: 8,       // streams per channel in channels.json (the app checks these on each network and fails over through them)
   lowBandwidthKbps: 1600,    // a stream "fits low bandwidth" if it has a quality level at or under this
                              // (leaves headroom on a ~2 Mbps line / weak 2.4 GHz Wi-Fi)
   smoothFactor: 1.2,         // download speed must be >= 1.2x the stream bitrate to count as smooth
@@ -407,7 +407,16 @@ const banglaOnlySources = new Set(JSON.parse(fs.readFileSync(path.join(DIR, 'sou
   .filter(s => s.only === 'bangla').map(s => s.repo ? `${s.repo}/${s.path}` : s.url));
 const passesBanglaOnly = e => !/[\u0400-\u04ff]/.test(e.name) && BANGLA_ONLY.test(displayName(e.name)) || /bangla|bangladesh|bdix|\bbd\b/i.test(e.group);
 const isVodFile = e => /\.(mp4|mkv|avi|mov|webm)(\?|$)/i.test(e.url.replace(/#.*$/, '')) || /webdl|web-dl|\.mp4\b/i.test(e.name);
-const working = todo.filter(e => e.ok && !isVodFile(e) && !(banglaOnlySources.has(e.source) && !passesBanglaOnly(e)));
+// Links whose server did not answer at all (timeout, refused, unreachable) may still work on another ISP: BDIX servers
+// are only reachable inside some networks. They are published as "unverified" (ranked last); each app checks them on its
+// own network. Links whose domain no longer exists (ENOTFOUND) or that answered with an error are dropped.
+const NO_ANSWER = /timeout|ETIMEDOUT|ECONNREFUSED|EHOSTUNREACH|ENETUNREACH|ECONNRESET|UND_ERR_CONNECT|unreachable from here/;
+for (const e of todo) if (!e.ok && NO_ANSWER.test(e.err || '')) {
+  e.unverified = true;
+  e.type ||= /\.mpd(\?|$)/i.test(e.url) ? 'dash' : /m3u8/i.test(e.url) ? 'hls' : 'direct';
+  e.startMs = 30000;
+}
+const working = todo.filter(e => (e.ok || e.unverified) && !isVodFile(e) && !(banglaOnlySources.has(e.source) && !passesBanglaOnly(e)));
 const channels = new Map();
 for (const e of working) {
   const key = channelKey(e.name) || e.url;
@@ -444,7 +453,7 @@ console.error(`foreign look-alikes removed from Bangladeshi channels: ${droppedL
 const fitsLow = e => !!e.needKbps && e.needKbps <= CFG.lowBandwidthKbps;
 const maxHeight = e => Math.max(e.height || 0, ...(e.variants || []).map(v => v.height || 0));
 const wideLadder = e => (e.variants || []).length >= 2 && fitsLow(e) && maxHeight(e) >= 720;
-const score = e => (wideLadder(e) ? 3e6 : 0) + (e.smooth ? 1e6 : 0) + Math.min(maxHeight(e), 1080) * 500
+const score = e => (e.unverified ? -1e7 : 0) + (wideLadder(e) ? 3e6 : 0) + (e.smooth ? 1e6 : 0) + Math.min(maxHeight(e), 1080) * 500
   + (fitsLow(e) ? 4e5 : 0) + (e.type === 'hls' ? 1e5 : e.type === 'direct' ? 5e4 : 0) - Math.min(e.startMs, 30000);
 // How widely carried each channel is (number of playlist entries naming it, working or not): used to order
 // channels the first time a category gets numbered, so well-known channels get the low numbers.
@@ -458,14 +467,16 @@ for (const [key, list] of channels) {
   const best = list[0];
   // category: majority vote across all sources' labels for this channel
   const votes = {};
-  for (const e of list) for (const [g, n] of [[e.group, e.name], ...(e.alsoNamed || [])]) {
+  // only tested links vote on category and name when the channel has any (unverified labels are noisier)
+  const voters = list.some(e => !e.unverified) ? list.filter(e => !e.unverified) : list;
+  for (const e of voters) for (const [g, n] of [[e.group, e.name], ...(e.alsoNamed || [])]) {
     const c = classify(g, n);
     if (c !== 'Others') votes[c] = (votes[c] || 0) + (channelKey(n) === key ? 3 : 1);   // a channel's own name outweighs other labels on the same link
   }
   const category = Object.entries(votes).sort((a, b) => b[1] - a[1])[0]?.[0] || 'Others';
   // Name: the spelling most sources use, without "HD/FHD" (quality is shown as a badge instead), shortest on ties.
   const nameVotes = {};
-  for (const e of list) for (const [, n] of [[e.group, e.name], ...(e.alsoNamed || [])]) {
+  for (const e of voters) for (const [, n] of [[e.group, e.name], ...(e.alsoNamed || [])]) {
     if (channelKey(n) !== key) continue;
     const clean = displayName(n).replace(/\s*\b(F?HD|UHD|4K|SD|HQ|1080p|720p)\b\s*/gi, ' ').replace(/\s+/g, ' ').trim();
     if (clean) nameVotes[clean] = (nameVotes[clean] || 0) + 1;
@@ -478,7 +489,7 @@ for (const [key, list] of channels) {
   const streams = list.slice(0, CFG.maxPerChannelApp).map(e => ({
     url: e.url, headers: e.headers, kodiprops: e.kodi, type: e.type, smooth: e.smooth,
     lowBandwidth: fitsLow(e), adaptive: wideLadder(e), height: e.height || 0, maxHeight: maxHeight(e), variants: e.variants || [],
-    speedKbps: e.speedKbps, bitrateKbps: e.needKbps, startMs: e.startMs, source: e.source, verified: e.verified,
+    speedKbps: e.speedKbps, bitrateKbps: e.needKbps, startMs: e.startMs, source: e.source, verified: e.verified, unverified: e.unverified || undefined,
   }));
   final.push({ id: key, name, category, hd, logo, tvgId: list.find(e => e.tvgId)?.tvgId || '', streams, popularity: popularity.get(key) || 1 });
 }
@@ -493,6 +504,7 @@ const NUMBER_RANGES = {
   'News': [1701, 2099], 'Kids': [2101, 2399], 'Documentary': [2401, 2599], 'Music': [2601, 2899],
   'Religious': [2901, 3099], 'Radio': [3101, 3199], 'Others': [3201, 3999],
 };
+const UNCONFIRMED = [5001, 9999];
 const NUMBERS_FILE = path.join(DIR, 'channel-numbers.json');
 const numbers = fs.existsSync(NUMBERS_FILE) ? JSON.parse(fs.readFileSync(NUMBERS_FILE, 'utf8')) : {};
 // Live events are one-off matches that expire within hours: they are numbered fresh (1, 2, 3...) every build, never stored.
@@ -503,11 +515,14 @@ for (const ch of final) {
   const [lo, hi] = NUMBER_RANGES[ch.category];
   // keep the saved number unless the channel moved to another category (then renumber within the new range)
   if (saved && saved.number >= lo && saved.number <= hi) ch.number = saved.number;
+  // a channel nobody has confirmed yet (only unverified links) waits in 5001+ until a build network confirms it;
+  // a channel that already has a number in its range keeps it even while its links are unverified
+  else if (ch.streams[0].unverified && saved && saved.number >= UNCONFIRMED[0] && saved.number <= UNCONFIRMED[1]) ch.number = saved.number;
 }
 const toNumber = final.filter(ch => !ch.number)
-  .sort((a, b) => b.popularity - a.popularity || a.name.localeCompare(b.name));
+  .sort((a, b) => CATEGORIES.indexOf(a.category) - CATEGORIES.indexOf(b.category) || b.popularity - a.popularity || a.name.localeCompare(b.name));
 for (const ch of toNumber) {
-  const [lo, hi] = NUMBER_RANGES[ch.category];
+  const [lo, hi] = ch.streams[0].unverified ? UNCONFIRMED : NUMBER_RANGES[ch.category];
   let n = lo; while (n <= hi && usedNumbers.has(n)) n++;
   if (n > hi) { n = 4001; while (usedNumbers.has(n)) n++; }     // range full: overflow area
   ch.number = n; usedNumbers.add(n);
@@ -531,9 +546,11 @@ for (const c of CATEGORIES) {
 
 // ---------------------------------------------------------------- write outputs
 const stamp = new Date().toISOString();
-const m3u = ['#EXTM3U', `# Merged & tested BD IPTV playlist - built ${stamp}`, `# ${final.length} channels; only streams that played on the build machine's network are included.`];
-for (const ch of final) {
-  ch.streams.slice(0, CFG.maxPerChannel).forEach((s, i) => {
+// playlist.m3u is for ordinary IPTV players, which can't check links: only channels with a tested link go in.
+const tested = final.filter(ch => !ch.streams[0].unverified);
+const m3u = ['#EXTM3U', `# Merged & tested BD IPTV playlist - built ${stamp}`, `# ${tested.length} channels; only streams that played on a build network are included.`];
+for (const ch of tested) {
+  ch.streams.filter(s => !s.unverified).slice(0, CFG.maxPerChannel).forEach((s, i) => {
     const title = i === 0 ? ch.name : `${ch.name} (Backup)`;
     m3u.push(`#EXTINF:-1 tvg-chno="${ch.number}" tvg-id="${ch.tvgId}" tvg-name="${ch.name.replace(/"/g, "'")}" tvg-logo="${ch.logo}" group-title="${ch.category}",${title}`);
     if (s.headers['User-Agent']) m3u.push(`#EXTVLCOPT:http-user-agent=${s.headers['User-Agent']}`);
@@ -555,7 +572,7 @@ fs.writeFileSync(path.join(DIR, 'channels.min.json'), JSON.stringify({
   v: 1, updated: stamp, categories: usedCats,
   channels: final.map(ch => strip({ id: ch.id, no: ch.number, n: ch.name, c: usedCats.indexOf(ch.category), hd: ch.hd, l: ch.logo, s: ch.streams.map(s => strip({
     u: s.url, h: s.headers, k: s.kodiprops, t: s.type, lb: s.lowBandwidth, ad: s.adaptive, mh: s.maxHeight || undefined, sm: s.smooth, p: s.height || undefined, b: s.bitrateKbps || undefined,
-    q: s.variants.map(v => [v.kbps, v.height, v.codecs]),
+    q: s.variants.map(v => [v.kbps, v.height, v.codecs]), x: s.unverified ? 1 : undefined,
   })) })),
 }));
 
