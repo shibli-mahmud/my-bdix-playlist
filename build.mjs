@@ -223,16 +223,25 @@ async function probe(e) {
   throw new Error('too many playlist redirects');
 }
 
+// Cloud runs (outside Bangladesh): a server that timed out 3 times and never answered is unreachable from there
+// (usually a BDIX server), so its other links are not waited on one by one; carry-over keeps the ones known to work.
+const hostStats = new Map();
+const hostOf = u => { try { return new URL(u).host; } catch { return u; } };
 async function check(e) {
-  for (let attempt = 0; attempt < 2; attempt++) {
+  const hs = hostStats.get(hostOf(e.url)) || { ok: 0, dead: 0 };
+  hostStats.set(hostOf(e.url), hs);
+  if (CLOUD && hs.ok === 0 && hs.dead >= 3) { e.ok = false; e.err = 'host unreachable from here'; return; }
+  for (let attempt = 0; attempt < (CLOUD ? 1 : 2); attempt++) {
     try {
       const p = await probe(e);
+      hs.ok++;
       e.ok = true; Object.assign(e, p); e.verified = new Date().toISOString();
       e.smooth = !p.needKbps || p.speedKbps >= p.needKbps * CFG.smoothFactor;
       delete e.err; return;
     } catch (err) {
       e.ok = false;
       e.err = err.name === 'AbortError' ? 'timeout' : (err.cause?.code || err.message);
+      if (/timeout|ETIMEDOUT|ECONNREFUSED|ENOTFOUND|EHOSTUNREACH|ENETUNREACH|ECONNRESET|UND_ERR_CONNECT/.test(e.err)) hs.dead++;
       if (err.fatal) return;      // 403/404 etc: no point retrying
     }
   }
@@ -319,6 +328,7 @@ const NO_TEST = process.argv.includes('--no-test');
 // --cloud : running on GitHub Actions (outside Bangladesh), see the carry-over step below.
 const CLOUD = process.argv.includes('--cloud');
 const CARRY_DAYS = 7;
+if (CLOUD) CFG.timeoutMs = 6000;
 const CACHE = path.join(DIR, 'tested.json');
 const sources = NO_TEST ? [] : JSON.parse(fs.readFileSync(path.join(DIR, 'sources.json'), 'utf8')).sources;
 let all = [];
