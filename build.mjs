@@ -26,7 +26,7 @@ const CFG = {
 const CATEGORIES = ['Live Events', 'Bangla', 'Bangla News', 'Sports', 'Indian Bangla', 'Hindi', 'English',
   'Movies', 'News', 'Kids', 'Documentary', 'Music', 'Religious', 'Radio', 'Others'];
 
-const BD_NEWS = /somoy|jamuna|independent|ekattor|71 tv|^channel ?24( news)?$|dbc|^news ?24( bangla)?$|atn news|^ekhon( tv)?$|bangla ?vision news|desh tv news|rtv news|ntv news|channel i news|btv news|jago news|city news|bbc bangla/i;
+const BD_NEWS = /somoy|jamuna|independent|ekattor|71 tv|^channel ?24( news)?$|dbc|^news ?24( bangla)?$|atn news|^ekhon( tv)?$|bangla ?vision news|desh tv news|rtv news|ntv news|channel i news|btv news|jago news|bbc bangla/i;
 const INDIAN_BANGLA = /jalsha|zee bangla|colors bangla|sun bangla|aakash aath|akash aath|enterr10 bangla|sony aath|ruposhi bangla|abp ananda|ananda barta|\br ?plus\b|calcutta|kolkata|zee 24 ghanta|tv9 bangla|news18 bangla|dd bangla|sangeet bangla|klikk|hoichoi|republic bangla|zillar barta|rctv|news live bangla|news 21 bangla|amar bangla ind|biswa bangla|balurghat|enter ?r?10|khushboo|amar bangla|rupasi|rupasy|tv ?9 bangla|aakaash|aakash bangla|sananda|ekhon kolkata|jaan bangla|colou?r bangla|shree bangla|ruposhi/i;
 const BD_CARTOONS = /gopal bhar|motu patlu|doraemon|oggy|shin ?chan|nonta fonta|thakumar jhuli|tenida|ben 10|ninja hattori|nut boltu|lullu|bantul|shiva\b|pakdam|chhota bheem|tom (and|&) jerry|mr\.? bean|cartoon/i;
 const FOREIGN = /[\u0400-\u04ff]|kronehit|telugu|tamil|kannada|malayalam|marathi|punjabi|gujarati|afrique|vitrina|chinese|japan|korea|fashion|arab|turk|urdu|pakistan|nepal|sinhala|\bru\b|russia/i;
@@ -227,7 +227,7 @@ async function check(e) {
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
       const p = await probe(e);
-      e.ok = true; Object.assign(e, p);
+      e.ok = true; Object.assign(e, p); e.verified = new Date().toISOString();
       e.smooth = !p.needKbps || p.speedKbps >= p.needKbps * CFG.smoothFactor;
       delete e.err; return;
     } catch (err) {
@@ -302,7 +302,7 @@ function channelKey(n) {
   return s
     // quality / format / marketing words never make a different channel: NTV and NTV HD are the same channel
     .replace(/\b(hd|fhd|uhd|4k|sd|hq|1080p?|720p?|480p?|360p?|live|backup|bdix|tv|channel|official|bd|bangladesh|server|link|hevc|h265|hls|stream)\b/g, ' ')
-    .replace(/[^a-z0-9ঀ-৿]+/g, '').trim();
+    .replace(/[^\p{L}\p{N}]+/gu, '').trim();   // keep every script's letters: "Нижний Новгород 24" must not shrink to "24"
 }
 const levenshtein = (a, b) => {
   if (Math.abs(a.length - b.length) > 2) return 3;
@@ -316,6 +316,9 @@ const levenshtein = (a, b) => {
 // ---------------------------------------------------------------- main
 // --no-test : reuse results from the last run (tested.json) and only redo naming/categories/output.
 const NO_TEST = process.argv.includes('--no-test');
+// --cloud : running on GitHub Actions (outside Bangladesh), see the carry-over step below.
+const CLOUD = process.argv.includes('--cloud');
+const CARRY_DAYS = 7;
 const CACHE = path.join(DIR, 'tested.json');
 const sources = NO_TEST ? [] : JSON.parse(fs.readFileSync(path.join(DIR, 'sources.json'), 'utf8')).sources;
 let all = [];
@@ -370,6 +373,22 @@ if (NO_TEST) {
       if (++done % 250 === 0) console.error(`  tested ${done}/${todo.length}  (${Math.round((Date.now() - tStart) / 1000)}s, ${todo.filter(x => x.ok).length} working so far)`);
     }
   }));
+  // --cloud (GitHub Actions): the runner is outside Bangladesh, so BDIX-only links fail there. A link that failed here but
+  // passed a test on a Bangladeshi network in the last CARRY_DAYS days (it is in the published channels.json) is kept.
+  if (CLOUD && fs.existsSync(path.join(DIR, 'channels.json'))) {
+    const prev = JSON.parse(fs.readFileSync(path.join(DIR, 'channels.json'), 'utf8'));
+    const known = new Map();
+    for (const ch of prev.channels) for (const st of ch.streams) known.set(st.url.replace(/#.*$/, ''), { ...st, verified: st.verified || prev.updated });
+    let carried = 0;
+    for (const e of todo) {
+      const st = !e.ok && known.get(e.url.replace(/#.*$/, ''));
+      if (!st || Date.now() - Date.parse(st.verified) > CARRY_DAYS * 864e5) continue;
+      Object.assign(e, { ok: true, carried: true, verified: st.verified, type: st.type, smooth: st.smooth, height: st.height,
+        variants: st.variants, speedKbps: st.speedKbps, needKbps: st.bitrateKbps, startMs: st.startMs ?? 5000 });
+      delete e.err; carried++;
+    }
+    console.error(`cloud run: kept ${carried} links that failed from here but passed on a Bangladeshi network within ${CARRY_DAYS} days`);
+  }
   fs.writeFileSync(CACHE, JSON.stringify({ built: new Date().toISOString(), before, sourceStats, todo }));
 }
 
@@ -385,6 +404,23 @@ for (const e of working) {
   if (!channels.has(key)) channels.set(key, []);
   channels.get(key).push(e);
 }
+// Same name, different country: Russian/Turkish/Mongolian "NTV", Russian "24", Indian "News 24"... must not be merged
+// into the Bangladeshi channel (they won the ranking with 1080p and brought their own logo and video).
+const bdSignal = e => /bangla|bangladesh|bengali|\bbd\b|bdix|[\u0980-\u09ff]/i.test([e.group, e.name, ...(e.alsoNamed || []).flat()].join(' '))
+  || /bangla|bangladesh|[-_/]bd[-_./]/i.test(e.logo || '') || /\bbd\b|bangla|aynaott|ncare|jagobd|toffee|bdix/i.test(e.url);
+const FOREIGN_TAG = /[\u0400-\u04ff]|^\s*(PK|RU|TR|AU)\s*[:_|-]|\((russia|cambodia|turkey|kenya|mongolia|uganda|pakistan|india)\)|\bntv ?\+/i;
+const FOREIGN_HOST = /^https?:\/\/[^/]*(\.(ru|mn|br|tr|kh|ua|kz|au|in)(:\d+)?\/|rutube|skynewsau|citynews|tangotv|skygo|balkanweb|rwanda|amg\d+-|pishow|maxdigitaltv)/i;
+const NAME_SHARED_ABROAD = new Set(['ntv', '24', 'news24', 'global', 'btv']);   // these need a positive Bangladesh signal
+const droppedLookalikes = [];
+for (const [key, list] of channels) {
+  if (!list.some(bdSignal)) continue;                    // not a Bangladeshi channel
+  const shared = NAME_SHARED_ABROAD.has(key);
+  const keep = list.filter(e => !FOREIGN_TAG.test(e.name + ' ' + e.group)
+    && !(shared && (FOREIGN_HOST.test(e.url) || /^\s*IN\s*[:_|-]/i.test(e.name) || !bdSignal(e))));
+  for (const e of list) if (!keep.includes(e)) droppedLookalikes.push(`${e.name} @ ${e.url.replace(/^https?:\/\//, '').slice(0, 40)}`);
+  if (keep.length) channels.set(key, keep); else channels.delete(key);
+}
+console.error(`foreign look-alikes removed from Bangladeshi channels: ${droppedLookalikes.length}`);
 // Goal: the sharpest picture the viewer's connection can hold at any moment. The app's player switches between a
 // link's quality levels on the fly (best -> better -> good), so the most valuable link is one with a WIDE quality
 // ladder: a light level that still plays on a slow line (~2 Mbps) AND sharp levels (720p/1080p) to climb to when
@@ -426,11 +462,13 @@ for (const [key, list] of channels) {
   }
   const name = Object.entries(nameVotes).sort((a, b) => b[1] - a[1] || a[0].length - b[0].length)[0]?.[0] || displayName(best.name);
   const hd = list.some(e => (e.height || 0) >= 720) || list.some(e => /\b(F?HD|UHD|4K|1080p|720p)\b/i.test(e.name));
-  const logo = list.find(e => e.logo)?.logo || '';
+  // logo: one whose file name names this channel (not a playlist's own branding), from a Bangladeshi entry if possible
+  const namesIt = e => e.logo && e.logo.toLowerCase().replace(/[^a-z0-9]/g, '').includes(key);
+  const logo = (list.find(e => namesIt(e) && bdSignal(e)) || list.find(namesIt) || list.find(e => e.logo && bdSignal(e)) || list.find(e => e.logo))?.logo || '';
   const streams = list.slice(0, CFG.maxPerChannelApp).map(e => ({
     url: e.url, headers: e.headers, kodiprops: e.kodi, type: e.type, smooth: e.smooth,
     lowBandwidth: fitsLow(e), adaptive: wideLadder(e), height: e.height || 0, maxHeight: maxHeight(e), variants: e.variants || [],
-    speedKbps: e.speedKbps, bitrateKbps: e.needKbps, startMs: e.startMs, source: e.source,
+    speedKbps: e.speedKbps, bitrateKbps: e.needKbps, startMs: e.startMs, source: e.source, verified: e.verified,
   }));
   final.push({ id: key, name, category, hd, logo, tvgId: list.find(e => e.tvgId)?.tvgId || '', streams, popularity: popularity.get(key) || 1 });
 }
@@ -518,7 +556,7 @@ for (const e of todo.filter(x => !x.ok)) errs[e.err] = (errs[e.err] || 0) + 1;
 fs.writeFileSync(path.join(DIR, 'report.json'), JSON.stringify({
   built: stamp, sources: sourceStats, totals: { entries: before, testedUrls: todo.length, workingUrls: working.length,
     channels: final.length, smoothChannels: final.filter(c => c.streams[0].smooth).length },
-  perCategory: perCat, possibleDuplicates, failureReasons: Object.fromEntries(Object.entries(errs).sort((a, b) => b[1] - a[1])),
+  perCategory: perCat, possibleDuplicates, droppedLookalikes, failureReasons: Object.fromEntries(Object.entries(errs).sort((a, b) => b[1] - a[1])),
 }, null, 2));
 
 console.log(`\nDone in ${Math.round((Date.now() - tStart) / 1000)}s: ${working.length}/${todo.length} stream URLs work -> ${final.length} channels`);

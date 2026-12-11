@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:39:56.566Z",
+  "updated": "2026-12-11T03:02:26.375Z",
   "categories": [
     "Bangla",
     "Bangla News",
@@ -22,78 +22,9 @@
       "name": "NTV",
       "category": "Bangla",
       "hd": true,
-      "logo": "https://i.imgur.com/9r1BKzK.png",
-      "tvgId": "NTV.ru@HD",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ntv_hd.png",
+      "tvgId": "1a2c8ec3-61d5-4355-80e2-fc3c9b178a0d",
       "streams": [
-        {
-          "url": "https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": true,
-          "adaptive": true,
-          "height": 360,
-          "maxHeight": 1080,
-          "variants": [
-            {
-              "kbps": 800,
-              "height": 360,
-              "codecs": "avc1.64001f,mp4a.40.2"
-            },
-            {
-              "kbps": 800,
-              "height": 360,
-              "codecs": "avc1.64001f,mp4a.40.2"
-            },
-            {
-              "kbps": 3000,
-              "height": 720,
-              "codecs": "avc1.64001f,mp4a.40.2"
-            },
-            {
-              "kbps": 3000,
-              "height": 720,
-              "codecs": "avc1.64001f,mp4a.40.2"
-            },
-            {
-              "kbps": 5500,
-              "height": 1080,
-              "codecs": "avc1.64001f,mp4a.40.2"
-            },
-            {
-              "kbps": 5500,
-              "height": 1080,
-              "codecs": "avc1.64001f,mp4a.40.2"
-            }
-          ],
-          "speedKbps": 3708,
-          "bitrateKbps": 1002,
-          "startMs": 2544,
-          "source": "SC-MX02/IPTV-BD/all_tv_playlist.m3u"
-        },
-        {
-          "url": "https://playztv-apps.pages.dev/ntv/index.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": true,
-          "adaptive": false,
-          "height": 720,
-          "maxHeight": 720,
-          "variants": [
-            {
-              "kbps": 1650,
-              "height": 720,
-              "codecs": "avc1.4d401f,mp4a.40.2"
-            }
-          ],
-          "speedKbps": 26135,
-          "bitrateKbps": 1417,
-          "startMs": 775,
-          "source": "eishakilei-bd08/eitv/ETV.m3u"
-        },
         {
           "url": "https://iptv-proxy.ahmed-bd-org.workers.dev/ntv/index.m3u8#fb:M3U_World_4K",
           "headers": {},
@@ -159,6 +90,50 @@
           "bitrateKbps": 1583,
           "startMs": 3356,
           "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        },
+        {
+          "url": "https://tvsen5.aynaott.com/JHPxHAWonztVucyc4GzF/index.m3u8?e=1784102559&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d26add1c49d848c9199b708427134979",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "lowBandwidth": true,
+          "adaptive": false,
+          "height": 720,
+          "maxHeight": 720,
+          "variants": [
+            {
+              "kbps": 1840,
+              "height": 720,
+              "codecs": "avc1.4d401f,mp4a.40.2"
+            }
+          ],
+          "speedKbps": 2773,
+          "bitrateKbps": 848,
+          "startMs": 3396,
+          "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u"
+        },
+        {
+          "url": "https://tvsen5.aynaott.com/xV4jEfdbtundrhurntd/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "lowBandwidth": true,
+          "adaptive": false,
+          "height": 720,
+          "maxHeight": 720,
+          "variants": [
+            {
+              "kbps": 1340,
+              "height": 720,
+              "codecs": "avc1.4d401f,mp4a.40.2"
+            }
+          ],
+          "speedKbps": 3309,
+          "bitrateKbps": 1548,
+          "startMs": 4701,
+          "source": "Mrbotrx/BD-OTT-PLAYLIST/output/BD-KB-IT.m3u"
         }
       ],
       "popularity": 258,
@@ -424,64 +399,6 @@
           "bitrateKbps": 1149,
           "startMs": 3420,
           "source": "bugsfreeweb/LiveTVCollector/BugsfreeStreams/Output/StreamLinks-BD.m3u"
-        },
-        {
-          "url": "https://tv.btnrwanda.com:3432/live/bpluslive.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": true,
-          "adaptive": false,
-          "height": 0,
-          "maxHeight": 0,
-          "variants": [],
-          "speedKbps": 1537,
-          "bitrateKbps": 1072,
-          "startMs": 5336,
-          "source": "time2shine/Rokon-IPTV/playlist.m3u"
-        },
-        {
-          "url": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": false,
-          "adaptive": false,
-          "height": 0,
-          "maxHeight": 0,
-          "variants": [
-            {
-              "kbps": 4096,
-              "height": 0,
-              "codecs": ""
-            },
-            {
-              "kbps": 2048,
-              "height": 0,
-              "codecs": ""
-            },
-            {
-              "kbps": 1152,
-              "height": 0,
-              "codecs": ""
-            },
-            {
-              "kbps": 448,
-              "height": 0,
-              "codecs": ""
-            },
-            {
-              "kbps": 288,
-              "height": 0,
-              "codecs": ""
-            }
-          ],
-          "speedKbps": 5491,
-          "bitrateKbps": 1797,
-          "startMs": 3613,
-          "source": "SC-MX02/IPTV-BD/all_tv_playlist.m3u"
         }
       ],
       "popularity": 229,
@@ -602,7 +519,7 @@
       "name": "ATN Bangla",
       "category": "Bangla",
       "hd": true,
-      "logo": "https://i.postimg.cc/Px1dwTBb/sm-atn_news.jpg",
+      "logo": "https://otapp.store/uploads/tv_image/sm/atn-bangla.png",
       "tvgId": "019efa45-ef0a-7e72-86c1-af820f1f22e7",
       "streams": [
         {
@@ -1237,7 +1154,7 @@
       "name": "My TV",
       "category": "Bangla",
       "hd": true,
-      "logo": "https://i.postimg.cc/HxGF4V2b/20250529_103226.png",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/my_tv_hd.png",
       "tvgId": "019de785-3982-77f6-b5ed-24caa6edc4c8",
       "streams": [
         {
@@ -1359,7 +1276,7 @@
       "name": "Ananda TV",
       "category": "Bangla",
       "hd": true,
-      "logo": "https://i.imgur.com/gLqHIqt.png",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ananda_tv.png",
       "tvgId": "AnandaTV.bd",
       "streams": [
         {
@@ -2026,7 +1943,7 @@
       "name": "Movie Bangla",
       "category": "Bangla",
       "hd": true,
-      "logo": "https://i.postimg.cc/wBN1BtXk/20251127_095813.png",
+      "logo": "http://data.jaagobd.com/media/channel_logos/Movie_Bangla_Yi8Lxqy.jpg",
       "tvgId": "45",
       "streams": [
         {
@@ -2748,7 +2665,7 @@
       "name": "NTV UK",
       "category": "Bangla",
       "hd": false,
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ntv_tv_uk.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ntv-europe.png",
       "tvgId": "NTVEurope.bd",
       "streams": [
         {
@@ -3179,7 +3096,7 @@
       "name": "Channel S UK",
       "category": "Bangla",
       "hd": false,
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_s.png",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/channelsukup.jpg?x13834",
       "tvgId": "channelsuk",
       "streams": [
         {
@@ -3347,7 +3264,7 @@
       "name": "SRK TV",
       "category": "Bangla",
       "hd": true,
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/srk.png",
+      "logo": "https://otapp.store/uploads/tv_image/sm/srk-tv.jpg",
       "tvgId": "SRK.bd",
       "streams": [
         {
@@ -3946,7 +3863,7 @@
       "name": "U Bangla",
       "category": "Bangla",
       "hd": true,
-      "logo": "https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/u_bangla.png",
       "tvgId": "",
       "streams": [
         {
@@ -5240,7 +5157,7 @@
       "name": "JA TV",
       "category": "Bangla",
       "hd": false,
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bangla_tv.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ja-tv.png",
       "tvgId": "JATV.bd",
       "streams": [
         {
@@ -6627,100 +6544,9 @@
       "name": "News 24",
       "category": "Bangla News",
       "hd": true,
-      "logo": "https://i.imgur.com/KagpoPN.png",
-      "tvgId": "News24.au@SD",
+      "logo": "https://i.postimg.cc/W30skTQ7/sm-news_24.jpg",
+      "tvgId": "019de785-3966-7972-9dda-3707d71073ac",
       "streams": [
-        {
-          "url": "https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": true,
-          "adaptive": true,
-          "height": 360,
-          "maxHeight": 1080,
-          "variants": [
-            {
-              "kbps": 4044,
-              "height": 1080,
-              "codecs": "avc1.640028,mp4a.40.2"
-            },
-            {
-              "kbps": 2081,
-              "height": 540,
-              "codecs": "avc1.64001f,mp4a.40.2"
-            },
-            {
-              "kbps": 1291,
-              "height": 360,
-              "codecs": "avc1.64001e,mp4a.40.2"
-            }
-          ],
-          "speedKbps": 19083,
-          "bitrateKbps": 1269,
-          "startMs": 1037,
-          "source": "Zaman-Topu/Ip-tv-Collection/FINAL_IPTV_ACTIVE.m3u"
-        },
-        {
-          "url": "https://amg13643-amg13643c1-amgplt0016.playout.now3.amagi.tv/playlist/amg13643-amg13643c1-amgplt0016/playlist.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": true,
-          "adaptive": true,
-          "height": 480,
-          "maxHeight": 720,
-          "variants": [
-            {
-              "kbps": 1328,
-              "height": 480,
-              "codecs": "avc1.4d0003,mp4a.40.2"
-            },
-            {
-              "kbps": 648,
-              "height": 270,
-              "codecs": "avc1.4d0015,mp4a.40.2"
-            },
-            {
-              "kbps": 1828,
-              "height": 720,
-              "codecs": "avc1.4d001f,mp4a.40.2"
-            },
-            {
-              "kbps": 696,
-              "height": 360,
-              "codecs": "avc1.4d0003,mp4a.40.2"
-            }
-          ],
-          "speedKbps": 8468,
-          "bitrateKbps": 1370,
-          "startMs": 2350,
-          "source": "RhqAB/TV/Home.m3u8"
-        },
-        {
-          "url": "https://tv.balkanweb.com/news24/livestream/playlist.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": true,
-          "adaptive": false,
-          "height": 1080,
-          "maxHeight": 1080,
-          "variants": [
-            {
-              "kbps": 583,
-              "height": 1080,
-              "codecs": "avc1.640028,mp4a.40.2"
-            }
-          ],
-          "speedKbps": 1942,
-          "bitrateKbps": 550,
-          "startMs": 4724,
-          "source": "Zaman-Topu/Ip-tv-Collection/FINAL_IPTV_ACTIVE.m3u"
-        },
         {
           "url": "https://tvsen6.aynaott.com/dsrhshRnsfmjsfj/index.m3u8",
           "headers": {},
@@ -6744,31 +6570,70 @@
           "source": "Mrbotrx/BD-OTT-PLAYLIST/output/BD-KB-IT.m3u"
         },
         {
-          "url": "https://cdn.pishow.tv/ott/live/253/master.m3u8",
-          "headers": {},
+          "url": "https://statiics.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/news24local.stream/tracks-v1a1/mono.m3u8?wmsAuthSign=",
+          "headers": {
+            "Referer": "https://www.jagobd.com/"
+          },
           "kodiprops": [],
           "type": "hls",
           "smooth": true,
-          "lowBandwidth": true,
+          "lowBandwidth": false,
           "adaptive": false,
-          "height": 240,
-          "maxHeight": 576,
-          "variants": [
-            {
-              "kbps": 2341,
-              "height": 576,
-              "codecs": "avc1.4d401f,mp4a.40.2"
-            },
-            {
-              "kbps": 691,
-              "height": 240,
-              "codecs": "avc1.4d4015,mp4a.40.2"
-            }
-          ],
-          "speedKbps": 1248,
-          "bitrateKbps": 531,
-          "startMs": 2529,
-          "source": "time2shine/Rokon-IPTV/playlist.m3u"
+          "height": 0,
+          "maxHeight": 0,
+          "variants": [],
+          "speedKbps": 6452,
+          "bitrateKbps": 1899,
+          "startMs": 2319,
+          "source": "freedish2024/personal-project.sr/JAGOBD.m3u8"
+        },
+        {
+          "url": "http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3ACB%3A8B%3A23&stream=908679&extension=ts&play_token=1rW926Gz2C",
+          "headers": {},
+          "kodiprops": [],
+          "type": "direct",
+          "smooth": true,
+          "lowBandwidth": false,
+          "adaptive": false,
+          "height": 0,
+          "maxHeight": 0,
+          "variants": [],
+          "speedKbps": 2772,
+          "bitrateKbps": 0,
+          "startMs": 19320,
+          "source": "ahan443/FAST-IPTV/ap2s_playlist.m3u"
+        },
+        {
+          "url": "http://tv.cloudcdn.me/live.ts?channelId=107&uid=7245&deviceMac=00:1A:79:4A:02:91",
+          "headers": {},
+          "kodiprops": [],
+          "type": "direct",
+          "smooth": true,
+          "lowBandwidth": false,
+          "adaptive": false,
+          "height": 0,
+          "maxHeight": 0,
+          "variants": [],
+          "speedKbps": 3414,
+          "bitrateKbps": 0,
+          "startMs": 25385,
+          "source": "freedish2024/personal-project.sr/AAAAAA.m3u"
+        },
+        {
+          "url": "http://premiumtvs.space//YqXTywueEV/damp2purchase/3810",
+          "headers": {},
+          "kodiprops": [],
+          "type": "direct",
+          "smooth": true,
+          "lowBandwidth": false,
+          "adaptive": false,
+          "height": 0,
+          "maxHeight": 0,
+          "variants": [],
+          "speedKbps": 3263,
+          "bitrateKbps": 0,
+          "startMs": 71539,
+          "source": "starottbdofficial/premium/03_09_26_02_47.m3u"
         }
       ],
       "popularity": 230,
@@ -6899,7 +6764,7 @@
       "name": "DBC News",
       "category": "Bangla News",
       "hd": true,
-      "logo": "https://raw.githubusercontent.com/RhqAB/TV/refs/heads/main/Hard/dbc%20news.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dbc-news.png",
       "tvgId": "DBCNews.bd",
       "streams": [
         {
@@ -7102,31 +6967,9 @@
       "name": "Channel 24",
       "category": "Bangla News",
       "hd": true,
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/24.png",
-      "tvgId": "NizhniyNovgorod24.ru@SD",
+      "logo": "https://i.postimg.cc/hjVKdcHy/sm-channel-24.jpg",
+      "tvgId": "019de785-3943-7dff-ae3b-9b79fed284a3",
       "streams": [
-        {
-          "url": "https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": true,
-          "adaptive": false,
-          "height": 720,
-          "maxHeight": 720,
-          "variants": [
-            {
-              "kbps": 1360,
-              "height": 720,
-              "codecs": "avc1.64001f,mp4a.40.2"
-            }
-          ],
-          "speedKbps": 4325,
-          "bitrateKbps": 1051,
-          "startMs": 4530,
-          "source": "time2shine/Rokon-IPTV/playlist.m3u"
-        },
         {
           "url": "https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8",
           "headers": {},
@@ -7198,7 +7041,7 @@
           "source": "starottbdofficial/premium/03_09_26_02_47.m3u"
         }
       ],
-      "popularity": 205,
+      "popularity": 203,
       "number": 306
     },
     {
@@ -7649,7 +7492,7 @@
       "name": "Jago News 24",
       "category": "Bangla News",
       "hd": true,
-      "logo": "https://i.postimg.cc/MHXbGyvd/unnamed-1.png",
+      "logo": "https://cdn.jagonews24.com/media/imgAllNew/BG/2019October/jagonews24-md-20191101153408.jpg",
       "tvgId": "JagoNews24.bd",
       "streams": [
         {
@@ -7769,34 +7612,6 @@
       ],
       "popularity": 16,
       "number": 312
-    },
-    {
-      "id": "citynews247",
-      "name": "City News 24/7",
-      "category": "Bangla News",
-      "hd": false,
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/citynews_24_7.png",
-      "tvgId": "CityNews247.ca",
-      "streams": [
-        {
-          "url": "https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/Video-2Mbps.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": false,
-          "adaptive": false,
-          "height": 0,
-          "maxHeight": 0,
-          "variants": [],
-          "speedKbps": 4511,
-          "bitrateKbps": 2045,
-          "startMs": 6101,
-          "source": "time2shine/Rokon-IPTV/playlist.m3u"
-        }
-      ],
-      "popularity": 5,
-      "number": 313
     },
     {
       "id": "tsports",
@@ -8316,7 +8131,7 @@
       "name": "Espn",
       "category": "Sports",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn.png",
       "tvgId": "e263cd7f-45e9-4bc6-a350-bf968eb51b14",
       "streams": [
         {
@@ -8709,7 +8524,7 @@
       "name": "Cricket Gold",
       "category": "Sports",
       "hd": true,
-      "logo": "https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cricket-gold.png",
       "tvgId": "CricketGold.au@SD",
       "streams": [
         {
@@ -9232,7 +9047,7 @@
       "name": "FIFA+",
       "category": "Sports",
       "hd": false,
-      "logo": "https://i.imgur.com/sqeIrMo.jpeg",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fifa.png",
       "tvgId": "custom.fifa",
       "streams": [
         {
@@ -9756,7 +9571,7 @@
       "name": "Sports Grid",
       "category": "Sports",
       "hd": true,
-      "logo": "https://i.imgur.com/sqeIrMo.jpeg",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sports-grid.png",
       "tvgId": "custom.sportsgrid",
       "streams": [
         {
@@ -10125,7 +9940,7 @@
       "name": "Sports Fishing TV",
       "category": "Sports",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/fede32688e783945fed0473f3b0daf23",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mixer_sports_fishing.png",
       "tvgId": "33386cf6-4275-4e8a-93f8-a530f0db1e45",
       "streams": [
         {
@@ -10344,7 +10159,7 @@
       "name": "Talk Sport",
       "category": "Sports",
       "hd": true,
-      "logo": "https://i.imgur.com/sqeIrMo.jpeg",
+      "logo": "https://s3.aynaott.com/storage/5128cd32518d5a9ba7a37e21947fd8fd",
       "tvgId": "6e70514c-5f8e-483b-8c97-3c971b558a74",
       "streams": [
         {
@@ -10834,7 +10649,7 @@
       "name": "Horse & Country",
       "category": "Sports",
       "hd": false,
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cgtn_documentary.png",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mixer_horse_and_country.png",
       "tvgId": "Horse & Country",
       "streams": [
         {
@@ -11234,7 +11049,7 @@
       "name": "A Spor",
       "category": "Sports",
       "hd": true,
-      "logo": "https://i.imgur.com/ZhkZzLf.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/a-spor-537eb67565.png",
       "tvgId": "ASpor.tr@SD",
       "streams": [
         {
@@ -11414,7 +11229,7 @@
       "name": "Fox Sports 2",
       "category": "Sports",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/da4282cd107cc3d40efadae488b187e5",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fox_sports_2.png",
       "tvgId": "FoxSports2.sports",
       "streams": [
         {
@@ -12045,7 +11860,7 @@
           "source": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/SHAHRIYAR-LIVE-TV-APP.m3u"
         }
       ],
-      "popularity": 7,
+      "popularity": 3,
       "number": 452
     },
     {
@@ -12079,7 +11894,7 @@
           "source": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/SHAHRIYAR-LIVE-TV-APP.m3u"
         }
       ],
-      "popularity": 7,
+      "popularity": 3,
       "number": 453
     },
     {
@@ -12113,7 +11928,7 @@
           "source": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/SHAHRIYAR-LIVE-TV-APP.m3u"
         }
       ],
-      "popularity": 7,
+      "popularity": 3,
       "number": 454
     },
     {
@@ -13655,7 +13470,7 @@
       "name": "TyC Sports",
       "category": "Sports",
       "hd": false,
-      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiA8WcSdOODjCUK9dpcDupPCDhnBZ6Wv2AHl9gEpt3tgIRyjrS9vVjRy_2yZnnXMTGjpRBY7p5LU3ScCuhM73cOP6ccz691fgKTFInBTIzFincRZagu8qiE795zI4uO6wPx0a4TL0SAKK17gisOB5FV2vl4agfMx1-IccORSMutasTBelWU808iOHYLOg/s1080/1000063302.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tyc-sports.png",
       "tvgId": "custom.tycsports",
       "streams": [
         {
@@ -15322,71 +15137,6 @@
       ],
       "popularity": 3,
       "number": 512
-    },
-    {
-      "id": "beinsportsxtraenespaol",
-      "name": "beIN SPORTS XTRA en Español",
-      "category": "Sports",
-      "hd": false,
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-xtra-en-espanol.png",
-      "tvgId": "custom.beinsportsxtraenespanol",
-      "streams": [
-        {
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": true,
-          "adaptive": true,
-          "height": 480,
-          "maxHeight": 1080,
-          "variants": [
-            {
-              "kbps": 1021,
-              "height": 360,
-              "codecs": "avc1.4d4028,mp4a.40.2"
-            },
-            {
-              "kbps": 1249,
-              "height": 480,
-              "codecs": "avc1.4d4028,mp4a.40.2"
-            },
-            {
-              "kbps": 2727,
-              "height": 720,
-              "codecs": "avc1.4d4028,mp4a.40.2"
-            },
-            {
-              "kbps": 4786,
-              "height": 1080,
-              "codecs": "avc1.4d4028,mp4a.40.2"
-            }
-          ],
-          "speedKbps": 1895,
-          "bitrateKbps": 1144,
-          "startMs": 6351,
-          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
-        },
-        {
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol1080.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": false,
-          "lowBandwidth": false,
-          "adaptive": false,
-          "height": 0,
-          "maxHeight": 0,
-          "variants": [],
-          "speedKbps": 4438,
-          "bitrateKbps": 4322,
-          "startMs": 10407,
-          "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
-        }
-      ],
-      "popularity": 3,
-      "number": 513
     },
     {
       "id": "beksports",
@@ -17543,72 +17293,6 @@
       ],
       "popularity": 2,
       "number": 563
-    },
-    {
-      "id": "caz",
-      "name": "CazéTV",
-      "category": "Sports",
-      "hd": false,
-      "logo": "https://i.postimg.cc/0NYVSnkr/Gemini-Generated-Image-ykkw2cykkw2cykkw.png",
-      "tvgId": "",
-      "streams": [
-        {
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ui54qo0g6h/out/v1/620e1448188d4bbe9a28d0dd52f45bb7/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "kodiprops": [
-            "#KODIPROP:inputstream=inputstream.adaptive",
-            "#KODIPROP:inputstream.adaptive.manifest_type=mpd",
-            "#KODIPROP:inputstream.adaptive.license_type=clearkey",
-            "#KODIPROP:inputstream.adaptive.license_key=ba6aca5a550163c38d06646bb50f04e7:516c3b471fce48a5b7a2e5ee7dd505f2"
-          ],
-          "type": "dash",
-          "smooth": false,
-          "lowBandwidth": true,
-          "adaptive": true,
-          "height": 576,
-          "maxHeight": 1080,
-          "variants": [
-            {
-              "kbps": 1400,
-              "height": 576,
-              "codecs": "avc1.64001F"
-            },
-            {
-              "kbps": 350,
-              "height": 396,
-              "codecs": "avc1.64001E"
-            },
-            {
-              "kbps": 700,
-              "height": 540,
-              "codecs": "avc1.64001F"
-            },
-            {
-              "kbps": 2250,
-              "height": 720,
-              "codecs": "avc1.640020"
-            },
-            {
-              "kbps": 4500,
-              "height": 720,
-              "codecs": "avc1.640020"
-            },
-            {
-              "kbps": 8800,
-              "height": 1080,
-              "codecs": "avc1.64002A"
-            }
-          ],
-          "speedKbps": 0,
-          "bitrateKbps": 1400,
-          "startMs": 1223,
-          "source": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/SHAHRIYAR-LIVE-TV-APP.m3u"
-        }
-      ],
-      "popularity": 2,
-      "number": 564
     },
     {
       "id": "cbssports",
@@ -20003,7 +19687,7 @@
           "source": "time2shine/Rokon-IPTV/playlist.m3u"
         }
       ],
-      "popularity": 2,
+      "popularity": 1,
       "number": 600
     },
     {
@@ -22612,40 +22296,6 @@
       "number": 657
     },
     {
-      "id": "ovacin",
-      "name": "Ovación",
-      "category": "Sports",
-      "hd": true,
-      "logo": "",
-      "tvgId": "",
-      "streams": [
-        {
-          "url": "http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": false,
-          "lowBandwidth": false,
-          "adaptive": false,
-          "height": 1080,
-          "maxHeight": 1080,
-          "variants": [
-            {
-              "kbps": 1797,
-              "height": 1080,
-              "codecs": "avc1.42c028,mp4a.40.2"
-            }
-          ],
-          "speedKbps": 2027,
-          "bitrateKbps": 1792,
-          "startMs": 10261,
-          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
-        }
-      ],
-      "popularity": 1,
-      "number": 658
-    },
-    {
       "id": "rai1",
       "name": "Rai 1",
       "category": "Sports",
@@ -23151,6 +22801,171 @@
       "number": 672
     },
     {
+      "id": "beinsportsxtraenespañol",
+      "name": "beIN SPORTS XTRA en Español",
+      "category": "Sports",
+      "hd": false,
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-xtra-en-espanol.png",
+      "tvgId": "custom.beinsportsxtraenespanol",
+      "streams": [
+        {
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "lowBandwidth": true,
+          "adaptive": true,
+          "height": 480,
+          "maxHeight": 1080,
+          "variants": [
+            {
+              "kbps": 1021,
+              "height": 360,
+              "codecs": "avc1.4d4028,mp4a.40.2"
+            },
+            {
+              "kbps": 1249,
+              "height": 480,
+              "codecs": "avc1.4d4028,mp4a.40.2"
+            },
+            {
+              "kbps": 2727,
+              "height": 720,
+              "codecs": "avc1.4d4028,mp4a.40.2"
+            },
+            {
+              "kbps": 4786,
+              "height": 1080,
+              "codecs": "avc1.4d4028,mp4a.40.2"
+            }
+          ],
+          "speedKbps": 1895,
+          "bitrateKbps": 1144,
+          "startMs": 6351,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol1080.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "lowBandwidth": false,
+          "adaptive": false,
+          "height": 0,
+          "maxHeight": 0,
+          "variants": [],
+          "speedKbps": 4438,
+          "bitrateKbps": 4322,
+          "startMs": 10407,
+          "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u"
+        }
+      ],
+      "popularity": 3,
+      "number": 673
+    },
+    {
+      "id": "cazé",
+      "name": "CazéTV",
+      "category": "Sports",
+      "hd": false,
+      "logo": "https://i.postimg.cc/0NYVSnkr/Gemini-Generated-Image-ykkw2cykkw2cykkw.png",
+      "tvgId": "",
+      "streams": [
+        {
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ui54qo0g6h/out/v1/620e1448188d4bbe9a28d0dd52f45bb7/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "kodiprops": [
+            "#KODIPROP:inputstream=inputstream.adaptive",
+            "#KODIPROP:inputstream.adaptive.manifest_type=mpd",
+            "#KODIPROP:inputstream.adaptive.license_type=clearkey",
+            "#KODIPROP:inputstream.adaptive.license_key=ba6aca5a550163c38d06646bb50f04e7:516c3b471fce48a5b7a2e5ee7dd505f2"
+          ],
+          "type": "dash",
+          "smooth": false,
+          "lowBandwidth": true,
+          "adaptive": true,
+          "height": 576,
+          "maxHeight": 1080,
+          "variants": [
+            {
+              "kbps": 1400,
+              "height": 576,
+              "codecs": "avc1.64001F"
+            },
+            {
+              "kbps": 350,
+              "height": 396,
+              "codecs": "avc1.64001E"
+            },
+            {
+              "kbps": 700,
+              "height": 540,
+              "codecs": "avc1.64001F"
+            },
+            {
+              "kbps": 2250,
+              "height": 720,
+              "codecs": "avc1.640020"
+            },
+            {
+              "kbps": 4500,
+              "height": 720,
+              "codecs": "avc1.640020"
+            },
+            {
+              "kbps": 8800,
+              "height": 1080,
+              "codecs": "avc1.64002A"
+            }
+          ],
+          "speedKbps": 0,
+          "bitrateKbps": 1400,
+          "startMs": 1223,
+          "source": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/SHAHRIYAR-LIVE-TV-APP.m3u"
+        }
+      ],
+      "popularity": 2,
+      "number": 674
+    },
+    {
+      "id": "ovación",
+      "name": "Ovación",
+      "category": "Sports",
+      "hd": true,
+      "logo": "",
+      "tvgId": "",
+      "streams": [
+        {
+          "url": "http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "lowBandwidth": false,
+          "adaptive": false,
+          "height": 1080,
+          "maxHeight": 1080,
+          "variants": [
+            {
+              "kbps": 1797,
+              "height": 1080,
+              "codecs": "avc1.42c028,mp4a.40.2"
+            }
+          ],
+          "speedKbps": 2027,
+          "bitrateKbps": 1792,
+          "startMs": 10261,
+          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        }
+      ],
+      "popularity": 1,
+      "number": 675
+    },
+    {
       "id": "zeebangla",
       "name": "Zee Bangla",
       "category": "Indian Bangla",
@@ -23307,7 +23122,7 @@
       "name": "Star Jalsha",
       "category": "Indian Bangla",
       "hd": true,
-      "logo": "https://raw.githubusercontent.com/srshehab71/SRB-Tv-Zone/main/LOGO/STAR%20JALSHA.webp",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-jalsha.png",
       "tvgId": "StarJalsha.in@HD",
       "streams": [
         {
@@ -23423,7 +23238,7 @@
       "name": "Enter 10 Bangla",
       "category": "Indian Bangla",
       "hd": true,
-      "logo": "https://s3.aynaott.com/storage/2b00567c538d392c8050124f0064c4a1",
+      "logo": "https://i.postimg.cc/bvV1BmyL/Enterr10-Bangla.jpg",
       "tvgId": "1092effd-ec5f-4842-a9eb-09db84a23415",
       "streams": [
         {
@@ -24571,7 +24386,7 @@
       "name": "Kolkata TV",
       "category": "Indian Bangla",
       "hd": true,
-      "logo": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/kolkata-tv.png",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_kolkata_tv.png",
       "tvgId": "324",
       "streams": [
         {
@@ -24819,7 +24634,7 @@
       "name": "ABP Ananda",
       "category": "Indian Bangla",
       "hd": false,
-      "logo": "https://dtil.tmsimg.com/assets/s142518_ld_h15_aa.png?lock=720x540",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_abp_ananda.png",
       "tvgId": "226",
       "streams": [
         {
@@ -24991,7 +24806,7 @@
       "name": "Zee 24 Ghanta",
       "category": "Indian Bangla",
       "hd": false,
-      "logo": "https://tinyurl.com/mr2dec8v",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_24_ghanta.png",
       "tvgId": "Zee24Ghanta.in",
       "streams": [
         {
@@ -25822,7 +25637,7 @@
       "name": "Aakaash Aath",
       "category": "Indian Bangla",
       "hd": true,
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/aakaash-aath.png",
+      "logo": "https://i.postimg.cc/7Zb1bK1b/aakash-aath.png",
       "tvgId": "AakaashAath.in@SD",
       "streams": [
         {
@@ -26646,7 +26461,7 @@
       "name": "Mon Bangla",
       "category": "Indian Bangla",
       "hd": false,
-      "logo": "https://i.ibb.co.com/2YnpKsn/20240907-143157.png",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mon_bangla.png",
       "tvgId": "",
       "streams": [
         {
@@ -26939,7 +26754,7 @@
       "name": "Assam Talks",
       "category": "Indian Bangla",
       "hd": false,
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ASSAM_TALKS/images/LOGO_HD/image.png",
+      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_175cdaa74b4bc86d10e5b9d49c50b8f1_playmist_assam_talks_400x400.jpg",
       "tvgId": "AssamTalks.in",
       "streams": [
         {
@@ -27515,7 +27330,7 @@
       "name": "Goldmines",
       "category": "Hindi",
       "hd": true,
-      "logo": "https://s3.aynaott.com/storage/9d0cda929d2a459842a85cce47442776",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png",
       "tvgId": "c7f57cda-5a87-48c5-a758-4273db0864d2",
       "streams": [
         {
@@ -27773,7 +27588,7 @@
       "name": "&TV",
       "category": "Hindi",
       "hd": true,
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tv.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/and-tv-af1a6839d33bb0bcceb7.png",
       "tvgId": "AndTV.in@SD",
       "streams": [
         {
@@ -28002,7 +27817,7 @@
       "name": "Dangal 2",
       "category": "Hindi",
       "hd": false,
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dangal-2.png",
+      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_c41a97b3f4c0f44bd3c609d7cbb57cef_playmist_dangal_2_400x400.jpg",
       "tvgId": "Dangal2.in@SD",
       "streams": [
         {
@@ -28096,7 +27911,7 @@
       "name": "Star Plus",
       "category": "Hindi",
       "hd": true,
-      "logo": "https://i.imgur.com/AMhvwJB.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-star-plus-166000bdde.png",
       "tvgId": "StarPlus.in",
       "streams": [
         {
@@ -28174,7 +27989,7 @@
       "name": "Manoranjan TV",
       "category": "Hindi",
       "hd": true,
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/manoranjan-tv.png",
+      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_d546efbebdcf2327bea4479cca130908_playmist_manoranjan_tv_400x400.jpg",
       "tvgId": "ManoranjanTV.in@SD",
       "streams": [
         {
@@ -30006,7 +29821,7 @@
       "name": "Network 10",
       "category": "Hindi",
       "hd": true,
-      "logo": "http://casomsapi.smartmobiletv.in/uploads/channels/channel_447_1721419910.png",
+      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_35e8912e73d3759eb0f9e21a815d1a80_playmist_network_10_400x400.jpg",
       "tvgId": "239",
       "streams": [
         {
@@ -31671,7 +31486,7 @@
       "name": "The Q",
       "category": "Hindi",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/5e07d993dda4763f4c35125fb9734e72",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/theq-72843bf660ba42245c28.png",
       "tvgId": "a787feb3-0d50-41ad-9d43-f2cc02fada70",
       "streams": [
         {
@@ -32582,7 +32397,7 @@
       "name": "Salaam TV",
       "category": "Hindi",
       "hd": false,
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/salaam_tv.png",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/salaam.jpg",
       "tvgId": "SalaamTV.in",
       "streams": [
         {
@@ -37783,7 +37598,7 @@
       "name": "World War TV",
       "category": "English",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/1e7dc35fdb26ce3aca17b41fae1aa56f",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/world_war_tv.png",
       "tvgId": "b2598ee7-734c-4265-9d9a-82ec8e1100e9",
       "streams": [
         {
@@ -38474,7 +38289,7 @@
       "name": "EPIX TV",
       "category": "English",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/c0b0c986890a8c88c3566d93e18cada6",
+      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_322ff67121137078dae63e65d4c72530_playmist_epix_tv400x400.jpg",
       "tvgId": "5b8f4aa1-7073-45c2-8d3d-9309db02d2d7",
       "streams": [
         {
@@ -38719,7 +38534,7 @@
       "name": "RDS Social TV",
       "category": "English",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/f1fbcbc6cd325f5324eabb3bc733584e",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rds-social-tv.png",
       "tvgId": "fc4dfffa-ceff-404f-bf3b-1de7c6771ae5",
       "streams": [
         {
@@ -39244,7 +39059,7 @@
       "name": "YTV",
       "category": "English",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/d79d89851faee0823a1f2bed1a96e84d",
+      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_e8cc865d910abad00a75ef72c8247262_playmist_ytv400x400.jpg",
       "tvgId": "7c972a23-cee8-47f0-b61a-ac15d57002e4",
       "streams": [
         {
@@ -41760,40 +41575,6 @@
       "number": 1280
     },
     {
-      "id": "powertrkakustik",
-      "name": "Power Türk Akustik",
-      "category": "English",
-      "hd": true,
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/powerturk-akustik-bdcb562537.png",
-      "tvgId": "PowerTurkAkustik.tr@SD",
-      "streams": [
-        {
-          "url": "https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": false,
-          "adaptive": false,
-          "height": 1080,
-          "maxHeight": 1080,
-          "variants": [
-            {
-              "kbps": 2746,
-              "height": 1080,
-              "codecs": "avc1.640028,mp4a.40.2"
-            }
-          ],
-          "speedKbps": 3330,
-          "bitrateKbps": 2682,
-          "startMs": 12566,
-          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
-        }
-      ],
-      "popularity": 4,
-      "number": 1281
-    },
-    {
       "id": "shanson",
       "name": "Shanson TV",
       "category": "English",
@@ -42092,60 +41873,6 @@
       ],
       "popularity": 4,
       "number": 1286
-    },
-    {
-      "id": "trtmzik",
-      "name": "TRT Müzik",
-      "category": "English",
-      "hd": false,
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trt-muzik.png",
-      "tvgId": "TRTMuzik.tr",
-      "streams": [
-        {
-          "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": true,
-          "adaptive": true,
-          "height": 480,
-          "maxHeight": 1440,
-          "variants": [
-            {
-              "kbps": 563,
-              "height": 360,
-              "codecs": "avc1.64001e,mp4a.40.2"
-            },
-            {
-              "kbps": 1285,
-              "height": 480,
-              "codecs": "avc1.64001e,mp4a.40.2"
-            },
-            {
-              "kbps": 3573,
-              "height": 720,
-              "codecs": "avc1.64001f,mp4a.40.2"
-            },
-            {
-              "kbps": 6970,
-              "height": 1080,
-              "codecs": "avc1.64002a,mp4a.40.2"
-            },
-            {
-              "kbps": 11546,
-              "height": 1440,
-              "codecs": "avc1.640032,mp4a.40.2"
-            }
-          ],
-          "speedKbps": 1504,
-          "bitrateKbps": 1166,
-          "startMs": 11477,
-          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
-        }
-      ],
-      "popularity": 4,
-      "number": 1287
     },
     {
       "id": "wheelworld",
@@ -43259,34 +42986,6 @@
       "number": 1314
     },
     {
-      "id": "cko",
-      "name": "Ócko",
-      "category": "English",
-      "hd": false,
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ocko-ed36d5b5e2.png",
-      "tvgId": "Ocko.cz",
-      "streams": [
-        {
-          "url": "http://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_lq.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": false,
-          "lowBandwidth": true,
-          "adaptive": false,
-          "height": 0,
-          "maxHeight": 0,
-          "variants": [],
-          "speedKbps": 1081,
-          "bitrateKbps": 979,
-          "startMs": 7204,
-          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
-        }
-      ],
-      "popularity": 3,
-      "number": 1315
-    },
-    {
       "id": "other",
       "name": "OTHER",
       "category": "English",
@@ -43459,62 +43158,6 @@
       ],
       "popularity": 3,
       "number": 1321
-    },
-    {
-      "id": "powertrktaptaze",
-      "name": "Power Türk Taptaze",
-      "category": "English",
-      "hd": true,
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/powerturk-taptaze-43fed69de8.png",
-      "tvgId": "PowerTurkTaptaze.tr@SD",
-      "streams": [
-        {
-          "url": "https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": false,
-          "adaptive": false,
-          "height": 1080,
-          "maxHeight": 1080,
-          "variants": [
-            {
-              "kbps": 2768,
-              "height": 1080,
-              "codecs": "avc1.640028,mp4a.40.2"
-            }
-          ],
-          "speedKbps": 8865,
-          "bitrateKbps": 2765,
-          "startMs": 4916,
-          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
-        },
-        {
-          "url": "https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": false,
-          "adaptive": false,
-          "height": 1080,
-          "maxHeight": 1080,
-          "variants": [
-            {
-              "kbps": 2779,
-              "height": 1080,
-              "codecs": "avc1.640028,mp4a.40.2"
-            }
-          ],
-          "speedKbps": 4563,
-          "bitrateKbps": 2791,
-          "startMs": 9837,
-          "source": "marufmoinuddin/iptv/tv.m3u"
-        }
-      ],
-      "popularity": 3,
-      "number": 1322
     },
     {
       "id": "ptvhome",
@@ -49666,6 +49309,178 @@
       "number": 1460
     },
     {
+      "id": "powertürkakustik",
+      "name": "Power Türk Akustik",
+      "category": "English",
+      "hd": true,
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/powerturk-akustik-bdcb562537.png",
+      "tvgId": "PowerTurkAkustik.tr@SD",
+      "streams": [
+        {
+          "url": "https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "lowBandwidth": false,
+          "adaptive": false,
+          "height": 1080,
+          "maxHeight": 1080,
+          "variants": [
+            {
+              "kbps": 2746,
+              "height": 1080,
+              "codecs": "avc1.640028,mp4a.40.2"
+            }
+          ],
+          "speedKbps": 3330,
+          "bitrateKbps": 2682,
+          "startMs": 12566,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        }
+      ],
+      "popularity": 4,
+      "number": 1461
+    },
+    {
+      "id": "trtmüzik",
+      "name": "TRT Müzik",
+      "category": "English",
+      "hd": false,
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trt-muzik.png",
+      "tvgId": "TRTMuzik.tr",
+      "streams": [
+        {
+          "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "lowBandwidth": true,
+          "adaptive": true,
+          "height": 480,
+          "maxHeight": 1440,
+          "variants": [
+            {
+              "kbps": 563,
+              "height": 360,
+              "codecs": "avc1.64001e,mp4a.40.2"
+            },
+            {
+              "kbps": 1285,
+              "height": 480,
+              "codecs": "avc1.64001e,mp4a.40.2"
+            },
+            {
+              "kbps": 3573,
+              "height": 720,
+              "codecs": "avc1.64001f,mp4a.40.2"
+            },
+            {
+              "kbps": 6970,
+              "height": 1080,
+              "codecs": "avc1.64002a,mp4a.40.2"
+            },
+            {
+              "kbps": 11546,
+              "height": 1440,
+              "codecs": "avc1.640032,mp4a.40.2"
+            }
+          ],
+          "speedKbps": 1504,
+          "bitrateKbps": 1166,
+          "startMs": 11477,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        }
+      ],
+      "popularity": 4,
+      "number": 1462
+    },
+    {
+      "id": "ócko",
+      "name": "Ócko",
+      "category": "English",
+      "hd": false,
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ocko-ed36d5b5e2.png",
+      "tvgId": "Ocko.cz",
+      "streams": [
+        {
+          "url": "http://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_lq.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "lowBandwidth": true,
+          "adaptive": false,
+          "height": 0,
+          "maxHeight": 0,
+          "variants": [],
+          "speedKbps": 1081,
+          "bitrateKbps": 979,
+          "startMs": 7204,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        }
+      ],
+      "popularity": 3,
+      "number": 1463
+    },
+    {
+      "id": "powertürktaptaze",
+      "name": "Power Türk Taptaze",
+      "category": "English",
+      "hd": true,
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/powerturk-taptaze-43fed69de8.png",
+      "tvgId": "PowerTurkTaptaze.tr@SD",
+      "streams": [
+        {
+          "url": "https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "lowBandwidth": false,
+          "adaptive": false,
+          "height": 1080,
+          "maxHeight": 1080,
+          "variants": [
+            {
+              "kbps": 2768,
+              "height": 1080,
+              "codecs": "avc1.640028,mp4a.40.2"
+            }
+          ],
+          "speedKbps": 8865,
+          "bitrateKbps": 2765,
+          "startMs": 4916,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        },
+        {
+          "url": "https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "lowBandwidth": false,
+          "adaptive": false,
+          "height": 1080,
+          "maxHeight": 1080,
+          "variants": [
+            {
+              "kbps": 2779,
+              "height": 1080,
+              "codecs": "avc1.640028,mp4a.40.2"
+            }
+          ],
+          "speedKbps": 4563,
+          "bitrateKbps": 2791,
+          "startMs": 9837,
+          "source": "marufmoinuddin/iptv/tv.m3u"
+        }
+      ],
+      "popularity": 3,
+      "number": 1464
+    },
+    {
       "id": "sonymax",
       "name": "Sony Max",
       "category": "Movies",
@@ -50001,7 +49816,7 @@
       "name": "Goldmines Movies",
       "category": "Movies",
       "hd": true,
-      "logo": "https://s3.aynaott.com/storage/f8d9220406fa9ae79006914639f52e9b",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines-movies.png",
       "tvgId": "1f8a84b3-8079-4c29-9e73-f219664e9d4d",
       "streams": [
         {
@@ -50668,7 +50483,7 @@
       "name": "HBO 2",
       "category": "Movies",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/b64c028d8c0895ed81f3201d5979f7ba",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png",
       "tvgId": "4804c4fb-4d32-4a91-88e2-fa6d0798f6a5",
       "streams": [
         {
@@ -50780,7 +50595,7 @@
       "name": "Movies Now",
       "category": "Movies",
       "hd": true,
-      "logo": "https://i.imgur.com/sqeIrMo.jpeg",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/movies-now.png",
       "tvgId": "MoviesNow.in@HD",
       "streams": [
         {
@@ -50988,7 +50803,7 @@
       "name": "Action Hollywood Movies",
       "category": "Movies",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/baef6dd41c3ee6fabbb59bb8403cc1eb",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/action-hollywood-movies.png",
       "tvgId": "f1acb290-c4c1-4010-8226-3f88b203c79c",
       "streams": [
         {
@@ -51609,7 +51424,7 @@
       "name": "Movie Sphere",
       "category": "Movies",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/4d343b446b1e7164bb7239bbe822a570",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/moviesphere.png",
       "tvgId": "e061189b-415d-4241-b0ab-7077924c6775",
       "streams": [
         {
@@ -52545,7 +52360,7 @@
       "name": "MN+",
       "category": "Movies",
       "hd": false,
-      "logo": "https://i.imgur.com/sqeIrMo.jpeg",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mn-plus.png",
       "tvgId": "MNPlus.mn@SD",
       "streams": [
         {
@@ -55724,7 +55539,7 @@
       "name": "News Live",
       "category": "News",
       "hd": true,
-      "logo": "https://i.imgur.com/sqeIrMo.jpeg",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_LIVE/images/LOGO_HD/image.png",
       "tvgId": "news.live.(576p)",
       "streams": [
         {
@@ -56038,7 +55853,7 @@
       "name": "Aaj Tak",
       "category": "News",
       "hd": true,
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/aaj_tak_hd.png",
+      "logo": "https://i.postimg.cc/ZnTTqdP5/Aaj-Tak-HD-v2.webp",
       "tvgId": "AajTak.in",
       "streams": [
         {
@@ -56251,7 +56066,7 @@
       "name": "DW News",
       "category": "News",
       "hd": true,
-      "logo": "https://s3.aynaott.com/storage/0ce159bdea29fce7e3e85d12bc8a10c5",
+      "logo": "https://i.postimg.cc/vTMb7CyB/sm-dw_news.webp",
       "tvgId": "4f059328-a08e-41c0-aa0e-fb11eb69da7e",
       "streams": [
         {
@@ -56400,7 +56215,7 @@
       "name": "24 Ghanta",
       "category": "News",
       "hd": false,
-      "logo": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/uperuc.png",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/24_Ghanta_TV.png",
       "tvgId": "ts258",
       "streams": [
         {
@@ -56653,7 +56468,7 @@
       "name": "ABC News",
       "category": "News",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/065af1ce1aa68d9d96c27050a8125413",
+      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_a806cf1e3ba0981e00a8f340fab8a6f8_playmist_abc_news_400x400.jpg",
       "tvgId": "50e2fe7f-fa1d-40ee-b37d-c19a992ed97c",
       "streams": [
         {
@@ -57333,7 +57148,7 @@
       "name": "News Nation",
       "category": "News",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/1001f1d96d63da3ced733a843613b6e0",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/News_Nation.png",
       "tvgId": "4d545a29-276d-4843-97d7-533f94056c91",
       "streams": [
         {
@@ -57626,7 +57441,7 @@
       "name": "ABP News",
       "category": "News",
       "hd": false,
-      "logo": "https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/abp_news.png",
       "tvgId": "Abp.in",
       "streams": [
         {
@@ -57760,7 +57575,7 @@
       "name": "Fox 5",
       "category": "News",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/4f6486854be670f7458ab60d0402ee42",
+      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_fd05780c80bb076f35db9e243ee2d5f7_playmist_fox_5_400x400.jpg",
       "tvgId": "442d91ee-46f3-4dc7-bbde-05f6775e9e6f",
       "streams": [
         {
@@ -58054,7 +57869,7 @@
       "name": "ZEE News",
       "category": "News",
       "hd": false,
-      "logo": "https://i.imgur.com/sqeIrMo.jpeg",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/news_zee_news.png",
       "tvgId": "ZEENews",
       "streams": [
         {
@@ -58349,7 +58164,7 @@
       "name": "Republic Bharat",
       "category": "News",
       "hd": false,
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_R_BHARAT/images/LOGO_HD/image.png",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_republic_bangla.png",
       "tvgId": "RepublicBharat.in",
       "streams": [
         {
@@ -58430,7 +58245,7 @@
       "name": "CGTN Documentary",
       "category": "News",
       "hd": false,
-      "logo": "https://i.imgur.com/JHv0WxM.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cgtn-documentary.png",
       "tvgId": "CGTNDocumentary.cn",
       "streams": [
         {
@@ -58594,7 +58409,7 @@
       "name": "News 1 India",
       "category": "News",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/c643b3f7d7f79ad3913b5d2037f13a88",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_1_INDIA/images/LOGO_HD/image.png",
       "tvgId": "019de785-3b59-7a32-a356-afc80c069215",
       "streams": [
         {
@@ -59542,7 +59357,7 @@
       "name": "News18 India",
       "category": "News",
       "hd": true,
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/news_cnn_news18.png",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_INDIA/images/LOGO_HD/image.png",
       "tvgId": "News18India",
       "streams": [
         {
@@ -59976,7 +59791,7 @@
       "name": "Republic TV",
       "category": "News",
       "hd": true,
-      "logo": "https://dtil.tmsimg.com/assets/s143723_ld_h15_aa.png?lock=720x540",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_republic_bangla.png",
       "tvgId": "RepublicTV.in@SD",
       "streams": [
         {
@@ -62467,7 +62282,7 @@
       "name": "NewsX World",
       "category": "News",
       "hd": false,
-      "logo": "https://newsx-prod.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/08/04174249/News-X-no-bg-3-1.png",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/newsx_world.png",
       "tvgId": "NewsXWorld.in",
       "streams": [
         {
@@ -64880,7 +64695,7 @@
       "name": "Khabrain Abhi Tak",
       "category": "News",
       "hd": false,
-      "logo": "https://i.imgur.com/LIrolUQ.png",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/khabrain_abhi_tak.png",
       "tvgId": "KhabrainAbhiTak.in",
       "streams": [
         {
@@ -65438,55 +65253,6 @@
       ],
       "popularity": 3,
       "number": 1852
-    },
-    {
-      "id": "news24india",
-      "name": "News 24 (India)",
-      "category": "News",
-      "hd": true,
-      "logo": "https://dtil.tmsimg.com/assets/s90009_ld_h15_aa.png?lock=720x540",
-      "tvgId": "News24.in@SD",
-      "streams": [
-        {
-          "url": "https://stream.ottlive.co.in/news24/index.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": true,
-          "adaptive": true,
-          "height": 360,
-          "maxHeight": 1080,
-          "variants": [
-            {
-              "kbps": 500,
-              "height": 240,
-              "codecs": "avc1.4d001f,mp4a.40.2"
-            },
-            {
-              "kbps": 910,
-              "height": 360,
-              "codecs": "avc1.4d001f,mp4a.40.2"
-            },
-            {
-              "kbps": 2270,
-              "height": 720,
-              "codecs": "avc1.4d001f,mp4a.40.2"
-            },
-            {
-              "kbps": 5390,
-              "height": 1080,
-              "codecs": "avc1.4d001f,mp4a.40.2"
-            }
-          ],
-          "speedKbps": 1147,
-          "bitrateKbps": 938,
-          "startMs": 15028,
-          "source": "Mrbotrx/BD-OTT-PLAYLIST/india/India_vip.m3u"
-        }
-      ],
-      "popularity": 3,
-      "number": 1853
     },
     {
       "id": "news24albania",
@@ -69213,7 +68979,7 @@
       "name": "DNN",
       "category": "News",
       "hd": false,
-      "logo": "https://i.imgur.com/H5Kd0k6.png",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/DNN.png",
       "tvgId": "DNN.in",
       "streams": [
         {
@@ -72926,34 +72692,6 @@
       "number": 2024
     },
     {
-      "id": "cgtnfranais",
-      "name": "CGTN Français",
-      "category": "News",
-      "hd": false,
-      "logo": "",
-      "tvgId": "",
-      "streams": [
-        {
-          "url": "https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist480p.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": true,
-          "adaptive": false,
-          "height": 0,
-          "maxHeight": 0,
-          "variants": [],
-          "speedKbps": 3447,
-          "bitrateKbps": 1087,
-          "startMs": 3268,
-          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
-        }
-      ],
-      "popularity": 1,
-      "number": 2025
-    },
-    {
       "id": "9israel",
       "name": "Channel 9 (Israel)",
       "category": "News",
@@ -73678,34 +73416,6 @@
       "number": 2045
     },
     {
-      "id": "rtenespaol",
-      "name": "RT en Español",
-      "category": "News",
-      "hd": false,
-      "logo": "",
-      "tvgId": "",
-      "streams": [
-        {
-          "url": "https://rt-esp.rttv.com/live/rtesp/playlist_800Kb.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": false,
-          "lowBandwidth": true,
-          "adaptive": false,
-          "height": 0,
-          "maxHeight": 0,
-          "variants": [],
-          "speedKbps": 948,
-          "bitrateKbps": 889,
-          "startMs": 8226,
-          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
-        }
-      ],
-      "popularity": 1,
-      "number": 2046
-    },
-    {
       "id": "sadhnaplusnews",
       "name": "Sadhna Plus News",
       "category": "News",
@@ -73997,11 +73707,95 @@
       "number": 2054
     },
     {
+      "id": "citynews247",
+      "name": "City News 24/7",
+      "category": "News",
+      "hd": false,
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/citynews_24_7.png",
+      "tvgId": "CityNews247.ca",
+      "streams": [
+        {
+          "url": "https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/Video-2Mbps.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "lowBandwidth": false,
+          "adaptive": false,
+          "height": 0,
+          "maxHeight": 0,
+          "variants": [],
+          "speedKbps": 4511,
+          "bitrateKbps": 2045,
+          "startMs": 6101,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        }
+      ],
+      "popularity": 5,
+      "number": 2055
+    },
+    {
+      "id": "cgtnfrançais",
+      "name": "CGTN Français",
+      "category": "News",
+      "hd": false,
+      "logo": "",
+      "tvgId": "",
+      "streams": [
+        {
+          "url": "https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist480p.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "lowBandwidth": true,
+          "adaptive": false,
+          "height": 0,
+          "maxHeight": 0,
+          "variants": [],
+          "speedKbps": 3447,
+          "bitrateKbps": 1087,
+          "startMs": 3268,
+          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        }
+      ],
+      "popularity": 1,
+      "number": 2056
+    },
+    {
+      "id": "rtenespañol",
+      "name": "RT en Español",
+      "category": "News",
+      "hd": false,
+      "logo": "",
+      "tvgId": "",
+      "streams": [
+        {
+          "url": "https://rt-esp.rttv.com/live/rtesp/playlist_800Kb.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "lowBandwidth": true,
+          "adaptive": false,
+          "height": 0,
+          "maxHeight": 0,
+          "variants": [],
+          "speedKbps": 948,
+          "bitrateKbps": 889,
+          "startMs": 8226,
+          "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u"
+        }
+      ],
+      "popularity": 1,
+      "number": 2057
+    },
+    {
       "id": "duronto",
       "name": "Duronto TV",
       "category": "Kids",
       "hd": true,
-      "logo": "https://s3.aynaott.com/storage/51f1530c076c027e431bf18a49613f0b",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/duronto-tv-2b3c7dd202.png",
       "tvgId": "9ab9aa29-3d3b-4527-ab47-d9b69f0ea80c",
       "streams": [
         {
@@ -74111,7 +73905,7 @@
       "name": "Cartoon Network",
       "category": "Kids",
       "hd": true,
-      "logo": "https://shorturl.at/bmjpA",
+      "logo": "https://go4.pw/ASIA/INDIA/CARTOON-NETWORK.png",
       "tvgId": "e73ffada-f80a-4c23-9bd8-76142e41c389",
       "streams": [
         {
@@ -74371,7 +74165,7 @@
       "name": "Disney Channel",
       "category": "Kids",
       "hd": true,
-      "logo": "https://s3.aynaott.com/storage/a0c74b576321da5aa33a69806401caf1",
+      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_92666995d4995d2bb46b92598d2b3e48_playmist_disney_channel_400x400.jpg",
       "tvgId": "1d7ad29d-ee4d-4590-a446-7db6d6aea230",
       "streams": [
         {
@@ -74657,7 +74451,7 @@
       "name": "Discovery Family",
       "category": "Kids",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/3f7983c0bc7cacd206dd195a2eff6b10",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-family.png",
       "tvgId": "6aa7469a-89a8-4c46-a141-90fe1fff7893",
       "streams": [
         {
@@ -74891,7 +74685,7 @@
       "name": "3ABN Kids",
       "category": "Kids",
       "hd": true,
-      "logo": "https://i.imgur.com/z3npqO1.png",
+      "logo": "https://s3.aynaott.com/storage/76e36f75bf11c815a76c5622d627c814",
       "tvgId": "8a87e892-cbf1-4361-8d46-06cce682c902",
       "streams": [
         {
@@ -75001,7 +74795,7 @@
       "name": "Disney JR",
       "category": "Kids",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/31a070024b6516e3738baec70168f0b6",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-jr.png",
       "tvgId": "a9791899-66f2-4b94-9521-c333498f7ab9",
       "streams": [
         {
@@ -75079,7 +74873,7 @@
       "name": "Nickelodeon",
       "category": "Kids",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/bb2375af2d1ff8666f2c24fbcec3c541",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nickelodeon.png",
       "tvgId": "d8c19a31-9752-40cd-a392-fb95928a66b8",
       "streams": [
         {
@@ -75307,7 +75101,7 @@
       "name": "Mr Bean Animated",
       "category": "Kids",
       "hd": false,
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_mr_bean_live_action.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mr-bean-animated.png",
       "tvgId": "Mr Bean Animated",
       "streams": [
         {
@@ -78812,40 +78606,6 @@
       "number": 2191
     },
     {
-      "id": "impactotelevisin",
-      "name": "Impacto Televisión",
-      "category": "Kids",
-      "hd": false,
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/impacto_televisión.png",
-      "tvgId": "ImpactoTelevision.pe@SD",
-      "streams": [
-        {
-          "url": "https://cloudvideo.servers10.com:8081/impactotv/index.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": true,
-          "adaptive": false,
-          "height": 480,
-          "maxHeight": 480,
-          "variants": [
-            {
-              "kbps": 280,
-              "height": 480,
-              "codecs": "avc1.4d401e,mp4a.40.2"
-            }
-          ],
-          "speedKbps": 429,
-          "bitrateKbps": 355,
-          "startMs": 8402,
-          "source": "time2shine/Rokon-IPTV/playlist.m3u"
-        }
-      ],
-      "popularity": 2,
-      "number": 2192
-    },
-    {
       "id": "knowledgenetwork",
       "name": "Knowledge Network",
       "category": "Kids",
@@ -81366,7 +81126,41 @@
       "number": 2255
     },
     {
-      "id": "fairytales",
+      "id": "impactotelevisión",
+      "name": "Impacto Televisión",
+      "category": "Kids",
+      "hd": false,
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/impacto_televisión.png",
+      "tvgId": "ImpactoTelevision.pe@SD",
+      "streams": [
+        {
+          "url": "https://cloudvideo.servers10.com:8081/impactotv/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "lowBandwidth": true,
+          "adaptive": false,
+          "height": 480,
+          "maxHeight": 480,
+          "variants": [
+            {
+              "kbps": 280,
+              "height": 480,
+              "codecs": "avc1.4d401e,mp4a.40.2"
+            }
+          ],
+          "speedKbps": 429,
+          "bitrateKbps": 355,
+          "startMs": 8402,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        }
+      ],
+      "popularity": 2,
+      "number": 2259
+    },
+    {
+      "id": "вгостяхусказкиfairytales",
       "name": "В гостях у сказки (Fairy Tales)",
       "category": "Kids",
       "hd": true,
@@ -81397,10 +81191,10 @@
         }
       ],
       "popularity": 1,
-      "number": 2256
+      "number": 2260
     },
     {
-      "id": "detskiy",
+      "id": "детскийdetskiy",
       "name": "Детский (Detskiy)",
       "category": "Kids",
       "hd": true,
@@ -81431,10 +81225,10 @@
         }
       ],
       "popularity": 1,
-      "number": 2257
+      "number": 2261
     },
     {
-      "id": "ryzhiy",
+      "id": "рыжийryzhiy",
       "name": "Рыжий (Ryzhiy)",
       "category": "Kids",
       "hd": true,
@@ -81465,7 +81259,7 @@
         }
       ],
       "popularity": 1,
-      "number": 2258
+      "number": 2262
     },
     {
       "id": "discoverybangla",
@@ -81612,7 +81406,7 @@
       "name": "Discovery",
       "category": "Documentary",
       "hd": true,
-      "logo": "https://i.imgur.com/8GG7Ny9.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery.png",
       "tvgId": "custom.discoveryhd",
       "streams": [
         {
@@ -81767,7 +81561,7 @@
       "name": "Travel XP",
       "category": "Documentary",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/a676d2f5ddf6e5f978b3d51876dceecf",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/travelxp.png",
       "tvgId": "22c31d4b-491c-4eca-ac07-e9b1f131f5fd",
       "streams": [
         {
@@ -81843,7 +81637,7 @@
       "name": "Nat Geo TV",
       "category": "Documentary",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/2dce8297266bbc9c235c27119f914e1b",
+      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_25b786047244481532eb505dfba85580_playmist_nat_geo_tv_400x400.jpg",
       "tvgId": "f79543b0-41ab-433f-8bfc-53d6bba16399",
       "streams": [
         {
@@ -81960,7 +81754,7 @@
       "name": "Travel",
       "category": "Documentary",
       "hd": true,
-      "logo": "https://s3.aynaott.com/storage/6ccc7357c3d8d35770732126dd819596",
+      "logo": "https://s3.aynaott.com/storage/a7f87f1e71905ee14429ed26abd29b2a",
       "tvgId": "7a0871d0-1a45-430c-b513-3bba8a9cf820",
       "streams": [
         {
@@ -82324,7 +82118,7 @@
       "name": "BBC Earth",
       "category": "Documentary",
       "hd": false,
-      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOesEJ_pQ1Zci7Q7uwsn3F2L1pjF0HD0ehJoKui5LxIF1KEMr-5_C0yKumQcPPb99pr8ERXWbMdP2YVhdX3fpAvC-QZk_3GDfj16g7nmq4CbDgFpTbW4-KsklWe1wle5Sltfq_KKg1ogTKNKG5mSJ5I0bO69Q8_E7-iEHiMQ17fwuv2UkDt9xaNQSo/s600/Nur_20251103_234030_0000.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bbc-earth.png",
       "tvgId": "BBCEarth.ca",
       "streams": [
         {
@@ -82667,7 +82461,7 @@
       "name": "WildEarth",
       "category": "Documentary",
       "hd": false,
-      "logo": "https://imglink.cc/cdn/eEZmseF3Tb.jpg",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/wildearth.png",
       "tvgId": "WildEarth.za",
       "streams": [
         {
@@ -88193,7 +87987,7 @@
       "name": "Zoom",
       "category": "Music",
       "hd": true,
-      "logo": "https://i.postimg.cc/7hz6tG8D/20250529_121941.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png",
       "tvgId": "Zoom.in",
       "streams": [
         {
@@ -88786,7 +88580,7 @@
       "name": "MTV",
       "category": "Music",
       "hd": true,
-      "logo": "https://i.imgur.com/DKVLQ7m.png",
+      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_79fbc39a1e2b6627305b440da7c524d7_playmist_mtv_400x400.jpg",
       "tvgId": "b4584eb3-f1da-4f1c-ac26-f547598ec2ed",
       "streams": [
         {
@@ -91896,7 +91690,7 @@
       "name": "Vevo 90s & 00s",
       "category": "Music",
       "hd": false,
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vevo-90s-00s.png",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/vevo_90s_and_00s.png",
       "tvgId": "Vevo90s00s.us",
       "streams": [
         {
@@ -92623,78 +92417,6 @@
       "number": 2692
     },
     {
-      "id": "1international",
-      "name": "Музыка 1 International",
-      "category": "Music",
-      "hd": false,
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_international.png",
-      "tvgId": "Muzyka1.ru@International",
-      "streams": [
-        {
-          "url": "https://kino-1.catcast.tv/content/37745/index.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": true,
-          "adaptive": false,
-          "height": 0,
-          "maxHeight": 0,
-          "variants": [],
-          "speedKbps": 2322,
-          "bitrateKbps": 631,
-          "startMs": 5371,
-          "source": "marufmoinuddin/iptv/tv.m3u"
-        },
-        {
-          "url": "https://kino-1.catcast.tv/content/37742/index.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": true,
-          "adaptive": false,
-          "height": 0,
-          "maxHeight": 0,
-          "variants": [],
-          "speedKbps": 1246,
-          "bitrateKbps": 674,
-          "startMs": 7642,
-          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
-        }
-      ],
-      "popularity": 3,
-      "number": 2693
-    },
-    {
-      "id": "international",
-      "name": "Музыка Кино International",
-      "category": "Music",
-      "hd": false,
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international-d9e7991e3a0043d4afe0.png",
-      "tvgId": "MuzykaKino.ru@International",
-      "streams": [
-        {
-          "url": "https://kino-1.catcast.tv/content/37739/index.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": true,
-          "adaptive": false,
-          "height": 0,
-          "maxHeight": 0,
-          "variants": [],
-          "speedKbps": 849,
-          "bitrateKbps": 609,
-          "startMs": 11652,
-          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
-        }
-      ],
-      "popularity": 3,
-      "number": 2694
-    },
-    {
       "id": "3abnpraisehimmusicnetwork",
       "name": "3ABN Praise Him Music Network",
       "category": "Music",
@@ -92843,34 +92565,6 @@
       ],
       "popularity": 2,
       "number": 2698
-    },
-    {
-      "id": "88estreo",
-      "name": "88 Estéreo",
-      "category": "Music",
-      "hd": false,
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/88_estreo.png",
-      "tvgId": "88Estreo.us",
-      "streams": [
-        {
-          "url": "http://k3.usastreams.com/CableLatino/88stereo/chunklist_w190584519.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": false,
-          "lowBandwidth": true,
-          "adaptive": false,
-          "height": 0,
-          "maxHeight": 0,
-          "variants": [],
-          "speedKbps": 974,
-          "bitrateKbps": 1468,
-          "startMs": 8833,
-          "source": "time2shine/Rokon-IPTV/playlist.m3u"
-        }
-      ],
-      "popularity": 2,
-      "number": 2699
     },
     {
       "id": "academy",
@@ -94451,34 +94145,6 @@
       "number": 2744
     },
     {
-      "id": "vatelevisin",
-      "name": "Vía Televisión",
-      "category": "Music",
-      "hd": false,
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/va_televisin.png",
-      "tvgId": "ViaTelevision.pe@SD",
-      "streams": [
-        {
-          "url": "https://videoserver.tmcreativos.com:19360/cablerasvia/cablerasvia.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": false,
-          "lowBandwidth": false,
-          "adaptive": false,
-          "height": 0,
-          "maxHeight": 0,
-          "variants": [],
-          "speedKbps": 1994,
-          "bitrateKbps": 1883,
-          "startMs": 5371,
-          "source": "time2shine/Rokon-IPTV/playlist.m3u"
-        }
-      ],
-      "popularity": 2,
-      "number": 2745
-    },
-    {
       "id": "visiontelevision",
       "name": "Vision Television",
       "category": "Music",
@@ -95332,6 +94998,168 @@
       "number": 2773
     },
     {
+      "id": "музыка1international",
+      "name": "Музыка 1 International",
+      "category": "Music",
+      "hd": false,
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_international.png",
+      "tvgId": "Muzyka1.ru@International",
+      "streams": [
+        {
+          "url": "https://kino-1.catcast.tv/content/37745/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "lowBandwidth": true,
+          "adaptive": false,
+          "height": 0,
+          "maxHeight": 0,
+          "variants": [],
+          "speedKbps": 2322,
+          "bitrateKbps": 631,
+          "startMs": 5371,
+          "source": "marufmoinuddin/iptv/tv.m3u"
+        },
+        {
+          "url": "https://kino-1.catcast.tv/content/37742/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "lowBandwidth": true,
+          "adaptive": false,
+          "height": 0,
+          "maxHeight": 0,
+          "variants": [],
+          "speedKbps": 1246,
+          "bitrateKbps": 674,
+          "startMs": 7642,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        }
+      ],
+      "popularity": 3,
+      "number": 2774
+    },
+    {
+      "id": "музыкакиноinternational",
+      "name": "Музыка Кино International",
+      "category": "Music",
+      "hd": false,
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international-d9e7991e3a0043d4afe0.png",
+      "tvgId": "MuzykaKino.ru@International",
+      "streams": [
+        {
+          "url": "https://kino-1.catcast.tv/content/37739/index.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "lowBandwidth": true,
+          "adaptive": false,
+          "height": 0,
+          "maxHeight": 0,
+          "variants": [],
+          "speedKbps": 849,
+          "bitrateKbps": 609,
+          "startMs": 11652,
+          "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u"
+        }
+      ],
+      "popularity": 3,
+      "number": 2775
+    },
+    {
+      "id": "88estéreo",
+      "name": "88 Estéreo",
+      "category": "Music",
+      "hd": false,
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/88_estreo.png",
+      "tvgId": "88Estreo.us",
+      "streams": [
+        {
+          "url": "http://k3.usastreams.com/CableLatino/88stereo/chunklist_w190584519.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "lowBandwidth": true,
+          "adaptive": false,
+          "height": 0,
+          "maxHeight": 0,
+          "variants": [],
+          "speedKbps": 974,
+          "bitrateKbps": 1468,
+          "startMs": 8833,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        }
+      ],
+      "popularity": 2,
+      "number": 2776
+    },
+    {
+      "id": "víatelevisión",
+      "name": "Vía Televisión",
+      "category": "Music",
+      "hd": false,
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/va_televisin.png",
+      "tvgId": "ViaTelevision.pe@SD",
+      "streams": [
+        {
+          "url": "https://videoserver.tmcreativos.com:19360/cablerasvia/cablerasvia.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": false,
+          "lowBandwidth": false,
+          "adaptive": false,
+          "height": 0,
+          "maxHeight": 0,
+          "variants": [],
+          "speedKbps": 1994,
+          "bitrateKbps": 1883,
+          "startMs": 5371,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        }
+      ],
+      "popularity": 2,
+      "number": 2777
+    },
+    {
+      "id": "нижнийновгород24",
+      "name": "Нижний Новгород 24",
+      "category": "Music",
+      "hd": true,
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/24.png",
+      "tvgId": "NizhniyNovgorod24.ru@SD",
+      "streams": [
+        {
+          "url": "https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "lowBandwidth": true,
+          "adaptive": false,
+          "height": 720,
+          "maxHeight": 720,
+          "variants": [
+            {
+              "kbps": 1360,
+              "height": 720,
+              "codecs": "avc1.64001f,mp4a.40.2"
+            }
+          ],
+          "speedKbps": 4325,
+          "bitrateKbps": 1051,
+          "startMs": 4530,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        }
+      ],
+      "popularity": 2,
+      "number": 2778
+    },
+    {
       "id": "peacebangla",
       "name": "Peace TV Bangla",
       "category": "Religious",
@@ -95472,7 +95300,7 @@
       "name": "Iqra Bangla",
       "category": "Religious",
       "hd": true,
-      "logo": "https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/iqra-bangla.png",
       "tvgId": "IqraBangla.uk",
       "streams": [
         {
@@ -95634,7 +95462,7 @@
       "name": "MADANI TV",
       "category": "Religious",
       "hd": true,
-      "logo": "https://s3.aynaott.com/storage/813fca9bc7df9a4810efe2eb87c57039",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/madani-tv.png",
       "tvgId": "32acaaeb-2b3b-4979-98d9-b45deecde3ec",
       "streams": [
         {
@@ -95833,7 +95661,7 @@
       "name": "Deen TV",
       "category": "Religious",
       "hd": false,
-      "logo": "https://s3.aynaott.com/storage/66ac3ae1e56001353b69bb5f63ebcc6e",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/deen-tv-576p.png",
       "tvgId": "72e3bc27-72a7-4c93-8953-66218fa7c51d",
       "streams": [
         {
@@ -96160,7 +95988,7 @@
       "name": "Makkah TV",
       "category": "Religious",
       "hd": false,
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sunnah-tv.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/makkah-tv.png",
       "tvgId": "MakkahLive.sa",
       "streams": [
         {
@@ -96452,7 +96280,7 @@
       "name": "Saudi Quran",
       "category": "Religious",
       "hd": true,
-      "logo": "https://yt3.ggpht.com/ytc/AMLnZu_Gxy8ywjMY6_YPX-1uYtUGA56FOfDoBsH62-ekNA=s900-c-k-c0x00ffffff-no-rj",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/saudi-quran-168a35b98fb7c665bce6.png",
       "tvgId": "saudi_quran",
       "streams": [
         {
@@ -101264,40 +101092,6 @@
       "number": 3118
     },
     {
-      "id": "fm",
-      "name": "Страна FM",
-      "category": "Radio",
-      "hd": true,
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fm.png",
-      "tvgId": "StranaFM.ru@SD",
-      "streams": [
-        {
-          "url": "http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": false,
-          "adaptive": false,
-          "height": 720,
-          "maxHeight": 720,
-          "variants": [
-            {
-              "kbps": 2920,
-              "height": 720,
-              "codecs": "avc1.64001f,mp4a.40.2"
-            }
-          ],
-          "speedKbps": 7624,
-          "bitrateKbps": 2296,
-          "startMs": 4376,
-          "source": "time2shine/Rokon-IPTV/playlist.m3u"
-        }
-      ],
-      "popularity": 2,
-      "number": 3119
-    },
-    {
       "id": "airakashvanimaitreekolkata",
       "name": "AIR Akashvani Maitree Kolkata",
       "category": "Radio",
@@ -101532,6 +101326,40 @@
       ],
       "popularity": 1,
       "number": 3127
+    },
+    {
+      "id": "странаfm",
+      "name": "Страна FM",
+      "category": "Radio",
+      "hd": true,
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fm.png",
+      "tvgId": "StranaFM.ru@SD",
+      "streams": [
+        {
+          "url": "http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8",
+          "headers": {},
+          "kodiprops": [],
+          "type": "hls",
+          "smooth": true,
+          "lowBandwidth": false,
+          "adaptive": false,
+          "height": 720,
+          "maxHeight": 720,
+          "variants": [
+            {
+              "kbps": 2920,
+              "height": 720,
+              "codecs": "avc1.64001f,mp4a.40.2"
+            }
+          ],
+          "speedKbps": 7624,
+          "bitrateKbps": 2296,
+          "startMs": 4376,
+          "source": "time2shine/Rokon-IPTV/playlist.m3u"
+        }
+      ],
+      "popularity": 2,
+      "number": 3128
     },
     {
       "id": "ptcpunjabi",
@@ -105917,50 +105745,6 @@
       "number": 3291
     },
     {
-      "id": "zeeonefranais",
-      "name": "Zee One Français",
-      "category": "Others",
-      "hd": true,
-      "logo": "https://i.imgur.com/sqeIrMo.jpeg",
-      "tvgId": "",
-      "streams": [
-        {
-          "url": "https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8",
-          "headers": {},
-          "kodiprops": [],
-          "type": "hls",
-          "smooth": true,
-          "lowBandwidth": true,
-          "adaptive": true,
-          "height": 360,
-          "maxHeight": 720,
-          "variants": [
-            {
-              "kbps": 1223,
-              "height": 360,
-              "codecs": "avc1.640029,mp4a.40.2"
-            },
-            {
-              "kbps": 2035,
-              "height": 540,
-              "codecs": "avc1.640029,mp4a.40.2"
-            },
-            {
-              "kbps": 3047,
-              "height": 720,
-              "codecs": "avc1.640029,mp4a.40.2"
-            }
-          ],
-          "speedKbps": 2545,
-          "bitrateKbps": 740,
-          "startMs": 4385,
-          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
-        }
-      ],
-      "popularity": 1,
-      "number": 3292
-    },
-    {
       "id": "zeeonegerman",
       "name": "Zee One German",
       "category": "Others",
@@ -106005,32 +105789,48 @@
       "number": 3293
     },
     {
-      "id": "http://iptv.prosto.tv:7000/ch101/video.m3u8",
-      "name": "Тера",
+      "id": "zeeonefrançais",
+      "name": "Zee One Français",
       "category": "Others",
-      "hd": false,
-      "logo": "https://i.imgur.com/6H2uZgL.jpg?1",
+      "hd": true,
+      "logo": "https://i.imgur.com/sqeIrMo.jpeg",
       "tvgId": "",
       "streams": [
         {
-          "url": "http://iptv.prosto.tv:7000/ch101/video.m3u8",
+          "url": "https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8",
           "headers": {},
           "kodiprops": [],
           "type": "hls",
-          "smooth": false,
-          "lowBandwidth": false,
-          "adaptive": false,
-          "height": 0,
-          "maxHeight": 0,
-          "variants": [],
-          "speedKbps": 2532,
-          "bitrateKbps": 4585,
-          "startMs": 3392,
-          "source": "ryuzein/Pandawa-Eazy-Tools/IPTV/bola.m3u"
+          "smooth": true,
+          "lowBandwidth": true,
+          "adaptive": true,
+          "height": 360,
+          "maxHeight": 720,
+          "variants": [
+            {
+              "kbps": 1223,
+              "height": 360,
+              "codecs": "avc1.640029,mp4a.40.2"
+            },
+            {
+              "kbps": 2035,
+              "height": 540,
+              "codecs": "avc1.640029,mp4a.40.2"
+            },
+            {
+              "kbps": 3047,
+              "height": 720,
+              "codecs": "avc1.640029,mp4a.40.2"
+            }
+          ],
+          "speedKbps": 2545,
+          "bitrateKbps": 740,
+          "startMs": 4385,
+          "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u"
         }
       ],
       "popularity": 1,
-      "number": 3294
+      "number": 3295
     }
   ]
 }

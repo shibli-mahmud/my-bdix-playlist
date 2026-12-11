@@ -584,11 +584,6 @@
   "name": "BBC Bangla",
   "category": "Bangla News"
  },
- "citynews247": {
-  "number": 313,
-  "name": "City News 24/7",
-  "category": "Bangla News"
- },
  "tsports": {
   "number": 401,
   "name": "T Sports",
@@ -1942,6 +1937,21 @@
  "zdf": {
   "number": 672,
   "name": "ZDF",
+  "category": "Sports"
+ },
+ "beinsportsxtraenespañol": {
+  "number": 673,
+  "name": "beIN SPORTS XTRA en Español",
+  "category": "Sports"
+ },
+ "cazé": {
+  "number": 674,
+  "name": "CazéTV",
+  "category": "Sports"
+ },
+ "ovación": {
+  "number": 675,
+  "name": "Ovación",
   "category": "Sports"
  },
  "zeebangla": {
@@ -4289,6 +4299,26 @@
   "name": "Yemen TV",
   "category": "English"
  },
+ "powertürkakustik": {
+  "number": 1461,
+  "name": "Power Türk Akustik",
+  "category": "English"
+ },
+ "trtmüzik": {
+  "number": 1462,
+  "name": "TRT Müzik",
+  "category": "English"
+ },
+ "ócko": {
+  "number": 1463,
+  "name": "Ócko",
+  "category": "English"
+ },
+ "powertürktaptaze": {
+  "number": 1464,
+  "name": "Power Türk Taptaze",
+  "category": "English"
+ },
  "sonymax": {
   "number": 1501,
   "name": "Sony Max",
@@ -6574,6 +6604,21 @@
   "name": "Zee News Telugu",
   "category": "News"
  },
+ "citynews247": {
+  "number": 2055,
+  "name": "City News 24/7",
+  "category": "News"
+ },
+ "cgtnfrançais": {
+  "number": 2056,
+  "name": "CGTN Français",
+  "category": "News"
+ },
+ "rtenespañol": {
+  "number": 2057,
+  "name": "RT en Español",
+  "category": "News"
+ },
  "duronto": {
   "number": 2101,
   "name": "Duronto TV",
@@ -7361,6 +7406,26 @@
  },
  "ryzhiy": {
   "number": 2258,
+  "name": "Рыжий (Ryzhiy)",
+  "category": "Kids"
+ },
+ "impactotelevisión": {
+  "number": 2259,
+  "name": "Impacto Televisión",
+  "category": "Kids"
+ },
+ "вгостяхусказкиfairytales": {
+  "number": 2260,
+  "name": "В гостях у сказки (Fairy Tales)",
+  "category": "Kids"
+ },
+ "детскийdetskiy": {
+  "number": 2261,
+  "name": "Детский (Detskiy)",
+  "category": "Kids"
+ },
+ "рыжийryzhiy": {
+  "number": 2262,
   "name": "Рыжий (Ryzhiy)",
   "category": "Kids"
  },
@@ -8759,6 +8824,31 @@
   "name": "Vijay Takkar APAC",
   "category": "Music"
  },
+ "музыка1international": {
+  "number": 2774,
+  "name": "Музыка 1 International",
+  "category": "Music"
+ },
+ "музыкакиноinternational": {
+  "number": 2775,
+  "name": "Музыка Кино International",
+  "category": "Music"
+ },
+ "88estéreo": {
+  "number": 2776,
+  "name": "88 Estéreo",
+  "category": "Music"
+ },
+ "víatelevisión": {
+  "number": 2777,
+  "name": "Vía Televisión",
+  "category": "Music"
+ },
+ "нижнийновгород24": {
+  "number": 2778,
+  "name": "Нижний Новгород 24",
+  "category": "Music"
+ },
  "peacebangla": {
   "number": 2901,
   "name": "Peace TV Bangla",
@@ -9454,6 +9544,11 @@
   "name": "Radio Soberania",
   "category": "Radio"
  },
+ "странаfm": {
+  "number": 3128,
+  "name": "Страна FM",
+  "category": "Radio"
+ },
  "ptcpunjabi": {
   "number": 3201,
   "name": "PTC Punjabi",
@@ -9897,6 +9992,11 @@
  "http://iptv.prosto.tv:7000/ch101/video.m3u8": {
   "number": 3294,
   "name": "Тера",
+  "category": "Others"
+ },
+ "zeeonefrançais": {
+  "number": 3295,
+  "name": "Zee One Français",
   "category": "Others"
  }
 }

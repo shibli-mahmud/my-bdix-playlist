@@ -53,8 +53,14 @@ Requires Node.js 18+. No npm install needed.
 
 ## Automatic updates
 
-The test must run on the home network, so updates run on this PC through Windows Task Scheduler, not GitHub Actions
-(GitHub's servers are abroad and cannot see BDIX servers).
+Two update paths work together:
+
+1. **GitHub Actions** (`.github/workflows/update.yml`, every 6 hours, no PC needed): re-downloads every source,
+   tests links from GitHub's servers and publishes. Those servers are abroad and cannot reach BDIX-only servers, so
+   `build.mjs --cloud` keeps a link that fails there if it passed on a Bangladeshi network within the last 7 days.
+   Run it by hand from the repo's Actions tab ("Update playlist" -> Run workflow).
+2. **This PC** (`update.ps1`, optional but recommended once a day or so): the full test from a Bangladeshi network.
+   It refreshes the 7-day stamps and removes links that really died.
 
 ```powershell
 schtasks /Create /TN "BDIX Playlist Update" /SC HOURLY /MO 6 /TR "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:\Business Projects\BDIX IPTV\my-bdix-playlist\update.ps1\""

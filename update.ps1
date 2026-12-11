@@ -11,10 +11,11 @@ $channels = (Get-Content channels.json -Raw | ConvertFrom-Json).channels.Count
 if ($channels -lt 300) { throw "only $channels channels worked - probably a network problem, not publishing" }
 
 if (Test-Path .git) {
-  git add playlist.m3u channels.json report.json
+  git add playlist.m3u channels.json channels.min.json channel-numbers.json report.json
   git diff --cached --quiet
   if ($LASTEXITCODE -ne 0) {
     git commit -m "Update playlist $(Get-Date -Format 'yyyy-MM-dd HH:mm') - $channels channels"
+    git pull --rebase
     git push
   }
 }

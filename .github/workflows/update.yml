@@ -1,0 +1,42 @@
+name: Update playlist
+
+# Every 6 hours on GitHub's servers: re-download every source playlist, test the links, publish.
+# The runner is outside Bangladesh, so build.mjs --cloud keeps BDIX-only links that passed on a Bangladeshi
+# network in the last 7 days (run update.ps1 at home now and then to refresh those).
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-playlist
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build
+        run: |
+          before=$(node -e 'console.log(require("./channels.json").channels.length)')
+          node build.mjs --cloud 2>&1 | tail -40
+          after=$(node -e 'console.log(require("./channels.json").channels.length)')
+          echo "channels: $before -> $after"
+          # Safety net: never publish a result that lost more than 15% of channels (source or network outage).
+          if [ "$after" -lt $(( before * 85 / 100 )) ]; then echo "::error::lost too many channels, not publishing"; exit 1; fi
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add playlist.m3u channels.json channels.min.json channel-numbers.json report.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "Auto update $(date -u '+%Y-%m-%d %H:%M') UTC - $(node -e 'console.log(require("./channels.json").channels.length)') channels"
+          git pull --rebase && git push

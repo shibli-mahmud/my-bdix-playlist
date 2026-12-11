@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-10T18:39:56.566Z",
+  "built": "2026-12-11T03:02:26.375Z",
   "sources": [
     {
       "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u",
@@ -638,12 +638,12 @@
     "entries": 26918,
     "testedUrls": 13071,
     "workingUrls": 3317,
-    "channels": 1980,
+    "channels": 1979,
     "smoothChannels": 1547
   },
   "perCategory": {
     "Bangla": 97,
-    "Bangla News": 13,
+    "Bangla News": 12,
     "Sports": 272,
     "Indian Bangla": 48,
     "Hindi": 162,
@@ -652,10 +652,10 @@
     "News": 354,
     "Kids": 158,
     "Documentary": 106,
-    "Music": 173,
+    "Music": 174,
     "Religious": 112,
     "Radio": 27,
-    "Others": 94
+    "Others": 93
   },
   "possibleDuplicates": [
     "Bangla: ATN Bangla  <->  ATN Bangla UK",
@@ -702,6 +702,7 @@
     "Sports: 5Sport  <->  X SPORT",
     "Sports: Fight TV  <->  FightBox",
     "Sports: TVRI Sport  <->  TVR Sport",
+    "Sports: CAZE TV  <->  CazéTV",
     "Sports: CT SPORTS - AQ  <->  CTV SPORTS",
     "Sports: South Africa Vs Bangladesh - A SPORTS - AQ  <->  South Africa Vs Bangladesh - T SPORTS",
     "Indian Bangla: R Plus Gold  <->  R Plus",
@@ -782,6 +783,33 @@
     "Others: GTC Punjabi  <->  GTC Punjabi UK",
     "Others: FashionTV  <->  Fashion TV",
     "Others: FASHION ONE  <->  Fashion TV"
+  ],
+  "droppedLookalikes": [
+    "NTV (1080p) @ cdn4.skygo.mn/live/disk1/NTVHD/DASH-FTA/",
+    "ntv (720p) @ protokolldns.xyz/ntv.l.i.v.e5547892023/i",
+    "NTV @ 38.199.5.160:8000/play/a0ak/index.m3u8",
+    "NTV HD @ cdn.ntv.ru/ntv0/playlist.m3u8",
+    "NTV @ 43.252.18.195:5080/LiveApp/streams/ntvhd",
+    "NTV HD (1080p) @ bl.rutube.ru/livestream/c37cd74192c6bc3d",
+    "NTV HD @ playztv-apps.pages.dev/ntv/index.m3u8",
+    "BTV HD @ tv.btnrwanda.com:3432/live/bpluslive.m3u",
+    "BTV (480p) @ streamfi-alphadgtl1.zettawiseroutes.com:",
+    "News 24 @ amg13643-amg13643c1-amgplt0016.playout.n",
+    "News24 @ cdn.pishow.tv/ott/live/253/master.m3u8",
+    "News 24 (1080p) @ maxotts.maxdigitaltv.com/x-media/C9/mast",
+    "News24 (1080p) @ skynewsau-live-premium.akamaized.net/hls",
+    "News 24 Ⓢ @ tv.balkanweb.com/news24/livestream/playl",
+    "IN: News 24 SD @ premiumtvs.space//YqXTywueEV/damp2purcha",
+    "News 24 (576p) @ mumt01.tangotv.in/O5aw8Zn3NEWS24/index.m",
+    "News 24 (576p) @ streams.tangotv.in/NEWS24/ORIGIN/index.m",
+    "News 24 (576p) @ fta.ektv.in/live/95/95_0.m3u8",
+    "News 24 @ amg13643-amg13643c1-amgplt0016.playout.n",
+    "118.News 24 HD @ drk6xq0vhn.gpcdn.net/hls/channel_24_720/",
+    "Global TV @ drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3",
+    "Global TV (1080p) @ cdn4.skygo.mn/live/disk1/GlobalTV/DASH-F",
+    "Global TV (720p) @ stmv4.voxtvhd.com.br/globaltv/globaltv/p",
+    "News 24 (India) (720p) @ stream.ottlive.co.in/news24/index.m3u8",
+    "Тера @ iptv.prosto.tv:7000/ch101/video.m3u8"
   ],
   "failureReasons": {
     "timeout": 3455,
