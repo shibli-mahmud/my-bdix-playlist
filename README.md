@@ -53,18 +53,18 @@ Requires Node.js 18+. No npm install needed.
 
 ## Automatic updates
 
-Two update paths work together:
+Three parts work together:
 
 1. **GitHub Actions** (`.github/workflows/update.yml`, once a day, no PC needed): re-downloads every source,
    tests links from GitHub's servers and publishes. Those servers are abroad and cannot reach BDIX-only servers, so
    `build.mjs --cloud` keeps a link that fails there if it passed on a Bangladeshi network within the last 7 days.
    Run it by hand from the repo's Actions tab ("Update playlist" -> Run workflow).
+2. **This PC** (`update.ps1`, optional): the full test from a Bangladeshi network.
+   It refreshes the 7-day stamps and removes links that really died.
 3. **Each app checks the links on its own network** (Shibli TV 0.4+). `channels.json` therefore also carries
    "unverified" links (`"unverified": true`, `x: 1` in channels.min.json): their server did not answer from the build
    network, but it may answer inside another ISP. Channels with only unverified links are numbered from 5001 until a build
    confirms them. `playlist.m3u` (for ordinary IPTV players) contains tested links only.
-2. **This PC** (`update.ps1`, optional): the full test from a Bangladeshi network.
-   It refreshes the 7-day stamps and removes links that really died.
 
 ```powershell
 schtasks /Create /TN "BDIX Playlist Update" /SC HOURLY /MO 6 /TR "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:\Business Projects\BDIX IPTV\my-bdix-playlist\update.ps1\""
