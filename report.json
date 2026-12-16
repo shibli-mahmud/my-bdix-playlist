@@ -1,9 +1,9 @@
 {
-  "built": "2026-12-15T15:40:21.422Z",
+  "built": "2026-12-16T09:44:54.192Z",
   "sources": [
     {
       "source": "abusaeeidx/Mrgify-BDIX-IPTV/playlist.m3u",
-      "entries": 326
+      "entries": 325
     },
     {
       "source": "abusaeeidx/T-Sports-Playlist-Auto-Update/combine_playlist.m3u",
@@ -11,23 +11,23 @@
     },
     {
       "source": "ashik4u/mrgify-clean/playlist.m3u",
-      "entries": 309
+      "entries": 308
     },
     {
       "source": "saeidrahmanbd/BDIX-IPTV/IPTV-Playlist.m3u",
-      "entries": 1643
+      "entries": 1645
     },
     {
       "source": "time2shine/Rokon-IPTV/playlist.m3u",
-      "entries": 1458
+      "entries": 1425
     },
     {
       "source": "tunnabri-ops/BDIX-IPTV/bdix/playlist.m3u",
-      "entries": 309
+      "entries": 308
     },
     {
       "source": "tunnabri-ops/bdstreamhub-admin/channels.m3u",
-      "entries": 691
+      "entries": 727
     },
     {
       "source": "tunnabri-ops/iptv-bangladesh/playlist_bangladesh.m3u8",
@@ -43,11 +43,11 @@
     },
     {
       "source": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/SHAHRIYAR-LIVE-TV.m3u",
-      "entries": 415
+      "entries": 411
     },
     {
       "source": "Mrbotrx/BD-OTT-PLAYLIST/output/BD-KB-IT.m3u",
-      "entries": 111
+      "entries": 113
     },
     {
       "source": "Mrbotrx/BD-OTT-PLAYLIST/kb_go_playlist.m3u8",
@@ -55,7 +55,7 @@
     },
     {
       "source": "Mrbotrx/BD-OTT-PLAYLIST/india/India_vip.m3u",
-      "entries": 391
+      "entries": 383
     },
     {
       "source": "Mrbotrx/BDXI_KB/playlists/BDXI.m3u8",
@@ -67,15 +67,15 @@
     },
     {
       "source": "Mrbotrx/BDXI_KB/KBC/KBC_playlist.m3u",
-      "entries": 745
+      "entries": 730
     },
     {
       "source": "Mrbotrx/VIP-m3u-playlist/Vip playlists/vip_kbpro.m3u8",
-      "entries": 218
+      "entries": 215
     },
     {
       "source": "SC-MX02/IPTV-BD/CustomPlaylist/CustomPlaylist_1.m3u",
-      "entries": 612
+      "entries": 449
     },
     {
       "source": "safiqsamir0-hash/IPTV-Playlist2/IPTV-Playlist-clean.m3u",
@@ -83,7 +83,7 @@
     },
     {
       "source": "marufmoinuddin/iptv/tv.m3u",
-      "entries": 1777
+      "entries": 1795
     },
     {
       "source": "marufmoinuddin/iptv/sportzfy.m3u",
@@ -95,7 +95,7 @@
     },
     {
       "source": "alltvbd/bd_iptv/mytv.m3u",
-      "entries": 101
+      "entries": 100
     },
     {
       "source": "justjibon/NAZ-IPTV/playlist.m3u",
@@ -211,7 +211,7 @@
     },
     {
       "source": "myfriendqaz/LiveTVCollector/LiveTV/Bangladesh/LiveTV.m3u",
-      "entries": 204
+      "entries": 203
     },
     {
       "source": "srshehab71/SRB-Tv-Zone/srbtv.m3u",
@@ -579,7 +579,7 @@
     },
     {
       "source": "stablesports711-hue/stable-sports-iptv/STABLE-SPORTS TV.m3u",
-      "entries": 52
+      "entries": 53
     },
     {
       "source": "ahan443/FAST-IPTV/Internal(1).m3u",
@@ -635,27 +635,27 @@
     }
   ],
   "totals": {
-    "entries": 26249,
-    "testedUrls": 12638,
-    "workingUrls": 9228,
-    "channels": 3639,
-    "smoothChannels": 2613
+    "entries": 26077,
+    "testedUrls": 12760,
+    "workingUrls": 9594,
+    "channels": 3606,
+    "smoothChannels": 2587
   },
   "perCategory": {
-    "Bangla": 481,
+    "Bangla": 487,
     "Bangla News": 67,
-    "Sports": 458,
-    "Indian Bangla": 173,
-    "Hindi": 226,
-    "English": 378,
-    "Movies": 177,
-    "News": 492,
-    "Kids": 243,
+    "Sports": 449,
+    "Indian Bangla": 174,
+    "Hindi": 222,
+    "English": 388,
+    "Movies": 181,
+    "News": 486,
+    "Kids": 240,
     "Documentary": 144,
-    "Music": 303,
-    "Religious": 163,
-    "Radio": 156,
-    "Others": 178
+    "Music": 309,
+    "Religious": 155,
+    "Radio": 147,
+    "Others": 157
   },
   "possibleDuplicates": [
     "Bangla: Maasranga TV  <->  MASSRANGA TV",
@@ -707,6 +707,7 @@
     "Bangla: Nagorik TV  <->  NagorikTV",
     "Bangla: Deshi TV  <->  DESHITV",
     "Bangla: Deshi TV  <->  Deshi IPTV",
+    "Bangla: Deshi TV  <->  Desh TV (Server 2 )",
     "Bangla: Deshe Bideshe  <->  ESHE BIDESHE TV",
     "Bangla: KTV Bangla  <->  ETV BANGLA",
     "Bangla: KTV Bangla  <->  JTV Bangla",
@@ -834,6 +835,7 @@
     "Bangla News: Jamuna TV 2  <->  JAMUNA TV C",
     "Bangla News: ATN News Bangla  <->  ATN News Bangla IN",
     "Bangla News: DBC News Bangla  <->  DBC News Bangla IN",
+    "Bangla News: EKATTOR TV C  <->  Ekattor TV (Server 2 )",
     "Bangla News: Jamuna TV Bangla  <->  Jamuna TV Bangla IN",
     "Bangla News: Somoy Bangla  <->  Somoy Bangla IN",
     "Sports: T Sports  <->  A Sports",
@@ -841,6 +843,7 @@
     "Sports: T Sports  <->  M Sports",
     "Sports: T Sports  <->  CT SPORTS - AQ",
     "Sports: T Sports  <->  T Sports B 🇧🇩 Bangladesh",
+    "Sports: T Sports  <->  W Sports",
     "Sports: T Sports  <->  T SPORTS FULL",
     "Sports: T Sports  <->  T SPORTS FUL",
     "Sports: T Sports  <->  T Sports UCS",
@@ -848,8 +851,8 @@
     "Sports: T Sports  <->  M- T Sports",
     "Sports: T Sports  <->  T SPORTS C",
     "Sports: T Sports  <->  Tsports (imo)",
-    "Sports: Gazi TV  <->  GAZI TV C",
-    "Sports: Gazi TV  <->  M- GAZI TV",
+    "Sports: G TV  <->  GAZI TV C",
+    "Sports: G TV  <->  M- GAZI TV",
     "Sports: PTV Sports  <->  CTV SPORTS",
     "Sports: DD Sports  <->  DSPORTS",
     "Sports: ESPN  <->  ESPNU",
@@ -858,6 +861,7 @@
     "Sports: A Sports  <->  A Spor",
     "Sports: A Sports  <->  DSPORTS",
     "Sports: A Sports  <->  M Sports",
+    "Sports: A Sports  <->  W Sports",
     "Sports: beIN SPORTS XTRA  <->  beIN SPORTS",
     "Sports: beIN SPORTS XTRA  <->  Bein Sports Extra",
     "Sports: FOX Sports  <->  Fox Sports News",
@@ -875,6 +879,7 @@
     "Sports: Win Sports  <->  WIN+ SPORT",
     "Sports: Ten Cricket  <->  TEN CRIKET",
     "Sports: DSPORTS  <->  M Sports",
+    "Sports: DSPORTS  <->  W Sports",
     "Sports: SporTV  <->  Sport 1",
     "Sports: SporTV  <->  Sport5",
     "Sports: SporTV  <->  Sport 2",
@@ -891,8 +896,10 @@
     "Sports: Bein Sports Extra 2  <->  beIN Sports Xtra 2",
     "Sports: Eurosport 1  <->  EUROSPORTS.",
     "Sports: Fight TV  <->  FightBox",
+    "Sports: M Sports  <->  W Sports",
     "Sports: M Sports  <->  M- T Sports",
     "Sports: TVRI Sport  <->  TVR Sport",
+    "Sports: TVRI Sport  <->  TVRI Sports",
     "Sports: CAZE TV  <->  CazéTV",
     "Sports: 5Plus  <->  iPlus TV",
     "Sports: Astrahan.Ru Sport  <->  Astrakhan RU Sport",
@@ -906,14 +913,16 @@
     "Sports: T Sports B 🇧🇩 Bangladesh  <->  T SPORTS C",
     "Sports: TVR Sport  <->  TR Sport",
     "Sports: X SPORT  <->  Sport TV",
+    "Sports: ESPN Premium  <->  ESPN PREMIUM CHI",
     "Sports: Eurosport 1 UK  <->  Eurosport",
     "Sports: TNT Sports 1  <->  TNT SPORT 1",
     "Sports: Eurosport  <->  EUROSPORTS.",
+    "Sports: STAR SPORTS SL 2  <->  STAR SPORTS SEL 2",
+    "Sports: STAR SPORTS SL1  <->  STAR SPORTS-SEL1",
     "Sports: T SPORTS FULL  <->  T SPORTS FUL",
     "Sports: Turkmenistan Sport  <->  Türkmenistan Sport",
     "Sports: SKY SPORTS  <->  SKY SPORTS GT",
     "Sports: SKY SPORTS  <->  SKY SPORTS GOLF",
-    "Sports: ESPN PREMIUM CHI  <->  ESPN Premium Chile",
     "Indian Bangla: Zee Bangla  <->  ZEE BANGLA CINE",
     "Indian Bangla: Zee Bangla  <->  Zee Bangla 240P",
     "Indian Bangla: Zee Bangla  <->  Zee Bangla 420P",
@@ -946,6 +955,7 @@
     "Indian Bangla: Ruposhi Bangla  <->  Ruposhi Bangla IN",
     "Indian Bangla: Aakaash Aath  <->  AKASH AATH IN",
     "Indian Bangla: R Plus  <->  R Plus News",
+    "Indian Bangla: Zee Bangla Sonar  <->  Zee Bangla Sonar In.",
     "Indian Bangla: Zee Bangla Sonar  <->  Zee Bangla Sonara",
     "Indian Bangla: Rongeen TV  <->  Rongen TV",
     "Indian Bangla: SONY AHTT  <->  SONY AHTT C",
@@ -967,26 +977,28 @@
     "Hindi: SONY AAT  <->  SONY",
     "Hindi: SONY  <->  Sony KAL",
     "Hindi: SONY  <->  Sony Pal",
+    "Hindi: SONY  <->  Sony TV (SET)",
     "Hindi: SONY  <->  SONY ATTH",
+    "Hindi: SONY  <->  SONY ENT",
     "Hindi: Sony KAL  <->  Sony Pal",
-    "Hindi: Bollywood  <->  Bollywood 4U",
     "Hindi: Disha TV  <->  Odisha TV",
     "Hindi: Colors_Bengali_HD  <->  Colors Bengali",
     "Hindi: HINDI - CHANNEL 9  <->  HINDI - CHANNEL I",
     "English: Wild TV  <->  Wild West TV",
     "English: Malabar Plus  <->  Malabar Channel Live",
-    "English: Thanthi One  <->  Thanthi TV",
     "English: Wayanad Vision  <->  Wayanad Vision Plus",
+    "English: TVM3  <->  TVN 3",
     "English: Metro TV  <->  Retro TV",
     "English: Pursuit Channel  <->  PursuitUP",
     "English: Yemen TV  <->  Yemen Aden TV",
-    "English: BRIDGE  <->  BRIDGE Rock",
     "Movies: & Pictures  <->  & PICTURE",
     "Movies: Star Movies  <->  STAR.MOVIES.SEL.",
     "Movies: Movie Sphere  <->  MovieSphere AU",
     "Movies: Movie Sphere  <->  MovieSphere Gold",
     "Movies: Toffee Movies  <->  Toffe Movies",
     "Movies: Star Gold  <->  STAR.GOLD.SEL.",
+    "Movies: Star Gold  <->  STAR GOLD 2HD",
+    "Movies: The Movie Club  <->  The Movie Club IN",
     "Movies: Sony Movies  <->  Sony Movie",
     "Movies: Star Movies Select  <->  STAR.MOVIES.SEL.",
     "Movies: Star Movies Select  <->  Star Movie Select",
@@ -1022,7 +1034,6 @@
     "News: BBC WORLD  <->  BBC World News",
     "News: CGTN  <->  CGTN Docu",
     "News: CGTN  <->  CGTN NEWS",
-    "News: NDTV Profit  <->  NDTV Profit KBCT",
     "News: 4TV News  <->  ETV News",
     "News: 4TV News  <->  VTV News",
     "News: 4TV News  <->  KTV News",
@@ -1045,14 +1056,11 @@
     "News: T News  <->  A News",
     "News: T News  <->  RT News",
     "News: T News  <->  M News",
+    "News: News 24  <->  E NEWS 24",
     "News: TVN News  <->  TV5 News",
     "News: A News  <->  M News",
-    "News: CBN News  <->  CNN NEWS",
     "News: K News India  <->  News TV India",
-    "News: RT News  <->  RT News (EN)",
-    "News: RT News  <->  RT NEWS USA",
     "News: VTV News  <->  KTV News",
-    "News: CNN NEWS  <->  ANN News",
     "News: KTV News  <->  KTN News",
     "News: Malai Murasu TV KBCT  <->  Malai Murasu TV",
     "News: ANB News  <->  ANN News",
@@ -1060,6 +1068,7 @@
     "News: NEWS TIME  <->  NEWS TIMES",
     "Kids: Duronto TV  <->  DurontoTV",
     "Kids: Duronto TV  <->  DDURONTO",
+    "Kids: Cartoon Network  <->  Cartoon Network UK",
     "Kids: Cartoon Network  <->  Cartoon Network MENA",
     "Kids: Cartoon Network  <->  Cartoon Network Asia",
     "Kids: Cartoon Network  <->  Cartoon Network CEE",
@@ -1075,6 +1084,7 @@
     "Kids: Kartoon Channel!  <->  CARTOON-TV",
     "Kids: Minimax  <->  Minimax CEE",
     "Kids: Gulli  <->  Gulli Girl",
+    "Kids: Botflix Kids  <->  Botflix TV",
     "Kids: CARTOON-TV  <->  Cartoonito",
     "Kids: Duck TV  <->  ducktv",
     "Kids: ducktv plus  <->  ducktv",
@@ -1092,10 +1102,11 @@
     "Music: Music Bangla  <->  Music Bangla IN",
     "Music: Dhoom Music Bangla  <->  Dhoom Music Bangla IN",
     "Music: 9X Jalwa  <->  9XM JALWA",
-    "Music: Boom  <->  Zoom",
+    "Music: Boom TV  <->  Zoom",
     "Music: ETV Music  <->  RTV Music",
+    "Music: Raj Musix Telugu  <->  Raj Music Telugu",
     "Music: ETV Beats  <->  MTV Beats",
-    "Music: MTV INDIA  <->  HMTV (India)",
+    "Music: MTV India  <->  HMTV (India)",
     "Music: Power Turk  <->  PowerTurk Slow",
     "Music: Power Turk  <->  PowerTürk TV",
     "Music: Zingabad  <->  ZING",
@@ -1107,12 +1118,14 @@
     "Music: Music TV  <->  Qmusic",
     "Music: Vevo  <->  Vevo 2K",
     "Music: Vevo  <->  Vevo 90s",
+    "Music: BRIDGE  <->  BRIDGE Rock",
     "Religious: Iqra Bangla  <->  IQRA Bangla TV UK",
     "Religious: Iqra Bangla  <->  Iqraa TV Bangla",
     "Religious: MADANI TV  <->  Madani Channel Urdu",
     "Religious: Islamic TV  <->  Islam TV",
+    "Religious: Islam TV  <->  Islam Channel Urdu",
     "Religious: Medina Live  <->  Madina live",
-    "Religious: Channel Divya  <->  Divyavani TV",
+    "Religious: Divya TV  <->  Divyavani TV",
     "Religious: Iqraa TV  <->  Iqra TV",
     "Religious: Sanskar TV  <->  Sanskar UK",
     "Religious: Sanskar TV  <->  Sanskar USA",
@@ -1127,8 +1140,6 @@
     "Radio: Radio Bangla Rock  <->  Radio Bangla",
     "Radio: Radio Bangladesh  <->  Radio JND",
     "Radio: Radio Bangladesh  <->  Radio ZU",
-    "Radio: Radio Bangladesh  <->  Radio City",
-    "Radio: Radio Bangladesh  <->  Radio Wow",
     "Radio: Radio Quarantine Kolkata  <->  Radio Quarantine Kolkata (RQK)",
     "Radio: Bengali Radio Live  <->  eBengali Radio",
     "Others: PTC Punjabi  <->  PTC Punjabi Gold",
@@ -1137,23 +1148,18 @@
     "Others: GTC Punjabi  <->  GTC Punjabi US",
     "Others: BioscopePlus  <->  Bioscope",
     "Others: GTC Punjabi UK  <->  GTC Punjabi US",
-    "Others: FashionTV  <->  Fashion TV",
-    "Others: FASHION ONE  <->  Fashion TV",
-    "Others: Fashion TV  <->  FashionBox",
-    "Others: Iran International  <->  Iran International(EN)",
     "Others: Anandam Abi TV  <->  Anandam TV",
     "Others: Bioscope  <->  Bioscopeᵇᵈᶦˣ"
   ],
   "droppedLookalikes": [
-    "NTV (1080p) @ cdn4.skygo.mn/live/disk1/NTVHD/DASH-FTA/",
-    "ntv (720p) @ protokolldns.xyz/ntv.l.i.v.e5547892023/i",
+    "NTV HD @ 10.99.99.99:8282/NTV.HD/index.m3u8?sessi",
     "NTV @ 38.250.127.17:9800/play/a0ak/index.m3u8",
     "NTV @ 38.199.5.160:8000/play/a0ak/index.m3u8",
     "NTV HD @ cdn.ntv.ru/ntv0/playlist.m3u8",
     "NTV @ 43.252.18.195:5080/LiveApp/streams/ntvhd",
+    "NTV (1080p) @ cdn4.skygo.mn/live/disk1/NTVHD/DASH-FTA/",
     "NTV HD (1080p) @ bl.rutube.ru/livestream/c37cd74192c6bc3d",
     "IN| NTV HD @ tv.kbhub.online/AS-INDIA-BANGLA/IN-NTV-H",
-    "NTV @ iptv.kitv.live:1935/live/Shari/MTV-P/112",
     "NTV @ hmair-webproxy-playlist.xubilas-era.work",
     "NTV @ 103.175.242.10:8080/ntv/index.m3u8",
     "NTV @ iptvmedia.live:8080/F19591/d7d02309/3647",
@@ -1170,9 +1176,15 @@
     "NTV HD @ playztv-apps.pages.dev/ntv/index.m3u8",
     "NTV @ 103.165.93.31:8095/ntv/tracks-v1a1/mono.",
     "NTV @ yuppmedtaorire.akamaized.net/v1/master/a",
+    "NTV @ fastshare1.com:8080//live/25711345/late8",
     "Ntv @ tvapp-hellotech.easypecker.com/NTVLive1/",
+    "ntv (720p) @ protokolldns.xyz/ntv.l.i.v.e5547892023/i",
+    "NTV @ akash-by-hady.srhady.workers.dev/live/99",
+    "NTV @ akash-go.sm-monirul-islam-rs.workers.dev",
     "NTV @ starshare.live:8080/live/Habib/Habib/424",
     "BTV HD @ tv.btnrwanda.com:3432/live/bpluslive.m3u",
+    "BTV HD @ 10.99.99.99:8282/BTV.HD/index.m3u8?sessi",
+    "BTV HD @ dynamic.iptvstore.workers.dev/akashgoApp",
     "BTV (480p) @ streamfi-alphadgtl1.zettawiseroutes.com:",
     "BTV @ 180.94.28.28:8097//BTV/index.fmp4.m3u8",
     "BTV WORLD @ 163.172.29.246:8081/globalbd/btv/chunks.",
@@ -1183,18 +1195,20 @@
     "BTV World @ edge01.iptv.digijadoo.net/live/btv_world",
     "BTV @ 103.175.242.10:8080/btv/index.m3u8",
     "Btv @ tv.indigotv.me:80/live.ts?channelId=4934",
-    "BTV @ iptvmedia.live:8080/F19591/d7d02309/2788",
     "BTV NATIONAL HD @ 172.19.17.34:8080/play/3byAYyQhPBO9ARa0R",
     "BTV NATIONAL HD @ 172.19.17.34:80/play/3byAYyQhPBO9ARa0Rup",
     "BTV World @ ms.towkai.com/BtvNational/index.m3u8",
     "BTV NATIONAL HD @ 100.64.32.2:8080/play/zjKoo5YnD6hxZM9DgG",
     "BTV HD @ 10.10.10.22:25461/live/fcnisp/fcnisp/105",
+    "BTV World @ nayeem-parvez.pw/cricfyop/master.php?id=",
     "BTV @ jioapi.sports247.eu.org/api/app/live.php",
     "BTV @ 180.94.28.28:8097//BTV/index.fmp4.m3u8?t",
     "BTV (1080p) @ btv.secureswiftcontent.com/han/btv/btv10",
-    "bTV (576p) @ 85.11.189.178:8080/bTV/index.m3u8",
+    "BTV @ akash-by-hady.srhady.workers.dev/live/12",
+    "BTV @ akash-go.sm-monirul-islam-rs.workers.dev",
     "GLOBAL TV (S1) @ 172.21.22.23:8080/7654321/1234567/187",
     "GLOBAL TV (S5) @ redforce.live/player.php?stream=124&name",
+    "Global TV @ drk6xq0vhn.gpcdn.net/hls/global_tv_hd_72",
     "Global TV (1080p) @ cdn4.skygo.mn/live/disk1/GlobalTV/DASH-F",
     "Global TV @ hmair-webproxy-playlist.xubilas-era.work",
     "GLOBAL TV HD @ 103.229.254.25:7001/play/a05o/index.m3u8",
@@ -1205,8 +1219,10 @@
     "GLOBAL TV HD @ 103.161.153.165:8000/play/a031/index.m3u",
     "Global TV (720p) @ stmv4.voxtvhd.com.br/globaltv/globaltv/p",
     "News 24 @ amg13643-amg13643c1-amgplt0016.playout.n",
+    "News24 @ fta.ektv.in/live/95/95_0.m3u8",
     "News24 @ cdn.pishow.tv/ott/live/253/master.m3u8",
     "News 24 (1080p) @ maxotts.maxdigitaltv.com/x-media/C9/mast",
+    "BAN|  NEWS 24 HD @ line.iptvhunt.com/play/live.php?mac=A0%3",
     "News24 (1080p) @ skynewsau-live-premium.akamaized.net/hls",
     "News 24 Ⓢ @ tv.balkanweb.com/news24/livestream/playl",
     "News24 @ 103.132.180.245:8080/3/index.m3u8?@Shami",
@@ -1223,7 +1239,6 @@
     "News 24 (576p) @ tvsen5.aynascope.net/News24/index.m3u8",
     "News 24 (576p) @ mumt01.tangotv.in/O5aw8Zn3NEWS24/index.m",
     "News 24 (576p) @ streams.tangotv.in/NEWS24/ORIGIN/index.m",
-    "News 24 (576p) @ fta.ektv.in/live/95/95_0.m3u8",
     "News 24 @ amg13643-amg13643c1-amgplt0016.playout.n",
     "NEWS24 HD @ 10.10.10.22:25461/live/fcnisp/fcnisp/136",
     "News 24 HD @ 103.161.153.165:8000/play/a02w/index.m3u",
@@ -1232,11 +1247,15 @@
     "NEWS 24 @ edge01.iptv.digijadoo.net/live/news_24_h",
     "NEWS 24 @ dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp",
     "News24 @ tvapp-hellotech.easypecker.com/NEWS24LIV",
-    "118.News 24 HD @ drk6xq0vhn.gpcdn.net/hls/channel_24_720/",
+    "News 24 HD @ akash-by-hady.srhady.workers.dev/live/18",
+    "News 24 @ mumt01.tangotv.in/NEWS24/index.m3u8",
+    "News 24 @ mumt03.tangotv.in/NEWS24/index.m3u8",
     "News24 @ cdn.moviemazic.xyz:8083/News24/tracks-v1",
     "News 24 (720p) [Not 24/7] @ ythls.armelin.one/channel/UCjG2HX7jfwqIj",
     "PK: Green TV Entertainment HD @ 195.26.87.217/live.ts?channelId=393&uid=",
     "24 TV @ kanal24-live.lg.mncdn.com/kanal24_turkme",
+    "Channel 24 @ drk6xq0vhn.gpcdn.net/hls/channel_24_720/",
+    "CHANNEL 24 HD @ 10.99.99.99:8282/CHANNEL.24.HD/index.m3u",
     "Channel 24 @ tvsen6.aynascope.net/channel24/index.m3u",
     "CHANNEL 24 @ 203.18.159.115/CHANNEL24/tracks-v1a1/mon",
     "BAN|  CHANNEL 24 @ line.iptvhunt.com/play/live.php?mac=A0%3",
@@ -1250,7 +1269,6 @@
     "Channel 24 @ hmair-webproxy-playlist.xubilas-era.work",
     "CHANNEL 24 FHD [PK] @ xown.site/token/stream.php?id=1488836&to",
     "Channel 24 @ 103.175.242.10:8080/channel24/index.m3u8",
-    "Channel 24 @ iptvmedia.live:8080/F19591/d7d02309/2838",
     "Channel 24 @ iptvmedia.live:8080/F19591/d7d02309/6934",
     "CHANNEL 24 HD @ 172.19.17.34:8080/play/3byAYyQhPBO9ARa0R",
     "CHANNEL 24 HD @ 172.19.17.34:80/play/3byAYyQhPBO9ARa0Rup",
@@ -1260,47 +1278,48 @@
     "Channel 24 @ nayeem-parvez.pw/cricfyop/master.php?id=",
     "Channel 24 @ 180.94.28.28:8097//CHANNEL-24/index.fmp4",
     "CHANNEL 24 @ edge01.iptv.digijadoo.net/live/channel_2",
+    "Channel 24 @ fastshare1.com:8080//live/25711345/late8",
+    "Channel 24 HD @ akash-by-hady.srhady.workers.dev/live/94",
+    "Channel 24 HD @ akash-go.sm-monirul-islam-rs.workers.dev",
     "CHANNEL 24 HD @ stvlive.net:8080/channel24/tracks-v1a1/m",
     "CHANNEL 24 @ owrcovcrpy.gpcdn.net/bpk-tv/1703/output/",
     "News 24 (India) (720p) @ stream.ottlive.co.in/news24/index.m3u8",
     "Тера @ iptv.prosto.tv:7000/ch101/video.m3u8"
   ],
   "failureReasons": {
-    "HTTP 404": 1896,
-    "host unreachable from here": 1719,
-    "timeout": 1121,
-    "HTTP 403": 574,
-    "ENOTFOUND": 376,
-    "HTTP 401": 131,
-    "HTTP 429": 75,
-    "got a web page, not video": 58,
-    "ECONNREFUSED": 41,
+    "host unreachable from here": 1803,
+    "HTTP 404": 1779,
+    "timeout": 1379,
+    "HTTP 403": 535,
+    "ENOTFOUND": 345,
+    "HTTP 401": 112,
+    "HTTP 429": 78,
+    "got a web page, not video": 55,
     "HTTP 451": 39,
-    "stream sent too little data": 35,
-    "UND_ERR_SOCKET": 20,
-    "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR": 17,
+    "ECONNREFUSED": 36,
+    "stream sent too little data": 33,
+    "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR": 16,
     "HTTP 500": 16,
-    "HTTP 530": 15,
-    "HTTP 511": 15,
-    "CERT_HAS_EXPIRED": 13,
-    "HTTP 503": 10,
+    "HTTP 511": 14,
+    "HTTP 530": 13,
     "ETIMEDOUT": 9,
     "ERR_TLS_CERT_ALTNAME_INVALID": 9,
-    "HTTP 504": 8,
+    "CERT_HAS_EXPIRED": 8,
     "HTTP 402": 8,
     "HTTP 400": 7,
-    "UNABLE_TO_GET_ISSUER_CERT_LOCALLY": 6,
-    "fetch failed": 6,
-    "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE": 5,
-    "no segments": 4,
-    "HTTP 502": 4,
-    "HTTP 452": 4,
-    "HTTP 513": 3,
-    "EAI_AGAIN": 3,
-    "HTTP 512": 3,
+    "HTTP 503": 7,
+    "HTTP 504": 6,
+    "UNABLE_TO_GET_ISSUER_CERT_LOCALLY": 5,
+    "HTTP 502": 5,
+    "fetch failed": 4,
+    "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE": 3,
     "HTTP 410": 3,
+    "segment too small": 2,
     "ECONNRESET": 2,
+    "HTTP 512": 2,
+    "HTTP 513": 2,
     "HTTP 406": 2,
+    "no segments": 1,
     "Request cannot be constructed from a URL that includes credentials: https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8": 1,
     "Request cannot be constructed from a URL that includes credentials: https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/playlist.m3u8": 1,
     "Request cannot be constructed from a URL that includes credentials: https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/gnnnews-181/playlist.m3u8": 1,
@@ -1310,7 +1329,6 @@
     "Request cannot be constructed from a URL that includes credentials: http://Rochdi@starshare.net/live/Suryaaa/SURYAAAA/3753.ts": 1,
     "Cannot read properties of null (reading 'getReader')": 1,
     "HTTP 458": 1,
-    "HTTP 520": 1,
-    "UNABLE_TO_VERIFY_LEAF_SIGNATURE": 1
+    "HTTP 520": 1
   }
 }
