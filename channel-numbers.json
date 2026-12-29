@@ -15,7 +15,7 @@
   "category": "Others"
  },
  "5": {
-  "number": 4455,
+  "number": 4123,
   "name": "Channel 5",
   "category": "Bangla"
  },
@@ -381,7 +381,7 @@
  },
  "varendra": {
   "number": 163,
-  "name": "VARENDRA TV",
+  "name": "Varendra TV",
   "category": "Bangla"
  },
  "ja": {
@@ -646,7 +646,7 @@
  },
  "btvchittagong": {
   "number": 216,
-  "name": "BTV CHITTAGONG",
+  "name": "Btv Chittagong",
   "category": "Bangla"
  },
  "millennium": {
@@ -1696,7 +1696,7 @@
  },
  "sportv": {
   "number": 460,
-  "name": "SPORTV",
+  "name": "SporTV",
   "category": "Sports"
  },
  "tracesport": {
@@ -1811,7 +1811,7 @@
  },
  "tycsports": {
   "number": 483,
-  "name": "TyC Sports",
+  "name": "TYC Sports",
   "category": "Sports"
  },
  "ufc": {
@@ -3466,7 +3466,7 @@
  },
  "colorsbanglacinema": {
   "number": 816,
-  "name": "Color Bangla Cinema",
+  "name": "Colors Bangla Cinema",
   "category": "Indian Bangla"
  },
  "news18bangla": {
@@ -3546,7 +3546,7 @@
  },
  "biswabangla24": {
   "number": 832,
-  "name": "Biswa Bangla 24",
+  "name": "BiswaBangla 24",
   "category": "Indian Bangla"
  },
  "amarbangladigital": {
@@ -4374,11 +4374,6 @@
   "name": "The Q India",
   "category": "Hindi"
  },
- "9xjalwa": {
-  "number": 999,
-  "name": "9X Jalwa",
-  "category": "Hindi"
- },
  "angel": {
   "number": 1000,
   "name": "Angel TV",
@@ -4834,6 +4829,11 @@
   "name": "Life TV (India)",
   "category": "Hindi"
  },
+ "sankara": {
+  "number": 1092,
+  "name": "Sankara TV",
+  "category": "Hindi"
+ },
  "mercyindia": {
   "number": 1093,
   "name": "Mercy TV (India)",
@@ -5154,24 +5154,9 @@
   "name": "Thukra Ke Mera Pyaar S02E20",
   "category": "Hindi"
  },
- "sonybbcearth": {
-  "number": 1157,
-  "name": "Sony BBC Earth",
-  "category": "Hindi"
- },
  "animaxasiaindia": {
   "number": 1158,
   "name": "Animax Asia India",
-  "category": "Hindi"
- },
- "shemarooumang": {
-  "number": 1159,
-  "name": "Shemaroo Umang",
-  "category": "Hindi"
- },
- "gangaur": {
-  "number": 1160,
-  "name": "Gangaur TV",
   "category": "Hindi"
  },
  "namdhari": {
@@ -5199,11 +5184,6 @@
   "name": "Mazhavil Manorama",
   "category": "English"
  },
- "zeecafe": {
-  "number": 1205,
-  "name": "Zee Cafe",
-  "category": "English"
- },
  "deen": {
   "number": 1206,
   "name": "Deen TV",
@@ -5217,6 +5197,11 @@
  "court": {
   "number": 1208,
   "name": "Court TV",
+  "category": "English"
+ },
+ "hummasala": {
+  "number": 1209,
+  "name": "HUM Masala",
   "category": "English"
  },
  "pitaaracomedy": {
@@ -5237,6 +5222,11 @@
  "outdoor": {
   "number": 1213,
   "name": "Outdoor Channel",
+  "category": "English"
+ },
+ "shemarooumang": {
+  "number": 1214,
+  "name": "Shemaroo Umang",
   "category": "English"
  },
  "mksix": {
@@ -5262,6 +5252,11 @@
  "cbs": {
   "number": 1219,
   "name": "CBS TV",
+  "category": "English"
+ },
+ "gangaur": {
+  "number": 1220,
+  "name": "Gangaur TV",
   "category": "English"
  },
  "fx": {
@@ -5684,9 +5679,19 @@
   "name": "Kerala Today TV",
   "category": "English"
  },
+ "lotus": {
+  "number": 1305,
+  "name": "Lotus TV",
+  "category": "English"
+ },
  "onepaschima": {
   "number": 1306,
   "name": "One Paschima",
+  "category": "English"
+ },
+ "prime": {
+  "number": 1307,
+  "name": "Prime TV",
   "category": "English"
  },
  "medmuzik": {
@@ -5812,6 +5817,11 @@
  "survivor": {
   "number": 1332,
   "name": "Survivor",
+  "category": "English"
+ },
+ "thendral": {
+  "number": 1333,
+  "name": "Thendral TV",
   "category": "English"
  },
  "totalharyana": {
@@ -6511,12 +6521,17 @@
  },
  "arydigital": {
   "number": 1473,
-  "name": "Ary Digital",
+  "name": "ARY Digital",
   "category": "English"
  },
  "cinejomjomat": {
   "number": 1474,
   "name": "Cine Jomjomat",
+  "category": "English"
+ },
+ "amg": {
+  "number": 1475,
+  "name": "AMG TV",
   "category": "English"
  },
  "wonder": {
@@ -6661,7 +6676,7 @@
  },
  "sonypix": {
   "number": 1505,
-  "name": "Sony Pix",
+  "name": "Sony PIX",
   "category": "Movies"
  },
  "zeeaction": {
@@ -6806,7 +6821,7 @@
  },
  "romedynow": {
   "number": 1534,
-  "name": "ROMEDY NOW",
+  "name": "Romedy Now",
   "category": "Movies"
  },
  "thalaa": {
@@ -6874,6 +6889,11 @@
   "name": "EPIX TV",
   "category": "Movies"
  },
+ "zeecafe": {
+  "number": 1548,
+  "name": "Zee Cafe",
+  "category": "Movies"
+ },
  "rajdigitalplus": {
   "number": 1549,
   "name": "Raj Digital Plus",
@@ -6902,6 +6922,11 @@
  "greatmovies": {
   "number": 1554,
   "name": "GREAT! Movies",
+  "category": "Movies"
+ },
+ "axn": {
+  "number": 1555,
+  "name": "AXN",
   "category": "Movies"
  },
  "moviedomefamily": {
@@ -7174,6 +7199,11 @@
   "name": "Star Gold 2",
   "category": "Movies"
  },
+ "andprive": {
+  "number": 1610,
+  "name": "&Prive",
+  "category": "Movies"
+ },
  "stargoldsel": {
   "number": 1611,
   "name": "STAR GOLD SEL",
@@ -7247,6 +7277,11 @@
  "mango": {
   "number": 1625,
   "name": "Mango",
+  "category": "Movies"
+ },
+ "greatromance": {
+  "number": 1626,
+  "name": "GREAT! Romance",
   "category": "Movies"
  },
  "247box": {
@@ -7329,6 +7364,11 @@
   "name": "SL1",
   "category": "Movies"
  },
+ "andflix": {
+  "number": 1643,
+  "name": "&Flix",
+  "category": "Movies"
+ },
  "utvaction": {
   "number": 1644,
   "name": "UTV Action",
@@ -7337,6 +7377,11 @@
  "warner": {
   "number": 1645,
   "name": "Warner Channel",
+  "category": "Movies"
+ },
+ "ajyal": {
+  "number": 1646,
+  "name": "Ajyal TV",
   "category": "Movies"
  },
  "wwon": {
@@ -7756,7 +7801,7 @@
  },
  "republicbharat": {
   "number": 1731,
-  "name": "Republic TV Bharat",
+  "name": "Republic Bharat",
   "category": "News"
  },
  "cgtndocumentary": {
@@ -9421,7 +9466,7 @@
  },
  "geonews": {
   "number": 2065,
-  "name": "GEO NEWS",
+  "name": "Geo News",
   "category": "News"
  },
  "anbnews": {
@@ -9636,7 +9681,7 @@
  },
  "nickjr": {
   "number": 2109,
-  "name": "Nickjr",
+  "name": "Nick Jr.",
   "category": "Kids"
  },
  "nicktoons": {
@@ -10431,12 +10476,12 @@
  },
  "hungama": {
   "number": 2268,
-  "name": "HUNGAMA",
+  "name": "Hungama",
   "category": "Kids"
  },
  "sonic": {
   "number": 2269,
-  "name": "SONIC",
+  "name": "Sonic",
   "category": "Kids"
  },
  "disneyjunior": {
@@ -10462,6 +10507,11 @@
  "cartoonnetworkceeukraine": {
   "number": 2274,
   "name": "Cartoon Network CEE Ukraine",
+  "category": "Kids"
+ },
+ "etvbalbharat": {
+  "number": 2275,
+  "name": "ETV Bal Bharat",
   "category": "Kids"
  },
  "hungamasuper": {
@@ -10939,11 +10989,6 @@
   "name": "Kuriakos Kids",
   "category": "Kids"
  },
- "lossimpson": {
-  "number": 2374,
-  "name": "Los Simpson",
-  "category": "Kids"
- },
  "mrbeananimatedfr": {
   "number": 2375,
   "name": "Mr Bean Animated FR",
@@ -11002,6 +11047,11 @@
  "natgeo": {
   "number": 2406,
   "name": "Nat Geo TV",
+  "category": "Documentary"
+ },
+ "sonybbcearth": {
+  "number": 2407,
+  "name": "Sony BBC Earth",
   "category": "Documentary"
  },
  "travel": {
@@ -11374,6 +11424,11 @@
   "name": "Great British Menu",
   "category": "Documentary"
  },
+ "animalplanetindia": {
+  "number": 2482,
+  "name": "Animal Planet (India)",
+  "category": "Documentary"
+ },
  "justicecentral": {
   "number": 2483,
   "name": "Justice Central.TV",
@@ -11427,11 +11482,6 @@
  "superyacht": {
   "number": 2493,
   "name": "Superyacht TV",
-  "category": "Documentary"
- },
- "hummasala": {
-  "number": 2494,
-  "name": "HUM Masala",
   "category": "Documentary"
  },
  "thejamieoliver": {
@@ -11511,7 +11561,7 @@
  },
  "natgeowild": {
   "number": 2510,
-  "name": "NATGEO WILD",
+  "name": "Nat Geo Wild",
   "category": "Documentary"
  },
  "americanheroes": {
@@ -11724,9 +11774,9 @@
   "name": "Animal Planet Europe",
   "category": "Documentary"
  },
- "destinationamerica": {
-  "number": 2553,
-  "name": "Destination America",
+ "investigationdiscoveryindia": {
+  "number": 2554,
+  "name": "Investigation Discovery (India)",
   "category": "Documentary"
  },
  "britboxmysteries": {
@@ -11839,6 +11889,16 @@
   "name": "Fun Roads TV",
   "category": "Documentary"
  },
+ "theexplorers": {
+  "number": 2577,
+  "name": "The Explorers",
+  "category": "Documentary"
+ },
+ "discoveryturboindia": {
+  "number": 2578,
+  "name": "Discovery Turbo (India)",
+  "category": "Documentary"
+ },
  "gaanbangla": {
   "number": 2601,
   "name": "Gaan Bangla",
@@ -11877,6 +11937,11 @@
  "9xtashan": {
   "number": 2608,
   "name": "9X Tashan",
+  "category": "Music"
+ },
+ "9xjalwa": {
+  "number": 2609,
+  "name": "9X Jalwa",
   "category": "Music"
  },
  "musicindia": {
@@ -12067,11 +12132,6 @@
  "4music": {
   "number": 2647,
   "name": "4 Music",
-  "category": "Music"
- },
- "vivarussia": {
-  "number": 2648,
-  "name": "VIVA Russia",
   "category": "Music"
  },
  "7xmusic": {
@@ -12364,6 +12424,11 @@
   "name": "Blues TV",
   "category": "Music"
  },
+ "company": {
+  "number": 2707,
+  "name": "Company TV",
+  "category": "Music"
+ },
  "xitehits": {
   "number": 2708,
   "name": "XITE Hits",
@@ -12402,11 +12467,6 @@
  "hmtvindia": {
   "number": 2715,
   "name": "HMTV (India)",
-  "category": "Music"
- },
- "ishtar": {
-  "number": 2716,
-  "name": "Ishtar TV",
   "category": "Music"
  },
  "kordia": {
@@ -13149,6 +13209,11 @@
   "name": "Totalmusic Dance",
   "category": "Music"
  },
+ "kiss": {
+  "number": 2866,
+  "name": "Kiss TV",
+  "category": "Music"
+ },
  "videotour": {
   "number": 2867,
   "name": "Video Tour Channel",
@@ -13339,14 +13404,9 @@
   "name": "Shubhsandesh TV",
   "category": "Religious"
  },
- "rasoulallah": {
-  "number": 2906,
-  "name": "Rasoulallah TV",
-  "category": "Religious"
- },
  "islambangla": {
   "number": 2907,
-  "name": "Islam Channel Bangla",
+  "name": "Islam Bangla",
   "category": "Religious"
  },
  "islamic": {
@@ -13471,7 +13531,7 @@
  },
  "saudisunnah": {
   "number": 2932,
-  "name": "Saudi Sunnah TV",
+  "name": "Saudi Sunnah",
   "category": "Religious"
  },
  "takbeeruk": {
@@ -13679,6 +13739,11 @@
   "name": "Iqra TV",
   "category": "Religious"
  },
+ "alquranbangla": {
+  "number": 2974,
+  "name": "Al-Quran Bangla",
+  "category": "Religious"
+ },
  "mmtvmaldives": {
   "number": 2975,
   "name": "MMTV Maldives",
@@ -13844,6 +13909,11 @@
   "name": "Islam Channel Urdu",
   "category": "Religious"
  },
+ "izzah": {
+  "number": 3008,
+  "name": "Izzah TV",
+  "category": "Religious"
+ },
  "sanskaruk": {
   "number": 3009,
   "name": "Sanskar UK",
@@ -13872,11 +13942,6 @@
  "zbbhakti": {
   "number": 3014,
   "name": "ZB Bhakti",
-  "category": "Religious"
- },
- "zainabia": {
-  "number": 3015,
-  "name": "Zainabia Channel",
   "category": "Religious"
  },
  "dawateislamiaudiobookbangla": {
@@ -14259,6 +14324,11 @@
   "name": "Страна FM",
   "category": "Radio"
  },
+ "betar": {
+  "number": 3129,
+  "name": "Bangladesh Betar",
+  "category": "Radio"
+ },
  "fnffmbangla": {
   "number": 3130,
   "name": "FnF.FM Bangla",
@@ -14371,7 +14441,7 @@
  },
  "radio": {
   "number": 3152,
-  "name": "radio bangladesh",
+  "name": "Radio Bangladesh",
   "category": "Radio"
  },
  "radiobhumi9280fm": {
@@ -14667,6 +14737,11 @@
  "bioscopeplus": {
   "number": 3212,
   "name": "BioscopePlus",
+  "category": "Others"
+ },
+ "zainabia": {
+  "number": 3213,
+  "name": "Zainabia Channel",
   "category": "Others"
  },
  "punjabi": {
@@ -15494,6 +15569,11 @@
   "name": "XITE Summer",
   "category": "Others"
  },
+ "vivarussia": {
+  "number": 3386,
+  "name": "VIVA Russia",
+  "category": "Others"
+ },
  "eliminatoriasconcacaf": {
   "number": 3387,
   "name": "Eliminatorias CONCACAF",
@@ -15904,21 +15984,6 @@
   "name": "Motorvision",
   "category": "Others"
  },
- "axn": {
-  "number": 3469,
-  "name": "AXN",
-  "category": "Others"
- },
- "andprive": {
-  "number": 3470,
-  "name": "AND PRIVE",
-  "category": "Others"
- },
- "izzah": {
-  "number": 3471,
-  "name": "Izzah TV",
-  "category": "Others"
- },
  "vevoretro": {
   "number": 3472,
   "name": "Vevo Retro",
@@ -15934,16 +15999,6 @@
   "name": "Channels",
   "category": "Others"
  },
- "kiss": {
-  "number": 3475,
-  "name": "Kiss TV",
-  "category": "Others"
- },
- "magic": {
-  "number": 3476,
-  "name": "Magic TV",
-  "category": "Others"
- },
  "shalomglobal": {
   "number": 3477,
   "name": "Shalom Global",
@@ -15954,9 +16009,144 @@
   "name": "Untold Stories of the E R",
   "category": "Others"
  },
+ "featuredtvs": {
+  "number": 3479,
+  "name": "Featured Live Tvs",
+  "category": "Others"
+ },
+ "srktvbangla": {
+  "number": 4001,
+  "name": "SRKTV Bangla",
+  "category": "Bangla"
+ },
+ "itvbangla": {
+  "number": 4002,
+  "name": "ITV BANGLA",
+  "category": "Bangla"
+ },
+ "mov": {
+  "number": 4003,
+  "name": "MOV",
+  "category": "Bangla"
+ },
+ "the": {
+  "number": 4004,
+  "name": "The Channel Tv",
+  "category": "Bangla"
+ },
+ "toffeedramas": {
+  "number": 4005,
+  "name": "Toffee Dramas",
+  "category": "Bangla"
+ },
+ "ekattorbangla": {
+  "number": 4006,
+  "name": "71 Bangla TV",
+  "category": "Bangla"
+ },
+ "television": {
+  "number": 4007,
+  "name": "BANGLADESH TELEVISION",
+  "category": "Bangla"
+ },
+ "jtbsclassic": {
+  "number": 4008,
+  "name": "JTBS Classic",
+  "category": "Bangla"
+ },
+ "jtvclassic": {
+  "number": 4009,
+  "name": "JTV Classic",
+  "category": "Bangla"
+ },
+ "khusboobangla": {
+  "number": 4010,
+  "name": "Khusboo Bangla",
+  "category": "Bangla"
+ },
+ "rang": {
+  "number": 4011,
+  "name": "Rang",
+  "category": "Bangla"
+ },
+ "ab": {
+  "number": 4012,
+  "name": "AB Tv",
+  "category": "Bangla"
+ },
+ "banglavison": {
+  "number": 4013,
+  "name": "BANGLAVISON",
+  "category": "Bangla"
+ },
+ "boisakhi": {
+  "number": 4014,
+  "name": "Boisakhi Tv",
+  "category": "Bangla"
+ },
+ "jagorani": {
+  "number": 4015,
+  "name": "Jagorani Tv",
+  "category": "Bangla"
+ },
+ "jatv": {
+  "number": 4016,
+  "name": "JaTV",
+  "category": "Bangla"
+ },
  "sami": {
   "number": 4017,
   "name": "Sami TV",
+  "category": "Bangla"
+ },
+ "joyjatra": {
+  "number": 4018,
+  "name": "Joy Jatra",
+  "category": "Bangla"
+ },
+ "onkarbangla": {
+  "number": 4019,
+  "name": "Onkar Bangla",
+  "category": "Bangla"
+ },
+ "time": {
+  "number": 4020,
+  "name": "Time TV",
+  "category": "Bangla"
+ },
+ "usa": {
+  "number": 4021,
+  "name": "USA TV",
+  "category": "Bangla"
+ },
+ "asiannf": {
+  "number": 4022,
+  "name": "Asian TV NF",
+  "category": "Bangla"
+ },
+ "banglauk": {
+  "number": 4023,
+  "name": "BANGLA -UK",
+  "category": "Bangla"
+ },
+ "banglawaz": {
+  "number": 4024,
+  "name": "Bangla Waz",
+  "category": "Bangla"
+ },
+ "duranta": {
+  "number": 4025,
+  "name": "DURANTA TV",
+  "category": "Bangla"
+ },
+ "epl4": {
+  "number": 4026,
+  "name": "EPL Channel 4",
+  "category": "Bangla"
+ },
+ "epl5": {
+  "number": 4027,
+  "name": "EPL Channel 5",
   "category": "Bangla"
  },
  "biggbossbangla": {
@@ -15964,9 +16154,119 @@
   "name": "BIGG BOSS BANGLA",
   "category": "Bangla"
  },
+ "icctestchampionshiphighlights": {
+  "number": 4029,
+  "name": "ICC Test Championship Highlights",
+  "category": "Bangla"
+ },
+ "janmavumi": {
+  "number": 4030,
+  "name": "Janmavumi Tv",
+  "category": "Bangla"
+ },
+ "lovegoldbangla": {
+  "number": 4031,
+  "name": "Love Gold Bangla",
+  "category": "Bangla"
+ },
+ "machranga": {
+  "number": 4032,
+  "name": "Machranga Tv",
+  "category": "Bangla"
+ },
+ "maxbangla": {
+  "number": 4033,
+  "name": "Max Bangla Tv",
+  "category": "Bangla"
+ },
+ "millenium": {
+  "number": 4034,
+  "name": "Millenium TV",
+  "category": "Bangla"
+ },
+ "roal": {
+  "number": 4035,
+  "name": "Roal TV",
+  "category": "Bangla"
+ },
  "alponaiptv": {
   "number": 4036,
   "name": "Alpona IPTV",
+  "category": "Bangla"
+ },
+ "toffedrama": {
+  "number": 4037,
+  "name": "Toffe Drama",
+  "category": "Bangla"
+ },
+ "visionglobal": {
+  "number": 4038,
+  "name": "Vision Global TV",
+  "category": "Bangla"
+ },
+ "agamirbangla": {
+  "number": 4039,
+  "name": "Agamir Bangla",
+  "category": "Bangla"
+ },
+ "anandajagobd": {
+  "number": 4040,
+  "name": "Ananda TV Jagobd",
+  "category": "Bangla"
+ },
+ "asiah": {
+  "number": 4041,
+  "name": "ASIAH TV",
+  "category": "Bangla"
+ },
+ "aynanf": {
+  "number": 4042,
+  "name": "Ayna TV NF",
+  "category": "Bangla"
+ },
+ "banglaananda": {
+  "number": 4043,
+  "name": "BANGLA ▎ANANDA TV",
+  "category": "Bangla"
+ },
+ "banglaatnbangla": {
+  "number": 4044,
+  "name": "BANGLA ▎ATN BANGLA",
+  "category": "Bangla"
+ },
+ "banglantv": {
+  "number": 4045,
+  "name": "BANGLA ▎NTV",
+  "category": "Bangla"
+ },
+ "banglaetv": {
+  "number": 4046,
+  "name": "BANGLA ETV",
+  "category": "Bangla"
+ },
+ "banglahits": {
+  "number": 4047,
+  "name": "BANGLA HITS",
+  "category": "Bangla"
+ },
+ "banglatime": {
+  "number": 4048,
+  "name": "Bangla Time",
+  "category": "Bangla"
+ },
+ "banglanf": {
+  "number": 4049,
+  "name": "Bangla Tv NF",
+  "category": "Bangla"
+ },
+ "boishakhiplusjagobd": {
+  "number": 4050,
+  "name": "Boishakhi Plus(Jagobd)",
+  "category": "Bangla"
+ },
+ "boishakhib": {
+  "number": 4051,
+  "name": "Boishakhi TV B",
   "category": "Bangla"
  },
  "digisport11080i": {
@@ -15974,9 +16274,54 @@
   "name": "Digi Sport 1 (1080i)",
   "category": "Sports"
  },
+ "btvbangla": {
+  "number": 4053,
+  "name": "BTV Bangla",
+  "category": "Bangla"
+ },
  "geosuper": {
   "number": 4054,
   "name": "Geo Super",
+  "category": "Bangla"
+ },
+ "btvbanglain": {
+  "number": 4055,
+  "name": "BTV Bangla IN",
+  "category": "Bangla"
+ },
+ "btvnf": {
+  "number": 4056,
+  "name": "BTV NF",
+  "category": "Bangla"
+ },
+ "sbangla": {
+  "number": 4057,
+  "name": "Channel S Bangla",
+  "category": "Bangla"
+ },
+ "cumilla24": {
+  "number": 4058,
+  "name": "Cumilla 24",
+  "category": "Bangla"
+ },
+ "deshibideshi": {
+  "number": 4059,
+  "name": "DESHI BiDESHI",
+  "category": "Bangla"
+ },
+ "eakhon": {
+  "number": 4060,
+  "name": "Eakhon Tv",
+  "category": "Bangla"
+ },
+ "indianbanglamovieshit": {
+  "number": 4061,
+  "name": "Indian Bangla Movies hit",
+  "category": "Bangla"
+ },
+ "myb": {
+  "number": 4062,
+  "name": "My Tv B",
   "category": "Bangla"
  },
  "asianbangla": {
@@ -15984,9 +16329,404 @@
   "name": "Asian TV Bangla",
   "category": "Bangla"
  },
- "srktvbangla": {
-  "number": 4064,
-  "name": "SRKTV Bangla",
+ "ntvbanglaeu": {
+  "number": 4065,
+  "name": "NTV BANGLA EU",
+  "category": "Bangla"
+ },
+ "rtvb": {
+  "number": 4066,
+  "name": "RTV Live B",
+  "category": "Bangla"
+ },
+ "tataskybangla": {
+  "number": 4067,
+  "name": "TATA SKY BANGLA",
+  "category": "Bangla"
+ },
+ "tzgospel": {
+  "number": 4068,
+  "name": "Tzgospel Bangladesh",
+  "category": "Bangla"
+ },
+ "banglaasia": {
+  "number": 4069,
+  "name": "##### BANGLA - ASIA #####",
+  "category": "Bangla"
+ },
+ "https://tv.kbhub.online/AS-BANGLADESH/BANGLADESH.ts": {
+  "number": 4070,
+  "name": "✦●✦ BANGLADESH ✦●✦",
+  "category": "Bangla"
+ },
+ "inbangla": {
+  "number": 4071,
+  "name": "✦●✦ IN BANGLA ✦●✦",
+  "category": "Bangla"
+ },
+ "atnbanglabdix2": {
+  "number": 4072,
+  "name": "ATN Bangla (BDIX2)",
+  "category": "Bangla"
+ },
+ "atnbanglain": {
+  "number": 4073,
+  "name": "ATN Bangla IN",
+  "category": "Bangla"
+ },
+ "atnnational": {
+  "number": 4074,
+  "name": "ATN National",
+  "category": "Bangla"
+ },
+ "atnukbangla": {
+  "number": 4075,
+  "name": "ATN UK Bangla",
+  "category": "Bangla"
+ },
+ "atnukbanglain": {
+  "number": 4076,
+  "name": "ATN UK Bangla IN",
+  "category": "Bangla"
+ },
+ "b": {
+  "number": 4077,
+  "name": "B TV",
+  "category": "Bangla"
+ },
+ "bangla24ghanta": {
+  "number": 4078,
+  "name": "BANGLA - 24 GHANTA TV",
+  "category": "Bangla"
+ },
+ "banglaatn": {
+  "number": 4079,
+  "name": "BANGLA - ATN",
+  "category": "Bangla"
+ },
+ "banglaatnbanglausa": {
+  "number": 4080,
+  "name": "BANGLA - ATN BANGLA USA",
+  "category": "Bangla"
+ },
+ "banglacolors": {
+  "number": 4081,
+  "name": "BANGLA - COLORS",
+  "category": "Bangla"
+ },
+ "banglaetvbangla": {
+  "number": 4082,
+  "name": "BANGLA - ETV BANGLA",
+  "category": "Bangla"
+ },
+ "banglaibtvusa": {
+  "number": 4083,
+  "name": "BANGLA - IBTV USA",
+  "category": "Bangla"
+ },
+ "banglaitv": {
+  "number": 4084,
+  "name": "BANGLA - iTV",
+  "category": "Bangla"
+ },
+ "banglaitvuk": {
+  "number": 4085,
+  "name": "BANGLA - iTV UK",
+  "category": "Bangla"
+ },
+ "banglastarjhalsamovies": {
+  "number": 4086,
+  "name": "BANGLA - STAR JHALSA MOVIES",
+  "category": "Bangla"
+ },
+ "banglatimetelevision": {
+  "number": 4087,
+  "name": "BANGLA - TIME TELEVISION",
+  "category": "Bangla"
+ },
+ "banglaukone": {
+  "number": 4088,
+  "name": "BANGLA - UK - TV ONE",
+  "category": "Bangla"
+ },
+ "banglaasian": {
+  "number": 4089,
+  "name": "BANGLA ▎ASIAN TV",
+  "category": "Bangla"
+ },
+ "banglabanglavision": {
+  "number": 4090,
+  "name": "BANGLA ▎BANGLA VISION",
+  "category": "Bangla"
+ },
+ "banglabijoy": {
+  "number": 4091,
+  "name": "BANGLA ▎BIJOY TV",
+  "category": "Bangla"
+ },
+ "banglai": {
+  "number": 4092,
+  "name": "BANGLA ▎CHANNEL I",
+  "category": "Bangla"
+ },
+ "bangladesh": {
+  "number": 4093,
+  "name": "BANGLA ▎DESH TV",
+  "category": "Bangla"
+ },
+ "banglaekushey": {
+  "number": 4094,
+  "name": "BANGLA ▎EKUSHEY",
+  "category": "Bangla"
+ },
+ "banglamohona": {
+  "number": 4095,
+  "name": "BANGLA ▎MOHONA TV",
+  "category": "Bangla"
+ },
+ "banglasatv": {
+  "number": 4096,
+  "name": "BANGLA ▎SATV",
+  "category": "Bangla"
+ },
+ "banglarediohouse": {
+  "number": 4097,
+  "name": "Bangla Redio House",
+  "category": "Bangla"
+ },
+ "banglavisionbdix2": {
+  "number": 4098,
+  "name": "Bangla Vision (BDIX2)",
+  "category": "Bangla"
+ },
+ "banglavisionbangla": {
+  "number": 4099,
+  "name": "Bangla Vision Bangla",
+  "category": "Bangla"
+ },
+ "banglavisionbanglain": {
+  "number": 4100,
+  "name": "Bangla Vision Bangla IN",
+  "category": "Bangla"
+ },
+ "http://202.79.18.49:8000/": {
+  "number": 4101,
+  "name": "Bangladesh",
+  "category": "Bangla"
+ },
+ "betar693am": {
+  "number": 4102,
+  "name": "Bangladesh Betar 693 AM",
+  "category": "Bangla"
+ },
+ "betaramdhaka": {
+  "number": 4103,
+  "name": "Bangladesh Betar AM – Dhaka – BD",
+  "category": "Bangla"
+ },
+ "betarexternalservicedhaka": {
+  "number": 4104,
+  "name": "Bangladesh Betar External Service – Dhaka – BD",
+  "category": "Bangla"
+ },
+ "banglav": {
+  "number": 4105,
+  "name": "BanglaV",
+  "category": "Bangla"
+ },
+ "beatzofbangla": {
+  "number": 4106,
+  "name": "Beatz of Bangla",
+  "category": "Bangla"
+ },
+ "betarbangla": {
+  "number": 4107,
+  "name": "Betar Bangla",
+  "category": "Bangla"
+ },
+ "betarbangla1503": {
+  "number": 4108,
+  "name": "Betar Bangla 1503",
+  "category": "Bangla"
+ },
+ "bijoybangla": {
+  "number": 4109,
+  "name": "Bijoy Bangla",
+  "category": "Bangla"
+ },
+ "bijoybdix7": {
+  "number": 4110,
+  "name": "Bijoy TV (BDIX7)",
+  "category": "Bangla"
+ },
+ "boishakhibangla": {
+  "number": 4111,
+  "name": "Boishakhi Bangla",
+  "category": "Bangla"
+ },
+ "boishakhibanglain": {
+  "number": 4112,
+  "name": "Boishakhi Bangla IN",
+  "category": "Bangla"
+ },
+ "boishakhibdix0": {
+  "number": 4113,
+  "name": "Boishakhi TV (BDIX0)",
+  "category": "Bangla"
+ },
+ "boishakhibdix12": {
+  "number": 4114,
+  "name": "Boishakhi TV (BDIX12)",
+  "category": "Bangla"
+ },
+ "boishakhibdix2": {
+  "number": 4115,
+  "name": "Boishakhi TV (BDIX2)",
+  "category": "Bangla"
+ },
+ "boishaki": {
+  "number": 4116,
+  "name": "BOISHAKI",
+  "category": "Bangla"
+ },
+ "btvbdix8": {
+  "number": 4117,
+  "name": "BTV (BDIX8)",
+  "category": "Bangla"
+ },
+ "btvchattagrambdix6": {
+  "number": 4118,
+  "name": "BTV Chattagram (BDIX6)",
+  "category": "Bangla"
+ },
+ "24bdix2": {
+  "number": 4119,
+  "name": "Channel 24 (BDIX2)",
+  "category": "Bangla"
+ },
+ "24bdix7": {
+  "number": 4120,
+  "name": "Channel 24 (BDIX7)",
+  "category": "Bangla"
+ },
+ "24bangla": {
+  "number": 4121,
+  "name": "Channel 24 Bangla",
+  "category": "Bangla"
+ },
+ "24banglain": {
+  "number": 4122,
+  "name": "Channel 24 Bangla IN",
+  "category": "Bangla"
+ },
+ "9bdix2": {
+  "number": 4124,
+  "name": "Channel 9 (BDIX2)",
+  "category": "Bangla"
+ },
+ "9bdix8": {
+  "number": 4125,
+  "name": "Channel 9 (BDIX8)",
+  "category": "Bangla"
+ },
+ "9bangla": {
+  "number": 4126,
+  "name": "Channel 9 Bangla",
+  "category": "Bangla"
+ },
+ "9banglain": {
+  "number": 4127,
+  "name": "Channel 9 Bangla IN",
+  "category": "Bangla"
+ },
+ "99bangla": {
+  "number": 4128,
+  "name": "Channel 99 Bangla",
+  "category": "Bangla"
+ },
+ "9hd": {
+  "number": 4129,
+  "name": "CHANNEL 9HD",
+  "category": "Bangla"
+ },
+ "ibdix0": {
+  "number": 4130,
+  "name": "Channel I (BDIX0)",
+  "category": "Bangla"
+ },
+ "ibdix7": {
+  "number": 4131,
+  "name": "Channel I (BDIX7)",
+  "category": "Bangla"
+ },
+ "ibangla": {
+  "number": 4132,
+  "name": "Channel I Bangla",
+  "category": "Bangla"
+ },
+ "ibanglain": {
+  "number": 4133,
+  "name": "Channel I Bangla IN",
+  "category": "Bangla"
+ },
+ "ieubangla": {
+  "number": 4134,
+  "name": "Channel I EU Bangla",
+  "category": "Bangla"
+ },
+ "ieubanglain": {
+  "number": 4135,
+  "name": "Channel I EU Bangla IN",
+  "category": "Bangla"
+ },
+ "iusa": {
+  "number": 4136,
+  "name": "Channel I USA",
+  "category": "Bangla"
+ },
+ "iyhd": {
+  "number": 4137,
+  "name": "CHANNEL I YHD",
+  "category": "Bangla"
+ },
+ "sbanglain": {
+  "number": 4138,
+  "name": "Channel S Bangla IN",
+  "category": "Bangla"
+ },
+ "colorsbanglain": {
+  "number": 4139,
+  "name": "Colors+ Bangla IN",
+  "category": "Bangla"
+ },
+ "colosal": {
+  "number": 4140,
+  "name": "Colosal TV",
+  "category": "Bangla"
+ },
+ "coloursbanglacinena": {
+  "number": 4141,
+  "name": "Colours Bangla Cinena",
+  "category": "Bangla"
+ },
+ "deenuk": {
+  "number": 4142,
+  "name": "DEEN TV UK",
+  "category": "Bangla"
+ },
+ "deeptobangla": {
+  "number": 4143,
+  "name": "Deepto Bangla",
+  "category": "Bangla"
+ },
+ "deeptobanglain": {
+  "number": 4144,
+  "name": "Deepto Bangla IN",
+  "category": "Bangla"
+ },
+ "deeptobdix0": {
+  "number": 4145,
+  "name": "Deepto TV (BDIX0)",
   "category": "Bangla"
  },
  "hindikhusboobangla": {
@@ -15994,14 +16734,419 @@
   "name": "HINDI - KHUSBOO BANGLA",
   "category": "Bangla"
  },
- "itvbangla": {
-  "number": 4164,
-  "name": "ITV BANGLA",
+ "deeptobdix1": {
+  "number": 4147,
+  "name": "Deepto TV (BDIX1)",
   "category": "Bangla"
  },
- "the": {
-  "number": 4192,
-  "name": "The Channel Tv",
+ "deeptobdix2": {
+  "number": 4148,
+  "name": "Deepto TV (BDIX2)",
+  "category": "Bangla"
+ },
+ "deeptobdix7": {
+  "number": 4149,
+  "name": "Deepto TV (BDIX7)",
+  "category": "Bangla"
+ },
+ "dependentbangla": {
+  "number": 4150,
+  "name": "dependent Bangla",
+  "category": "Bangla"
+ },
+ "deshebideshebangla": {
+  "number": 4151,
+  "name": "Deshe Bideshe TV Bangla",
+  "category": "Bangla"
+ },
+ "deshebideshebanglain": {
+  "number": 4152,
+  "name": "Deshe Bideshe TV Bangla IN",
+  "category": "Bangla"
+ },
+ "deshiiptv": {
+  "number": 4153,
+  "name": "Deshi IPTV",
+  "category": "Bangla"
+ },
+ "deshtvbangla": {
+  "number": 4154,
+  "name": "DeshTV Bangla",
+  "category": "Bangla"
+ },
+ "deshtvbanglain": {
+  "number": 4155,
+  "name": "DeshTV Bangla IN",
+  "category": "Bangla"
+ },
+ "durjoybanglacom": {
+  "number": 4156,
+  "name": "durjoybangla.com",
+  "category": "Bangla"
+ },
+ "e": {
+  "number": 4157,
+  "name": "E TV",
+  "category": "Bangla"
+ },
+ "eakttor": {
+  "number": 4158,
+  "name": "Eakttor TV",
+  "category": "Bangla"
+ },
+ "ekhuse": {
+  "number": 4159,
+  "name": "Ekhuse TV",
+  "category": "Bangla"
+ },
+ "ekusheytelevision": {
+  "number": 4160,
+  "name": "Ekushey Television",
+  "category": "Bangla"
+ },
+ "entertainbangla": {
+  "number": 4161,
+  "name": "Entertain Bangla",
+  "category": "Bangla"
+ },
+ "eshebideshe": {
+  "number": 4162,
+  "name": "ESHE BIDESHE TV",
+  "category": "Bangla"
+ },
+ "etvbanglain": {
+  "number": 4163,
+  "name": "ETV Bangla IN",
+  "category": "Bangla"
+ },
+ "gbangla": {
+  "number": 4165,
+  "name": "Gbangla Tv",
+  "category": "Bangla"
+ },
+ "globalperu": {
+  "number": 4166,
+  "name": "Global TV (Peru)",
+  "category": "Bangla"
+ },
+ "globalbc": {
+  "number": 4167,
+  "name": "Global TV BC",
+  "category": "Bangla"
+ },
+ "globalcalgary": {
+  "number": 4168,
+  "name": "Global TV Calgary",
+  "category": "Bangla"
+ },
+ "globaledmonton": {
+  "number": 4169,
+  "name": "Global TV Edmonton",
+  "category": "Bangla"
+ },
+ "globalhalifax": {
+  "number": 4170,
+  "name": "Global TV Halifax",
+  "category": "Bangla"
+ },
+ "globalkingston": {
+  "number": 4171,
+  "name": "Global TV Kingston",
+  "category": "Bangla"
+ },
+ "globalmontreal": {
+  "number": 4172,
+  "name": "Global TV Montreal",
+  "category": "Bangla"
+ },
+ "globalokanagan": {
+  "number": 4173,
+  "name": "Global TV Okanagan",
+  "category": "Bangla"
+ },
+ "globalpeterborough": {
+  "number": 4174,
+  "name": "Global TV Peterborough",
+  "category": "Bangla"
+ },
+ "globalsaskatoon": {
+  "number": 4175,
+  "name": "Global TV Saskatoon",
+  "category": "Bangla"
+ },
+ "globaltoronto": {
+  "number": 4176,
+  "name": "Global TV Toronto",
+  "category": "Bangla"
+ },
+ "grambangla": {
+  "number": 4177,
+  "name": "Gram Bangla",
+  "category": "Bangla"
+ },
+ "grtv": {
+  "number": 4178,
+  "name": "GRTV",
+  "category": "Bangla"
+ },
+ "hindibangla": {
+  "number": 4179,
+  "name": "HINDI - BANGLA TV",
+  "category": "Bangla"
+ },
+ "hindiitvmoviebangla": {
+  "number": 4180,
+  "name": "HINDI - ITV MOVIE BANGLA",
+  "category": "Bangla"
+ },
+ "hotnowbangla": {
+  "number": 4181,
+  "name": "Hot Now Bangla",
+  "category": "Bangla"
+ },
+ "inbprimebangla": {
+  "number": 4182,
+  "name": "IN – Bprimebangla",
+  "category": "Bangla"
+ },
+ "inclngcbangla": {
+  "number": 4183,
+  "name": "INCL_NGC BANGLA",
+  "category": "Bangla"
+ },
+ "indepent": {
+  "number": 4184,
+  "name": "Indepent TV",
+  "category": "Bangla"
+ },
+ "itvbanglain": {
+  "number": 4185,
+  "name": "iTV Bangla IN",
+  "category": "Bangla"
+ },
+ "itvmoviebangla": {
+  "number": 4186,
+  "name": "ITV MOVIE BANGLA",
+  "category": "Bangla"
+ },
+ "jagoalponaiptv": {
+  "number": 4187,
+  "name": "JAGO_Alpona IPTV",
+  "category": "Bangla"
+ },
+ "jagoananda": {
+  "number": 4188,
+  "name": "JAGO_ANANDA TV",
+  "category": "Bangla"
+ },
+ "jagoasian": {
+  "number": 4189,
+  "name": "JAGO_ASIAN TV",
+  "category": "Bangla"
+ },
+ "jagoatnbangla": {
+  "number": 4190,
+  "name": "JAGO_ATN BANGLA",
+  "category": "Bangla"
+ },
+ "jagobangla21iptv": {
+  "number": 4191,
+  "name": "JAGO_Bangla 21 IPTV",
+  "category": "Bangla"
+ },
+ "jagobangla": {
+  "number": 4193,
+  "name": "JAGO_BANGLA TV",
+  "category": "Bangla"
+ },
+ "jagobanglavision": {
+  "number": 4194,
+  "name": "JAGO_BANGLA VISION",
+  "category": "Bangla"
+ },
+ "jagobijoy": {
+  "number": 4195,
+  "name": "JAGO_BIJOY TV",
+  "category": "Bangla"
+ },
+ "jagobinodonbanglaiptv": {
+  "number": 4196,
+  "name": "JAGO_Binodon Bangla IPTV",
+  "category": "Bangla"
+ },
+ "jagoboishakhi": {
+  "number": 4197,
+  "name": "JAGO_BOISHAKHI TV",
+  "category": "Bangla"
+ },
+ "jagochannel24": {
+  "number": 4198,
+  "name": "JAGO_CHANNEL 24",
+  "category": "Bangla"
+ },
+ "jagochannel9": {
+  "number": 4199,
+  "name": "JAGO_CHANNEL 9",
+  "category": "Bangla"
+ },
+ "jagochanneli": {
+  "number": 4200,
+  "name": "JAGO_CHANNEL I",
+  "category": "Bangla"
+ },
+ "jagochannels": {
+  "number": 4201,
+  "name": "JAGO_CHANNEL S",
+  "category": "Bangla"
+ },
+ "jagocumilla24iptv": {
+  "number": 4202,
+  "name": "JAGO_Cumilla 24 IPTV",
+  "category": "Bangla"
+ },
+ "jagodeshebideshe": {
+  "number": 4203,
+  "name": "JAGO_Deshe Bideshe",
+  "category": "Bangla"
+ },
+ "jagojagoroniiptv": {
+  "number": 4204,
+  "name": "JAGO_Jagoroni IPTV",
+  "category": "Bangla"
+ },
+ "jagojoyjatra": {
+  "number": 4205,
+  "name": "JAGO_Joy Jatra TV",
+  "category": "Bangla"
+ },
+ "jagolive2webiptv": {
+  "number": 4206,
+  "name": "JAGO_LIVE2WEB IPTV",
+  "category": "Bangla"
+ },
+ "jagomoviebangla": {
+  "number": 4207,
+  "name": "JAGO_Movie Bangla TV",
+  "category": "Bangla"
+ },
+ "jagomy": {
+  "number": 4208,
+  "name": "JAGO_MY TV",
+  "category": "Bangla"
+ },
+ "jagonaniptv": {
+  "number": 4209,
+  "name": "JAGO_Nan IPTV",
+  "category": "Bangla"
+ },
+ "jagonokshiiptv": {
+  "number": 4210,
+  "name": "JAGO_NOKSHI IPTV",
+  "category": "Bangla"
+ },
+ "jagonrbiptv": {
+  "number": 4211,
+  "name": "JAGO_NRB IPTV",
+  "category": "Bangla"
+ },
+ "jagopanvisioniptv": {
+  "number": 4212,
+  "name": "JAGO_PAN VISION IPTV",
+  "category": "Bangla"
+ },
+ "jagorangiptv": {
+  "number": 4213,
+  "name": "JAGO_RANG IPTV",
+  "category": "Bangla"
+ },
+ "jagoroyal": {
+  "number": 4214,
+  "name": "JAGO_Royal TV",
+  "category": "Bangla"
+ },
+ "jagosa": {
+  "number": 4215,
+  "name": "JAGO_SA TV",
+  "category": "Bangla"
+ },
+ "jagovarendra": {
+  "number": 4216,
+  "name": "JAGO_Varendra TV",
+  "category": "Bangla"
+ },
+ "jagovoiceiptv": {
+  "number": 4217,
+  "name": "JAGO_VOICE IPTV",
+  "category": "Bangla"
+ },
+ "jonakkbangla": {
+  "number": 4218,
+  "name": "Jonakk Bangla",
+  "category": "Bangla"
+ },
+ "khaborbangla": {
+  "number": 4219,
+  "name": "KHABOR BANGLA",
+  "category": "Bangla"
+ },
+ "1bangla": {
+  "number": 4220,
+  "name": "live 1 Bangla",
+  "category": "Bangla"
+ },
+ "lovebangla": {
+  "number": 4221,
+  "name": "Love Bangla",
+  "category": "Bangla"
+ },
+ "maasarangabangla": {
+  "number": 4222,
+  "name": "Maasaranga Bangla",
+  "category": "Bangla"
+ },
+ "maasrangabdix2": {
+  "number": 4223,
+  "name": "Maasranga (BDIX2)",
+  "category": "Bangla"
+ },
+ "maasrangabdix9": {
+  "number": 4224,
+  "name": "Maasranga (BDIX9)",
+  "category": "Bangla"
+ },
+ "martibhumi": {
+  "number": 4225,
+  "name": "MARTIBHUMI TV",
+  "category": "Bangla"
+ },
+ "maasrangabangla": {
+  "number": 4226,
+  "name": "Masranga TV Bangla",
+  "category": "Bangla"
+ },
+ "maasrangabanglain": {
+  "number": 4227,
+  "name": "Masranga TV Bangla IN",
+  "category": "Bangla"
+ },
+ "metv": {
+  "number": 4228,
+  "name": "MeTV",
+  "category": "Bangla"
+ },
+ "mohanabangla": {
+  "number": 4229,
+  "name": "Mohana Bangla",
+  "category": "Bangla"
+ },
+ "mohonabdix7": {
+  "number": 4230,
+  "name": "MOHONA TV (BDIX7)",
+  "category": "Bangla"
+ },
+ "moviebanglain": {
+  "number": 4231,
+  "name": "Movie Bangla IN",
   "category": "Bangla"
  },
  "alkasseight": {
@@ -16074,6 +17219,16 @@
   "name": "K TV Bangla",
   "category": "Bangla"
  },
+ "mybdix7": {
+  "number": 4246,
+  "name": "My TV (BDIX7)",
+  "category": "Bangla"
+ },
+ "mycambodia": {
+  "number": 4247,
+  "name": "My TV (Cambodia)",
+  "category": "Bangla"
+ },
  "beinsports1france": {
   "number": 4248,
   "name": "beIN Sports 1 France",
@@ -16083,6 +17238,11 @@
   "number": 4249,
   "name": "beIN Sports 1 Turk",
   "category": "Sports"
+ },
+ "myir": {
+  "number": 4250,
+  "name": "MY TV IR",
+  "category": "Bangla"
  },
  "beinsports2turk": {
   "number": 4251,
@@ -16164,34 +17324,29 @@
   "name": "FOOTBOLL RUSSIA",
   "category": "Sports"
  },
+ "mytvbangla": {
+  "number": 4267,
+  "name": "MyTV Bangla",
+  "category": "Bangla"
+ },
+ "nagorikstarflix": {
+  "number": 4268,
+  "name": "Nagorik (starflix)",
+  "category": "Bangla"
+ },
+ "nagorikbdix7": {
+  "number": 4269,
+  "name": "Nagorik TV (BDIX7)",
+  "category": "Bangla"
+ },
  "tarabangla": {
   "number": 4270,
   "name": "Tara Bangla",
   "category": "Bangla"
  },
- "lotus": {
-  "number": 4272,
-  "name": "Lotus TV",
-  "category": "Bangla"
- },
- "mov": {
-  "number": 4273,
-  "name": "MOV",
-  "category": "Bangla"
- },
- "toffeedramas": {
-  "number": 4274,
-  "name": "Toffee Dramas",
-  "category": "Bangla"
- },
- "ekattorbangla": {
-  "number": 4275,
-  "name": "71 Bangla TV",
-  "category": "Bangla"
- },
- "etvbalbharat": {
-  "number": 4276,
-  "name": "ETV BAL BHARAT",
+ "nakshiiptv": {
+  "number": 4271,
+  "name": "Nakshi IPTV",
   "category": "Bangla"
  },
  "vision": {
@@ -16204,11 +17359,6 @@
   "name": "Vokta Tv",
   "category": "Bangla"
  },
- "jtbsclassic": {
-  "number": 4279,
-  "name": "JTBS Classic",
-  "category": "Bangla"
- },
  "ash": {
   "number": 4280,
   "name": "Ash Tv",
@@ -16219,109 +17369,19 @@
   "name": "Ente10 Bangla",
   "category": "Bangla"
  },
- "khusboobangla": {
-  "number": 4282,
-  "name": "Khusboo Bangla",
+ "nrbbangla": {
+  "number": 4285,
+  "name": "NRB TV Bangla",
   "category": "Bangla"
  },
- "rang": {
-  "number": 4283,
-  "name": "Rang",
-  "category": "Bangla"
- },
- "television": {
-  "number": 4284,
-  "name": "Television",
-  "category": "Bangla"
- },
- "jagorani": {
-  "number": 4286,
-  "name": "Jagorani Tv",
-  "category": "Bangla"
- },
- "ab": {
-  "number": 4287,
-  "name": "AB Tv",
-  "category": "Bangla"
- },
- "banglavison": {
-  "number": 4288,
-  "name": "BANGLAVISON",
-  "category": "Bangla"
- },
- "boisakhi": {
-  "number": 4289,
-  "name": "Boisakhi Tv",
-  "category": "Bangla"
- },
- "jatv": {
-  "number": 4291,
-  "name": "JaTV",
-  "category": "Bangla"
- },
- "joyjatra": {
-  "number": 4292,
-  "name": "Joy Jatra",
-  "category": "Bangla"
- },
- "jtvclassic": {
-  "number": 4293,
-  "name": "JTV Classic",
-  "category": "Bangla"
- },
- "onkarbangla": {
-  "number": 4294,
-  "name": "Onkar Bangla",
-  "category": "Bangla"
- },
- "time": {
-  "number": 4295,
-  "name": "Time TV",
-  "category": "Bangla"
- },
- "usa": {
-  "number": 4296,
-  "name": "USA TV",
+ "nrbbanglain": {
+  "number": 4290,
+  "name": "NRB TV Bangla IN",
   "category": "Bangla"
  },
  "aldawah": {
   "number": 4297,
   "name": "Al Dawah",
-  "category": "Bangla"
- },
- "asiannf": {
-  "number": 4298,
-  "name": "Asian TV NF",
-  "category": "Bangla"
- },
- "banglauk": {
-  "number": 4299,
-  "name": "BANGLA -UK",
-  "category": "Bangla"
- },
- "banglawaz": {
-  "number": 4300,
-  "name": "Bangla Waz",
-  "category": "Bangla"
- },
- "duranta": {
-  "number": 4301,
-  "name": "DURANTA TV",
-  "category": "Bangla"
- },
- "epl4": {
-  "number": 4302,
-  "name": "EPL Channel 4",
-  "category": "Bangla"
- },
- "maxbangla": {
-  "number": 4303,
-  "name": "Max Bangla tv",
-  "category": "Bangla"
- },
- "millenium": {
-  "number": 4304,
-  "name": "Millenium TV",
   "category": "Bangla"
  },
  "parboto": {
@@ -16334,39 +17394,9 @@
   "name": "PBN TV",
   "category": "Bangla"
  },
- "epl5": {
-  "number": 4307,
-  "name": "EPL Channel 5",
-  "category": "Bangla"
- },
- "icctestchampionshiphighlights": {
-  "number": 4308,
-  "name": "ICC Test Championship Highlights",
-  "category": "Bangla"
- },
- "janmavumi": {
-  "number": 4310,
-  "name": "Janmavumi Tv",
-  "category": "Bangla"
- },
- "lovegoldbangla": {
-  "number": 4311,
-  "name": "Love Gold Bangla",
-  "category": "Bangla"
- },
- "machranga": {
-  "number": 4312,
-  "name": "Machranga Tv",
-  "category": "Bangla"
- },
- "roal": {
-  "number": 4313,
-  "name": "Roal TV",
-  "category": "Bangla"
- },
- "toffedrama": {
-  "number": 4314,
-  "name": "Toffe Drama",
+ "ntvbanglain": {
+  "number": 4309,
+  "name": "NTV Bangla IN",
   "category": "Bangla"
  },
  "atnbanglaeu": {
@@ -16374,44 +17404,29 @@
   "name": "ATN BANGLA EU",
   "category": "Bangla"
  },
- "visionglobal": {
-  "number": 4316,
-  "name": "Vision Global TV",
-  "category": "Bangla"
- },
  "ba": {
   "number": 4317,
   "name": "BA Tv",
   "category": "Bangla"
  },
- "anandajagobd": {
-  "number": 4318,
-  "name": "Ananda TV Jagobd",
+ "pbibtvusabangla": {
+  "number": 4320,
+  "name": "P.B-IBTV USA Bangla",
   "category": "Bangla"
  },
- "asiah": {
-  "number": 4319,
-  "name": "ASIAH TV",
+ "pbmillennium": {
+  "number": 4322,
+  "name": "P.B-Millennium TV",
   "category": "Bangla"
  },
- "aynanf": {
-  "number": 4321,
-  "name": "Ayna TV NF",
+ "pbnrb": {
+  "number": 4325,
+  "name": "P.B-NRB Tv",
   "category": "Bangla"
  },
- "banglaananda": {
-  "number": 4323,
-  "name": "BANGLA ▎ANANDA TV",
-  "category": "Bangla"
- },
- "banglaatnbangla": {
-  "number": 4324,
-  "name": "BANGLA ▎ATN BANGLA",
-  "category": "Bangla"
- },
- "banglantv": {
-  "number": 4327,
-  "name": "BANGLA ▎NTV",
+ "pbprobashi": {
+  "number": 4326,
+  "name": "P.B-Probashi Tv",
   "category": "Bangla"
  },
  "bishwabangla": {
@@ -16419,29 +17434,9 @@
   "name": "Bishwa Bangla",
   "category": "Bangla"
  },
- "banglaetv": {
-  "number": 4329,
-  "name": "BANGLA ETV",
-  "category": "Bangla"
- },
  "ieurope": {
   "number": 4330,
   "name": "Channel i Europe",
-  "category": "Bangla"
- },
- "banglatime": {
-  "number": 4331,
-  "name": "Bangla Time",
-  "category": "Bangla"
- },
- "banglanf": {
-  "number": 4332,
-  "name": "Bangla Tv NF",
-  "category": "Bangla"
- },
- "boishakhiplusjagobd": {
-  "number": 4333,
-  "name": "Boishakhi Plus(Jagobd)",
   "category": "Bangla"
  },
  "dhaka": {
@@ -16459,19 +17454,19 @@
   "name": "Durantoo Tv",
   "category": "Bangla"
  },
- "boishakhib": {
-  "number": 4337,
-  "name": "Boishakhi TV B",
-  "category": "Bangla"
- },
- "btvbangla": {
-  "number": 4338,
-  "name": "BTV Bangla",
+ "pbthe": {
+  "number": 4339,
+  "name": "P.B-The Channel Tv",
   "category": "Bangla"
  },
  "falguni": {
   "number": 4340,
   "name": "Falguni Tv",
+  "category": "Bangla"
+ },
+ "panvision": {
+  "number": 4341,
+  "name": "PAN Vision",
   "category": "Bangla"
  },
  "flixsrk": {
@@ -16484,19 +17479,9 @@
   "name": "Home Tv",
   "category": "Bangla"
  },
- "btvbanglain": {
-  "number": 4344,
-  "name": "BTV Bangla IN",
-  "category": "Bangla"
- },
  "khobor": {
   "number": 4345,
   "name": "Khobor TV",
-  "category": "Bangla"
- },
- "btvnf": {
-  "number": 4346,
-  "name": "BTV NF",
   "category": "Bangla"
  },
  "noborup": {
@@ -16504,29 +17489,14 @@
   "name": "Noborup TV",
   "category": "Bangla"
  },
- "sbangla": {
-  "number": 4348,
-  "name": "Channel S Bangla",
-  "category": "Bangla"
- },
  "respitetelevision": {
   "number": 4349,
   "name": "Respitetelevision",
   "category": "Bangla"
  },
- "cumilla24": {
-  "number": 4350,
-  "name": "Cumilla 24",
-  "category": "Bangla"
- },
  "shadinbangla": {
   "number": 4351,
   "name": "Shadin Bangla tv",
-  "category": "Bangla"
- },
- "deshibideshi": {
-  "number": 4352,
-  "name": "DESHI BiDESHI",
   "category": "Bangla"
  },
  "tvnworld": {
@@ -16539,9 +17509,39 @@
   "name": "USA Network",
   "category": "Sports"
  },
- "eakhon": {
-  "number": 4362,
-  "name": "Eakhon Tv",
+ "peoplesmagazine": {
+  "number": 4355,
+  "name": "Peoples Magazine",
+  "category": "Bangla"
+ },
+ "probashibanglain": {
+  "number": 4356,
+  "name": "Probashi Bangla IN",
+  "category": "Bangla"
+ },
+ "ptvglobal": {
+  "number": 4357,
+  "name": "PTV Global TV",
+  "category": "Bangla"
+ },
+ "royel": {
+  "number": 4358,
+  "name": "ROYEL TV",
+  "category": "Bangla"
+ },
+ "rtvbdix0": {
+  "number": 4359,
+  "name": "RTV BD (BDIX0)",
+  "category": "Bangla"
+ },
+ "rtvbdix2": {
+  "number": 4360,
+  "name": "RTV BD (BDIX2)",
+  "category": "Bangla"
+ },
+ "rtvbdix7": {
+  "number": 4361,
+  "name": "RTV BD (BDIX7)",
   "category": "Bangla"
  },
  "yamaha": {
@@ -16549,64 +17549,34 @@
   "name": "Yamaha",
   "category": "Bangla"
  },
- "ekusheytelevision": {
-  "number": 4364,
-  "name": "Ekushey Television",
-  "category": "Bangla"
- },
  "extinf1grouptitlebanglatvglogohttpsbloggergoogleusercontentcomimgbr29vz2xlavvxsehl1pdi8hfym28nkthttpsencryptedtbn0gstaticcomimagesqtbnand9gcqd6gp8wjxi1svkouklykp61vstt1nkzlhsafztzkc0jpdcf": {
   "number": 4365,
   "name": "#EXTINF:-1 group-title=\"BANGLA CHANNEL\" tvg-logo=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_L1_PDI8HFYm28NKthttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd_6GP8WjXI_1sVKo_uKLyKP61VSTT1NkzlHSaFzTZKc0JpDcF",
   "category": "Bangla"
  },
- "indianbanglamovieshit": {
-  "number": 4368,
-  "name": "Indian Bangla Movies hit",
+ "sabdix7": {
+  "number": 4366,
+  "name": "SA TV (BDIX7)",
   "category": "Bangla"
  },
- "myb": {
-  "number": 4369,
-  "name": "My Tv B",
+ "sangsadbangla": {
+  "number": 4367,
+  "name": "Sangsad Bangla",
   "category": "Bangla"
  },
- "ntvbanglaeu": {
-  "number": 4370,
-  "name": "NTV BANGLA EU",
+ "sarahadhaka": {
+  "number": 4371,
+  "name": "SaRaHa - Bangladesh - Dhaka",
   "category": "Bangla"
  },
- "rtvb": {
-  "number": 4372,
-  "name": "RTV Live B",
+ "satvbangla": {
+  "number": 4377,
+  "name": "SATV Bangla",
   "category": "Bangla"
  },
- "tataskybangla": {
-  "number": 4373,
-  "name": "TATA SKY BANGLA",
-  "category": "Bangla"
- },
- "tzgospel": {
-  "number": 4374,
-  "name": "Tzgospel Bangladesh",
-  "category": "Bangla"
- },
- "banglaasia": {
-  "number": 4375,
-  "name": "##### BANGLA - ASIA #####",
-  "category": "Bangla"
- },
- "https://tv.kbhub.online/AS-BANGLADESH/BANGLADESH.ts": {
-  "number": 4376,
-  "name": "✦●✦ BANGLADESH ✦●✦",
-  "category": "Bangla"
- },
- "inbangla": {
-  "number": 4378,
-  "name": "✦●✦ IN BANGLA ✦●✦",
-  "category": "Bangla"
- },
- "metv": {
-  "number": 4380,
-  "name": "MeTV",
+ "satvbanglain": {
+  "number": 4379,
+  "name": "SATV Bangla IN",
   "category": "Bangla"
  },
  "anondo": {
@@ -16619,134 +17589,69 @@
   "name": "APB ANANDA BANGLA",
   "category": "Bangla"
  },
- "atnbanglabdix2": {
-  "number": 4383,
-  "name": "ATN Bangla (BDIX2)",
-  "category": "Bangla"
- },
  "banglavishon": {
   "number": 4384,
   "name": "BANGLA VISHON",
   "category": "Bangla"
  },
- "atnbanglain": {
-  "number": 4385,
-  "name": "ATN Bangla IN",
+ "satvjagobd": {
+  "number": 4390,
+  "name": "SATV(Jagobd)",
   "category": "Bangla"
  },
- "atnnational": {
-  "number": 4386,
-  "name": "ATN National",
+ "shomoybdix7": {
+  "number": 4391,
+  "name": "Shomoy TV (BDIX7)",
   "category": "Bangla"
  },
- "atnukbangla": {
-  "number": 4387,
-  "name": "ATN UK Bangla",
+ "shurjobangla": {
+  "number": 4395,
+  "name": "Shurjo Bangla",
   "category": "Bangla"
  },
- "atnukbanglain": {
-  "number": 4388,
-  "name": "ATN UK Bangla IN",
+ "starjalsabangla": {
+  "number": 4398,
+  "name": "Star Jalsa Bangla",
   "category": "Bangla"
  },
- "b": {
-  "number": 4389,
-  "name": "B TV",
+ "starjalsabanglain": {
+  "number": 4401,
+  "name": "Star Jalsa Bangla IN",
   "category": "Bangla"
  },
- "bangla24ghanta": {
-  "number": 4392,
-  "name": "BANGLA - 24 GHANTA TV",
+ "starjhalsamoviesbangla": {
+  "number": 4403,
+  "name": "Star Jhalsa Movies Bangla",
   "category": "Bangla"
  },
- "banglaatn": {
-  "number": 4393,
-  "name": "BANGLA - ATN",
+ "starjolsha": {
+  "number": 4404,
+  "name": "STAR JOLSHA",
   "category": "Bangla"
  },
- "banglaatnbanglausa": {
-  "number": 4394,
-  "name": "BANGLA - ATN BANGLA USA",
+ "stvbangla": {
+  "number": 4406,
+  "name": "STV Bangla",
   "category": "Bangla"
  },
- "banglacolors": {
-  "number": 4396,
-  "name": "BANGLA - COLORS",
+ "tbnuk": {
+  "number": 4407,
+  "name": "TBN UK",
   "category": "Bangla"
  },
- "banglaetvbangla": {
-  "number": 4397,
-  "name": "BANGLA - ETV BANGLA",
+ "timetelevisionbangla": {
+  "number": 4408,
+  "name": "Time Television Bangla",
   "category": "Bangla"
  },
- "banglaibtvusa": {
-  "number": 4399,
-  "name": "BANGLA - IBTV USA",
+ "timetelevisionbanglain": {
+  "number": 4412,
+  "name": "Time Television Bangla IN",
   "category": "Bangla"
  },
- "banglaitv": {
-  "number": 4400,
-  "name": "BANGLA - iTV",
-  "category": "Bangla"
- },
- "banglaitvuk": {
-  "number": 4402,
-  "name": "BANGLA - iTV UK",
-  "category": "Bangla"
- },
- "banglastarjhalsamovies": {
-  "number": 4405,
-  "name": "BANGLA - STAR JHALSA MOVIES",
-  "category": "Bangla"
- },
- "banglatimetelevision": {
-  "number": 4409,
-  "name": "BANGLA - TIME TELEVISION",
-  "category": "Bangla"
- },
- "banglaukone": {
-  "number": 4410,
-  "name": "BANGLA - UK - TV ONE",
-  "category": "Bangla"
- },
- "banglaasian": {
-  "number": 4411,
-  "name": "BANGLA ▎ASIAN TV",
-  "category": "Bangla"
- },
- "banglabanglavision": {
-  "number": 4413,
-  "name": "BANGLA ▎BANGLA VISION",
-  "category": "Bangla"
- },
- "banglabijoy": {
-  "number": 4414,
-  "name": "BANGLA ▎BIJOY TV",
-  "category": "Bangla"
- },
- "banglai": {
-  "number": 4415,
-  "name": "BANGLA ▎CHANNEL I",
-  "category": "Bangla"
- },
- "bangladesh": {
-  "number": 4416,
-  "name": "BANGLA ▎DESH TV",
-  "category": "Bangla"
- },
- "banglaekushey": {
-  "number": 4417,
-  "name": "BANGLA ▎EKUSHEY",
-  "category": "Bangla"
- },
- "banglamohona": {
-  "number": 4418,
-  "name": "BANGLA ▎MOHONA TV",
-  "category": "Bangla"
- },
- "banglasatv": {
-  "number": 4419,
-  "name": "BANGLA ▎SATV",
+ "empiremagazine": {
+  "number": 4420,
+  "name": "TV Empire Magazine",
   "category": "Bangla"
  },
  "banglabdix7": {
@@ -16754,9 +17659,9 @@
   "name": "Bangla TV (BDIX7)",
   "category": "Bangla"
  },
- "banglavisionbdix2": {
-  "number": 4422,
-  "name": "Bangla Vision (BDIX2)",
+ "onebangla": {
+  "number": 4423,
+  "name": "TV ONE BANGLA",
   "category": "Bangla"
  },
  "americasports": {
@@ -16769,24 +17674,9 @@
   "name": "Bangla Vision (BDIX7)",
   "category": "Bangla"
  },
- "banglavisionbangla": {
-  "number": 4426,
-  "name": "Bangla Vision Bangla",
-  "category": "Bangla"
- },
- "banglavisionbanglain": {
-  "number": 4427,
-  "name": "Bangla Vision Bangla IN",
-  "category": "Bangla"
- },
- "http://202.79.18.49:8000/": {
-  "number": 4428,
-  "name": "Bangladesh",
-  "category": "Bangla"
- },
- "betaramdhaka": {
-  "number": 4429,
-  "name": "Bangladesh Betar AM – Dhaka – BD",
+ "ukbangla": {
+  "number": 4430,
+  "name": "TV UK Bangla",
   "category": "Bangla"
  },
  "fancode": {
@@ -16794,34 +17684,9 @@
   "name": "FANCODE",
   "category": "Bangla"
  },
- "betarexternalservicedhaka": {
-  "number": 4432,
-  "name": "Bangladesh Betar External Service – Dhaka – BD",
-  "category": "Bangla"
- },
- "banglav": {
-  "number": 4433,
-  "name": "BanglaV",
-  "category": "Bangla"
- },
- "betarbangla": {
-  "number": 4434,
-  "name": "Betar Bangla",
-  "category": "Bangla"
- },
- "betarbangla1503": {
-  "number": 4435,
-  "name": "Betar Bangla 1503",
-  "category": "Bangla"
- },
  "bhoothbangla": {
   "number": 4436,
   "name": "Bhooth Bangla",
-  "category": "Bangla"
- },
- "bijoybangla": {
-  "number": 4437,
-  "name": "Bijoy Bangla",
   "category": "Bangla"
  },
  "deptto": {
@@ -16829,34 +17694,9 @@
   "name": "Deptto TV",
   "category": "Bangla"
  },
- "bijoybdix7": {
-  "number": 4439,
-  "name": "Bijoy TV (BDIX7)",
-  "category": "Bangla"
- },
- "boishakhibangla": {
-  "number": 4440,
-  "name": "Boishakhi Bangla",
-  "category": "Bangla"
- },
- "boishakhibanglain": {
-  "number": 4441,
-  "name": "Boishakhi Bangla IN",
-  "category": "Bangla"
- },
- "boishakhibdix0": {
-  "number": 4442,
-  "name": "Boishakhi TV (BDIX0)",
-  "category": "Bangla"
- },
- "boishakhibdix12": {
-  "number": 4444,
-  "name": "Boishakhi TV (BDIX12)",
-  "category": "Bangla"
- },
- "boishakhibdix2": {
-  "number": 4445,
-  "name": "Boishakhi TV (BDIX2)",
+ "ukbanglain": {
+  "number": 4443,
+  "name": "TV UK Bangla IN",
   "category": "Bangla"
  },
  "boishakhibdix7": {
@@ -16864,54 +17704,9 @@
   "name": "Boishakhi TV (BDIX7)",
   "category": "Bangla"
  },
- "boishaki": {
-  "number": 4447,
-  "name": "BOISHAKI",
-  "category": "Bangla"
- },
- "btvbdix8": {
-  "number": 4448,
-  "name": "BTV (BDIX8)",
-  "category": "Bangla"
- },
- "btvchattagrambdix6": {
-  "number": 4449,
-  "name": "BTV Chattagram (BDIX6)",
-  "category": "Bangla"
- },
- "24bdix2": {
-  "number": 4450,
-  "name": "Channel 24 (BDIX2)",
-  "category": "Bangla"
- },
- "24bdix7": {
-  "number": 4451,
-  "name": "Channel 24 (BDIX7)",
-  "category": "Bangla"
- },
- "24bangla": {
-  "number": 4452,
-  "name": "Channel 24 Bangla",
-  "category": "Bangla"
- },
- "24banglain": {
-  "number": 4454,
-  "name": "Channel 24 Bangla IN",
-  "category": "Bangla"
- },
- "9bdix2": {
-  "number": 4456,
-  "name": "Channel 9 (BDIX2)",
-  "category": "Bangla"
- },
- "9bdix8": {
-  "number": 4457,
-  "name": "Channel 9 (BDIX8)",
-  "category": "Bangla"
- },
- "9bangla": {
-  "number": 4458,
-  "name": "Channel 9 Bangla",
+ "virbangla": {
+  "number": 4453,
+  "name": "VirBangla",
   "category": "Bangla"
  },
  "espnpremiumchile": {
@@ -16919,74 +17714,9 @@
   "name": "ESPN Premium Chile",
   "category": "Sports"
  },
- "9banglain": {
-  "number": 4460,
-  "name": "Channel 9 Bangla IN",
-  "category": "Bangla"
- },
- "99bangla": {
-  "number": 4461,
-  "name": "Channel 99 Bangla",
-  "category": "Bangla"
- },
- "9hd": {
-  "number": 4462,
-  "name": "CHANNEL 9HD",
-  "category": "Bangla"
- },
- "ibdix0": {
-  "number": 4463,
-  "name": "Channel I (BDIX0)",
-  "category": "Bangla"
- },
- "ibdix7": {
-  "number": 4464,
-  "name": "Channel I (BDIX7)",
-  "category": "Bangla"
- },
- "ibangla": {
-  "number": 4465,
-  "name": "Channel I Bangla",
-  "category": "Bangla"
- },
- "ibanglain": {
-  "number": 4466,
-  "name": "Channel I Bangla IN",
-  "category": "Bangla"
- },
- "ieubangla": {
-  "number": 4468,
-  "name": "Channel I EU Bangla",
-  "category": "Bangla"
- },
- "ieubanglain": {
-  "number": 4469,
-  "name": "Channel I EU Bangla IN",
-  "category": "Bangla"
- },
- "iusa": {
-  "number": 4470,
-  "name": "Channel I USA",
-  "category": "Bangla"
- },
- "iyhd": {
-  "number": 4471,
-  "name": "CHANNEL I YHD",
-  "category": "Bangla"
- },
- "sbanglain": {
-  "number": 4472,
-  "name": "Channel S Bangla IN",
-  "category": "Bangla"
- },
- "colorsbanglain": {
-  "number": 4473,
-  "name": "Colors+ Bangla IN",
-  "category": "Bangla"
- },
- "colosal": {
-  "number": 4474,
-  "name": "Colosal TV",
+ "voiceofamericabangla": {
+  "number": 4467,
+  "name": "Voice of America Bangla",
   "category": "Bangla"
  },
  "tvrisports": {
@@ -16994,79 +17724,9 @@
   "name": "TVRI Sports",
   "category": "Sports"
  },
- "coloursbanglacinena": {
-  "number": 4476,
-  "name": "Colours Bangla Cinena",
-  "category": "Bangla"
- },
- "deenuk": {
-  "number": 4477,
-  "name": "DEEN TV UK",
-  "category": "Bangla"
- },
- "deeptobangla": {
-  "number": 4478,
-  "name": "Deepto Bangla",
-  "category": "Bangla"
- },
- "deeptobanglain": {
-  "number": 4479,
-  "name": "Deepto Bangla IN",
-  "category": "Bangla"
- },
- "deeptobdix0": {
-  "number": 4480,
-  "name": "Deepto TV (BDIX0)",
-  "category": "Bangla"
- },
- "deeptobdix1": {
-  "number": 4481,
-  "name": "Deepto TV (BDIX1)",
-  "category": "Bangla"
- },
- "deeptobdix2": {
-  "number": 4482,
-  "name": "Deepto TV (BDIX2)",
-  "category": "Bangla"
- },
- "deeptobdix7": {
-  "number": 4483,
-  "name": "Deepto TV (BDIX7)",
-  "category": "Bangla"
- },
- "dependentbangla": {
-  "number": 4484,
-  "name": "dependent Bangla",
-  "category": "Bangla"
- },
- "deshebideshebangla": {
-  "number": 4485,
-  "name": "Deshe Bideshe TV Bangla",
-  "category": "Bangla"
- },
- "deshebideshebanglain": {
-  "number": 4486,
-  "name": "Deshe Bideshe TV Bangla IN",
-  "category": "Bangla"
- },
  "http://103.112.62.111:80/play/n5so6d1haGfCinuCaFUXHmgSiT8v2PQQqUTUSCWavCI/m3u8": {
   "number": 4487,
   "name": "LIVE",
-  "category": "Bangla"
- },
- "deshiiptv": {
-  "number": 4488,
-  "name": "Deshi IPTV",
-  "category": "Bangla"
- },
- "deshtvbangla": {
-  "number": 4489,
-  "name": "DeshTV Bangla",
-  "category": "Bangla"
- },
- "deshtvbanglain": {
-  "number": 4490,
-  "name": "DeshTV Bangla IN",
   "category": "Bangla"
  },
  "dhoombangla": {
@@ -17074,374 +17734,89 @@
   "name": "Dhoom Bangla",
   "category": "Bangla"
  },
- "e": {
-  "number": 4492,
-  "name": "E TV",
+ "washingtonbangla": {
+  "number": 4495,
+  "name": "Washington Bangla",
   "category": "Bangla"
  },
- "eakttor": {
-  "number": 4493,
-  "name": "Eakttor TV",
+ "বলদশবতরbetardhakaadhaka": {
+  "number": 4499,
+  "name": "বাংলাদেশ বেতার Betar - Dhaka-A - Bangladesh - Dhaka",
   "category": "Bangla"
  },
- "ekhuse": {
-  "number": 4494,
-  "name": "Ekhuse TV",
+ "বশববল২৪": {
+  "number": 4501,
+  "name": "বিশ্ব বাংলা ২৪",
   "category": "Bangla"
  },
- "entertainbangla": {
-  "number": 4496,
-  "name": "Entertain Bangla",
-  "category": "Bangla"
+ "colimdo": {
+  "number": 4502,
+  "name": "Colimdo TV",
+  "category": "Sports"
  },
- "eshebideshe": {
-  "number": 4497,
-  "name": "ESHE BIDESHE TV",
-  "category": "Bangla"
+ "sonytensports2": {
+  "number": 4508,
+  "name": "Sony Ten Sports 2",
+  "category": "Sports"
  },
- "etvbanglain": {
-  "number": 4498,
-  "name": "ETV Bangla IN",
-  "category": "Bangla"
- },
- "gbangla": {
-  "number": 4500,
-  "name": "Gbangla Tv",
-  "category": "Bangla"
- },
- "globalperu": {
-  "number": 4503,
-  "name": "Global TV (Peru)",
-  "category": "Bangla"
- },
- "globalbc": {
-  "number": 4504,
-  "name": "Global TV BC",
-  "category": "Bangla"
- },
- "globalcalgary": {
-  "number": 4505,
-  "name": "Global TV Calgary",
-  "category": "Bangla"
- },
- "globaledmonton": {
-  "number": 4506,
-  "name": "Global TV Edmonton",
-  "category": "Bangla"
- },
- "globalhalifax": {
-  "number": 4507,
-  "name": "Global TV Halifax",
-  "category": "Bangla"
+ "arabic": {
+  "number": 4509,
+  "name": "Arabic",
+  "category": "Sports"
  },
  "ottking": {
   "number": 4510,
   "name": "OTT-KING TV",
   "category": "Bangla"
  },
- "globalkingston": {
-  "number": 4511,
-  "name": "Global TV Kingston",
-  "category": "Bangla"
+ "beinsports1english": {
+  "number": 4518,
+  "name": "beIN Sports 1 English",
+  "category": "Sports"
  },
- "globalmontreal": {
-  "number": 4512,
-  "name": "Global TV Montreal",
-  "category": "Bangla"
+ "beinsports2english": {
+  "number": 4519,
+  "name": "beIN Sports 2 English",
+  "category": "Sports"
  },
- "globalokanagan": {
-  "number": 4513,
-  "name": "Global TV Okanagan",
-  "category": "Bangla"
+ "canalshowsport": {
+  "number": 4528,
+  "name": "Canal Showsport",
+  "category": "Sports"
  },
- "globalpeterborough": {
-  "number": 4514,
-  "name": "Global TV Peterborough",
-  "category": "Bangla"
+ "cdndeportes": {
+  "number": 4533,
+  "name": "CDN Deportes",
+  "category": "Sports"
  },
- "globalsaskatoon": {
-  "number": 4515,
-  "name": "Global TV Saskatoon",
-  "category": "Bangla"
+ "clubitaly": {
+  "number": 4539,
+  "name": "Club TV (Italy)",
+  "category": "Sports"
  },
- "globaltoronto": {
-  "number": 4516,
-  "name": "Global TV Toronto",
-  "category": "Bangla"
+ "dsportsuruguaypremium": {
+  "number": 4545,
+  "name": "DSports Uruguay Premium",
+  "category": "Sports"
  },
- "grambangla": {
-  "number": 4517,
-  "name": "Gram Bangla",
-  "category": "Bangla"
- },
- "grtv": {
-  "number": 4520,
-  "name": "GRTV",
-  "category": "Bangla"
- },
- "hindibangla": {
-  "number": 4521,
-  "name": "HINDI - BANGLA TV",
-  "category": "Bangla"
- },
- "hindiitvmoviebangla": {
-  "number": 4522,
-  "name": "HINDI - ITV MOVIE BANGLA",
-  "category": "Bangla"
- },
- "hotnowbangla": {
-  "number": 4523,
-  "name": "Hot Now Bangla",
-  "category": "Bangla"
- },
- "inbprimebangla": {
-  "number": 4524,
-  "name": "IN – Bprimebangla",
-  "category": "Bangla"
- },
- "inclngcbangla": {
-  "number": 4525,
-  "name": "INCL_NGC BANGLA",
-  "category": "Bangla"
- },
- "indepent": {
-  "number": 4526,
-  "name": "Indepent TV",
-  "category": "Bangla"
- },
- "itvbanglain": {
-  "number": 4527,
-  "name": "iTV Bangla IN",
-  "category": "Bangla"
- },
- "itvmoviebangla": {
-  "number": 4529,
-  "name": "ITV MOVIE BANGLA",
-  "category": "Bangla"
- },
- "jagoalponaiptv": {
-  "number": 4530,
-  "name": "JAGO_Alpona IPTV",
-  "category": "Bangla"
- },
- "jagoananda": {
-  "number": 4531,
-  "name": "JAGO_ANANDA TV",
-  "category": "Bangla"
- },
- "jagoasian": {
-  "number": 4532,
-  "name": "JAGO_ASIAN TV",
-  "category": "Bangla"
- },
- "jagoatnbangla": {
-  "number": 4534,
-  "name": "JAGO_ATN BANGLA",
-  "category": "Bangla"
- },
- "jagobangla21iptv": {
-  "number": 4535,
-  "name": "JAGO_Bangla 21 IPTV",
-  "category": "Bangla"
- },
- "jagobangla": {
-  "number": 4536,
-  "name": "JAGO_BANGLA TV",
-  "category": "Bangla"
- },
- "jagobanglavision": {
-  "number": 4537,
-  "name": "JAGO_BANGLA VISION",
-  "category": "Bangla"
- },
- "jagobijoy": {
-  "number": 4538,
-  "name": "JAGO_BIJOY TV",
-  "category": "Bangla"
- },
- "jagobinodonbanglaiptv": {
-  "number": 4540,
-  "name": "JAGO_Binodon Bangla IPTV",
-  "category": "Bangla"
- },
- "jagoboishakhi": {
-  "number": 4541,
-  "name": "JAGO_BOISHAKHI TV",
-  "category": "Bangla"
- },
- "jagochannel24": {
-  "number": 4542,
-  "name": "JAGO_CHANNEL 24",
-  "category": "Bangla"
- },
- "jagochannel9": {
-  "number": 4543,
-  "name": "JAGO_CHANNEL 9",
-  "category": "Bangla"
- },
- "jagochanneli": {
-  "number": 4544,
-  "name": "JAGO_CHANNEL I",
-  "category": "Bangla"
+ "dtplay": {
+  "number": 4546,
+  "name": "DT Play",
+  "category": "Sports"
  },
  "canalfoot": {
   "number": 4547,
   "name": "Canal+ Foot",
   "category": "Sports"
  },
- "jagochannels": {
-  "number": 4548,
-  "name": "JAGO_CHANNEL S",
-  "category": "Bangla"
- },
- "jagocumilla24iptv": {
-  "number": 4549,
-  "name": "JAGO_Cumilla 24 IPTV",
-  "category": "Bangla"
- },
  "accwomensu19asiacup20264thmatchwomenu19vssrilankawomenu19": {
   "number": 4550,
   "name": "ACC Women's U19 Asia Cup 2026 - 4th Match - Bangladesh Women U19 vs Sri Lanka Women U19",
   "category": "Sports"
  },
- "jagodeshebideshe": {
-  "number": 4551,
-  "name": "JAGO_Deshe Bideshe",
-  "category": "Bangla"
- },
- "jagojagoroniiptv": {
-  "number": 4552,
-  "name": "JAGO_Jagoroni IPTV",
-  "category": "Bangla"
- },
- "jagojoyjatra": {
-  "number": 4553,
-  "name": "JAGO_Joy Jatra TV",
-  "category": "Bangla"
- },
- "jagolive2webiptv": {
-  "number": 4554,
-  "name": "JAGO_LIVE2WEB IPTV",
-  "category": "Bangla"
- },
- "jagomoviebangla": {
-  "number": 4555,
-  "name": "JAGO_Movie Bangla TV",
-  "category": "Bangla"
- },
- "jagomy": {
-  "number": 4556,
-  "name": "JAGO_MY TV",
-  "category": "Bangla"
- },
- "jagonaniptv": {
-  "number": 4557,
-  "name": "JAGO_Nan IPTV",
-  "category": "Bangla"
- },
- "jagonokshiiptv": {
-  "number": 4558,
-  "name": "JAGO_NOKSHI IPTV",
-  "category": "Bangla"
- },
- "jagonrbiptv": {
-  "number": 4559,
-  "name": "JAGO_NRB IPTV",
-  "category": "Bangla"
- },
- "jagopanvisioniptv": {
-  "number": 4560,
-  "name": "JAGO_PAN VISION IPTV",
-  "category": "Bangla"
- },
- "jagorangiptv": {
-  "number": 4561,
-  "name": "JAGO_RANG IPTV",
-  "category": "Bangla"
- },
- "jagoroyal": {
-  "number": 4562,
-  "name": "JAGO_Royal TV",
-  "category": "Bangla"
- },
- "jagosa": {
-  "number": 4563,
-  "name": "JAGO_SA TV",
-  "category": "Bangla"
- },
- "jagovarendra": {
-  "number": 4564,
-  "name": "JAGO_Varendra TV",
-  "category": "Bangla"
- },
- "jagovoiceiptv": {
-  "number": 4565,
-  "name": "JAGO_VOICE IPTV",
-  "category": "Bangla"
- },
- "jonakkbangla": {
-  "number": 4566,
-  "name": "Jonakk Bangla",
-  "category": "Bangla"
- },
- "khaborbangla": {
-  "number": 4567,
-  "name": "KHABOR BANGLA",
-  "category": "Bangla"
- },
- "1bangla": {
-  "number": 4568,
-  "name": "live 1 Bangla",
-  "category": "Bangla"
- },
- "lovebangla": {
-  "number": 4569,
-  "name": "Love Bangla",
-  "category": "Bangla"
- },
- "maasarangabangla": {
-  "number": 4570,
-  "name": "Maasaranga Bangla",
-  "category": "Bangla"
- },
- "maasrangabdix2": {
-  "number": 4571,
-  "name": "Maasranga (BDIX2)",
-  "category": "Bangla"
- },
- "maasrangabdix9": {
-  "number": 4572,
-  "name": "Maasranga (BDIX9)",
-  "category": "Bangla"
- },
- "martibhumi": {
-  "number": 4573,
-  "name": "MARTIBHUMI TV",
-  "category": "Bangla"
- },
- "canalshowsport": {
-  "number": 4574,
-  "name": "Canal Showsport",
-  "category": "Sports"
- },
- "maasrangabangla": {
-  "number": 4575,
-  "name": "Masranga TV Bangla",
-  "category": "Bangla"
- },
- "maasrangabanglain": {
-  "number": 4576,
-  "name": "Masranga TV Bangla IN",
-  "category": "Bangla"
- },
  "millenniumbangla": {
   "number": 4577,
   "name": "Millennium TV Bangla",
-  "category": "Bangla"
- },
- "mohanabangla": {
-  "number": 4578,
-  "name": "Mohana Bangla",
   "category": "Bangla"
  },
  "starbangla": {
@@ -17454,15 +17829,15 @@
   "name": "NOBANNO TV?wmsAuthSign=",
   "category": "Bangla"
  },
- "mohonabdix7": {
-  "number": 4581,
-  "name": "MOHONA TV (BDIX7)",
-  "category": "Bangla"
- },
  "starjalsha3": {
   "number": 4582,
   "name": "Star Jalsha 3",
   "category": "Indian Bangla"
+ },
+ "elcanaldelfutbol": {
+  "number": 4583,
+  "name": "El Canal del Futbol",
+  "category": "Sports"
  },
  "starjalshafreecatv1": {
   "number": 4584,
@@ -17474,26 +17849,6 @@
   "name": "Football World Cup 2026",
   "category": "Sports"
  },
- "moviebanglain": {
-  "number": 4586,
-  "name": "Movie Bangla IN",
-  "category": "Bangla"
- },
- "mybdix7": {
-  "number": 4587,
-  "name": "My TV (BDIX7)",
-  "category": "Bangla"
- },
- "mycambodia": {
-  "number": 4588,
-  "name": "My TV (Cambodia)",
-  "category": "Bangla"
- },
- "myir": {
-  "number": 4589,
-  "name": "MY TV IR",
-  "category": "Bangla"
- },
  "zeebanglaupdate": {
   "number": 4590,
   "name": "Zee Bangla (UP DATE)",
@@ -17503,21 +17858,6 @@
   "number": 4591,
   "name": "Live Sports-4",
   "category": "Sports"
- },
- "mytvbangla": {
-  "number": 4592,
-  "name": "MyTV Bangla",
-  "category": "Bangla"
- },
- "nagorikstarflix": {
-  "number": 4593,
-  "name": "Nagorik (starflix)",
-  "category": "Bangla"
- },
- "nagorikbdix7": {
-  "number": 4594,
-  "name": "Nagorik TV (BDIX7)",
-  "category": "Bangla"
  },
  "roalwmsauthsign": {
   "number": 4595,
@@ -17534,249 +17874,19 @@
   "name": "PTV Sports 2",
   "category": "Sports"
  },
- "nakshiiptv": {
-  "number": 4598,
-  "name": "Nakshi IPTV",
-  "category": "Bangla"
- },
- "nrbbangla": {
-  "number": 4599,
-  "name": "NRB TV Bangla",
-  "category": "Bangla"
- },
  "entelgol": {
   "number": 4600,
   "name": "Entel Gol+",
   "category": "Sports"
  },
- "nrbbanglain": {
-  "number": 4601,
-  "name": "NRB TV Bangla IN",
-  "category": "Bangla"
- },
- "ntvbanglain": {
-  "number": 4602,
-  "name": "NTV Bangla IN",
-  "category": "Bangla"
- },
- "pbibtvusabangla": {
-  "number": 4603,
-  "name": "P.B-IBTV USA Bangla",
-  "category": "Bangla"
- },
- "pbmillennium": {
-  "number": 4604,
-  "name": "P.B-Millennium TV",
-  "category": "Bangla"
- },
- "pbnrb": {
-  "number": 4605,
-  "name": "P.B-NRB Tv",
-  "category": "Bangla"
- },
- "pbprobashi": {
-  "number": 4606,
-  "name": "P.B-Probashi Tv",
-  "category": "Bangla"
- },
- "pbthe": {
-  "number": 4607,
-  "name": "P.B-The Channel Tv",
-  "category": "Bangla"
- },
- "panvision": {
-  "number": 4608,
-  "name": "PAN Vision",
-  "category": "Bangla"
- },
- "peoplesmagazine": {
-  "number": 4609,
-  "name": "Peoples Magazine",
-  "category": "Bangla"
- },
- "probashibanglain": {
-  "number": 4610,
-  "name": "Probashi Bangla IN",
-  "category": "Bangla"
- },
  "equidia": {
-  "number": 4611,
+  "number": 4627,
   "name": "Equidia",
   "category": "Sports"
- },
- "ptvglobal": {
-  "number": 4612,
-  "name": "PTV Global TV",
-  "category": "Bangla"
- },
- "royel": {
-  "number": 4613,
-  "name": "ROYEL TV",
-  "category": "Bangla"
- },
- "rtvbdix0": {
-  "number": 4614,
-  "name": "RTV BD (BDIX0)",
-  "category": "Bangla"
- },
- "rtvbdix2": {
-  "number": 4615,
-  "name": "RTV BD (BDIX2)",
-  "category": "Bangla"
- },
- "rtvbdix7": {
-  "number": 4616,
-  "name": "RTV BD (BDIX7)",
-  "category": "Bangla"
- },
- "sabdix7": {
-  "number": 4617,
-  "name": "SA TV (BDIX7)",
-  "category": "Bangla"
- },
- "sangsadbangla": {
-  "number": 4618,
-  "name": "Sangsad Bangla",
-  "category": "Bangla"
- },
- "sarahadhaka": {
-  "number": 4619,
-  "name": "SaRaHa - Bangladesh - Dhaka",
-  "category": "Bangla"
- },
- "satvbangla": {
-  "number": 4620,
-  "name": "SATV Bangla",
-  "category": "Bangla"
- },
- "satvbanglain": {
-  "number": 4621,
-  "name": "SATV Bangla IN",
-  "category": "Bangla"
- },
- "satvjagobd": {
-  "number": 4622,
-  "name": "SATV(Jagobd)",
-  "category": "Bangla"
- },
- "shomoybdix7": {
-  "number": 4623,
-  "name": "Shomoy TV (BDIX7)",
-  "category": "Bangla"
- },
- "shurjobangla": {
-  "number": 4624,
-  "name": "Shurjo Bangla",
-  "category": "Bangla"
- },
- "starjalsabangla": {
-  "number": 4625,
-  "name": "Star Jalsa Bangla",
-  "category": "Bangla"
- },
- "starjalsabanglain": {
-  "number": 4626,
-  "name": "Star Jalsa Bangla IN",
-  "category": "Bangla"
- },
- "starjhalsamoviesbangla": {
-  "number": 4628,
-  "name": "Star Jhalsa Movies Bangla",
-  "category": "Bangla"
- },
- "starjolsha": {
-  "number": 4629,
-  "name": "STAR JOLSHA",
-  "category": "Bangla"
- },
- "stvbangla": {
-  "number": 4630,
-  "name": "STV Bangla",
-  "category": "Bangla"
- },
- "tbnuk": {
-  "number": 4631,
-  "name": "TBN UK",
-  "category": "Bangla"
  },
  "willowsportsenglishcricket": {
   "number": 4632,
   "name": "Willow Sports (English cricket)",
-  "category": "Sports"
- },
- "timetelevisionbangla": {
-  "number": 4633,
-  "name": "Time Television Bangla",
-  "category": "Bangla"
- },
- "timetelevisionbanglain": {
-  "number": 4634,
-  "name": "Time Television Bangla IN",
-  "category": "Bangla"
- },
- "empiremagazine": {
-  "number": 4635,
-  "name": "TV Empire Magazine",
-  "category": "Bangla"
- },
- "onebangla": {
-  "number": 4636,
-  "name": "TV ONE BANGLA",
-  "category": "Bangla"
- },
- "ukbangla": {
-  "number": 4637,
-  "name": "TV UK Bangla",
-  "category": "Bangla"
- },
- "ukbanglain": {
-  "number": 4638,
-  "name": "TV UK Bangla IN",
-  "category": "Bangla"
- },
- "voiceofamericabangla": {
-  "number": 4639,
-  "name": "Voice of America Bangla",
-  "category": "Bangla"
- },
- "washingtonbangla": {
-  "number": 4640,
-  "name": "Washington Bangla",
-  "category": "Bangla"
- },
- "বলদশবতরbetardhakaadhaka": {
-  "number": 4641,
-  "name": "বাংলাদেশ বেতার Betar - Dhaka-A - Bangladesh - Dhaka",
-  "category": "Bangla"
- },
- "বশববল২৪": {
-  "number": 4642,
-  "name": "বিশ্ব বাংলা ২৪",
-  "category": "Bangla"
- },
- "sonytensports2": {
-  "number": 4643,
-  "name": "Sony Ten Sports 2",
-  "category": "Sports"
- },
- "arabic": {
-  "number": 4644,
-  "name": "Arabic",
-  "category": "Sports"
- },
- "hubsports1": {
-  "number": 4645,
-  "name": "Hub Sports 1",
-  "category": "Sports"
- },
- "featuredtvs": {
-  "number": 4646,
-  "name": "Featured Live Tvs",
-  "category": "Indian Bangla"
- },
- "racingaustralia": {
-  "number": 4647,
-  "name": "Racing Australia",
   "category": "Sports"
  },
  "starsportshindi2": {
@@ -17784,14 +17894,19 @@
   "name": "STAR SPORTS HINDI 2",
   "category": "Sports"
  },
- "rawfeed": {
-  "number": 4649,
-  "name": "RAW FEED",
+ "hubsports1": {
+  "number": 4651,
+  "name": "Hub Sports 1",
   "category": "Sports"
  },
- "secnetwork": {
-  "number": 4650,
-  "name": "SEC Network",
+ "nbcgolf": {
+  "number": 4652,
+  "name": "NBC Golf",
+  "category": "Sports"
+ },
+ "racingaustralia": {
+  "number": 4653,
+  "name": "Racing Australia",
   "category": "Sports"
  },
  "eurosport1russia": {
@@ -17799,9 +17914,24 @@
   "name": "Eurosport 1 Russia",
   "category": "Sports"
  },
+ "rawfeed": {
+  "number": 4655,
+  "name": "RAW FEED",
+  "category": "Sports"
+ },
  "tencriket": {
   "number": 4656,
   "name": "TEN CRIKET",
+  "category": "Sports"
+ },
+ "secnetwork": {
+  "number": 4657,
+  "name": "SEC Network",
+  "category": "Sports"
+ },
+ "skysportspremierleague": {
+  "number": 4658,
+  "name": "Sky Sports Premier League",
   "category": "Sports"
  },
  "eurosport1turkiye": {
@@ -17814,9 +17944,19 @@
   "name": "Eurosport 2 Russia",
   "category": "Sports"
  },
+ "sonysports4": {
+  "number": 4661,
+  "name": "SONY SPORTS 4",
+  "category": "Sports"
+ },
  "nbacanada": {
   "number": 4662,
   "name": "NBA TV Canada",
+  "category": "Sports"
+ },
+ "vijusport": {
+  "number": 4663,
+  "name": "viju+ Sport",
   "category": "Sports"
  },
  "one2": {
@@ -17834,9 +17974,59 @@
   "name": "Racer Network",
   "category": "Sports"
  },
- "sonysports4": {
-  "number": 4674,
-  "name": "SONY SPORTS 4",
+ "vivacomarena": {
+  "number": 4667,
+  "name": "Vivacom Arena",
+  "category": "Sports"
+ },
+ "willowcricket2": {
+  "number": 4668,
+  "name": "Willow Cricket 2",
+  "category": "Sports"
+ },
+ "willowsports2": {
+  "number": 4669,
+  "name": "Willow Sports 2",
+  "category": "Sports"
+ },
+ "112tsports": {
+  "number": 4670,
+  "name": "112 T SPORTS",
+  "category": "Sports"
+ },
+ "alfasport": {
+  "number": 4671,
+  "name": "Alfa Sport",
+  "category": "Sports"
+ },
+ "banglatsports": {
+  "number": 4672,
+  "name": "BANGLA - T SPORTS",
+  "category": "Sports"
+ },
+ "beinsportsarabic": {
+  "number": 4673,
+  "name": "beIN SPORTS Arabic",
+  "category": "Sports"
+ },
+ "beinsportsxtraespañol": {
+  "number": 4675,
+  "name": "beIN Sports XTRA Español",
+  "category": "Sports"
+ },
+ "24sports": {
+  "number": 4676,
+  "name": "Channel 24 Sports",
+  "category": "Sports"
+ },
+ "d3t20tsportsaq": {
+  "number": 4677,
+  "name": "D3 T20 - T SPORTS AQ",
+  "category": "Sports"
+ },
+ "etenprime": {
+  "number": 4678,
+  "name": "E TEN TV PRIME",
   "category": "Sports"
  },
  "redbullau": {
@@ -17849,14 +18039,39 @@
   "name": "Red Bull TV BR",
   "category": "Sports"
  },
+ "entertenbangla": {
+  "number": 4681,
+  "name": "Enter Ten Bangla",
+  "category": "Sports"
+ },
+ "espn2latinamericacolombia": {
+  "number": 4682,
+  "name": "ESPN 2 Latin America Colombia",
+  "category": "Sports"
+ },
+ "espnpremiumchi": {
+  "number": 4683,
+  "name": "ESPN PREMIUM CHI",
+  "category": "Sports"
+ },
  "starsports2tamil": {
   "number": 4684,
   "name": "Star Sports 2 Tamil",
   "category": "Sports"
  },
+ "eurosport1bulgaria": {
+  "number": 4685,
+  "name": "Eurosport 1 Bulgaria",
+  "category": "Sports"
+ },
  "redbullde": {
   "number": 4686,
   "name": "Red Bull TV DE",
+  "category": "Sports"
+ },
+ "eurosport2bulgaria": {
+  "number": 4687,
+  "name": "Eurosport 2 Bulgaria",
   "category": "Sports"
  },
  "redbulles": {
@@ -17869,104 +18084,79 @@
   "name": "Red Bull TV US",
   "category": "Sports"
  },
+ "fifatoffee": {
+  "number": 4690,
+  "name": "Fifa Toffee",
+  "category": "Sports"
+ },
  "rmcsport1": {
   "number": 4691,
   "name": "RMC Sport 1",
   "category": "Sports"
  },
- "strongmanchampionsleague": {
-  "number": 4702,
-  "name": "Strongman Champions League",
-  "category": "Sports"
- },
- "vijusport": {
-  "number": 4703,
-  "name": "viju+ Sport",
-  "category": "Sports"
- },
- "vivacomarena": {
-  "number": 4704,
-  "name": "Vivacom Arena",
-  "category": "Sports"
- },
- "willowcricket2": {
-  "number": 4706,
-  "name": "Willow Cricket 2",
-  "category": "Sports"
- },
- "willowsports2": {
-  "number": 4708,
-  "name": "Willow Sports 2",
-  "category": "Sports"
- },
- "112tsports": {
-  "number": 4709,
-  "name": "112 T SPORTS",
-  "category": "Sports"
- },
- "banglatsports": {
-  "number": 4710,
-  "name": "BANGLA - T SPORTS",
-  "category": "Sports"
- },
- "beinsportsarabic": {
-  "number": 4711,
-  "name": "beIN SPORTS Arabic",
-  "category": "Sports"
- },
- "beinsportsxtraespañol": {
-  "number": 4712,
-  "name": "beIN Sports XTRA Español",
-  "category": "Sports"
- },
- "24sports": {
-  "number": 4713,
-  "name": "Channel 24 Sports",
-  "category": "Sports"
- },
- "d3t20tsportsaq": {
-  "number": 4714,
-  "name": "D3 T20 - T SPORTS AQ",
-  "category": "Sports"
- },
- "entertenbangla": {
-  "number": 4716,
-  "name": "Enter Ten Bangla",
-  "category": "Sports"
- },
- "espnpremiumchi": {
-  "number": 4717,
-  "name": "ESPN PREMIUM CHI",
-  "category": "Sports"
- },
- "eurosport1bulgaria": {
-  "number": 4718,
-  "name": "Eurosport 1 Bulgaria",
-  "category": "Sports"
- },
- "eurosport2bulgaria": {
-  "number": 4719,
-  "name": "Eurosport 2 Bulgaria",
-  "category": "Sports"
- },
- "fifatoffee": {
-  "number": 4720,
-  "name": "Fifa Toffee",
-  "category": "Sports"
- },
  "flohockey": {
-  "number": 4721,
+  "number": 4692,
   "name": "FloHockey",
   "category": "Sports"
  },
+ "foxcricket501": {
+  "number": 4693,
+  "name": "FOX Cricket 501",
+  "category": "Sports"
+ },
  "gazibdix3": {
-  "number": 4722,
+  "number": 4694,
   "name": "Gazi TV (BDIX3)",
   "category": "Sports"
  },
  "gazibdix5": {
-  "number": 4723,
+  "number": 4695,
   "name": "Gazi TV (BDIX5)",
+  "category": "Sports"
+ },
+ "gazic": {
+  "number": 4696,
+  "name": "GAZI TV C",
+  "category": "Sports"
+ },
+ "huntfish": {
+  "number": 4697,
+  "name": "Hunt Fish TV",
+  "category": "Sports"
+ },
+ "jagotitassports": {
+  "number": 4698,
+  "name": "JAGO_TITAS SPORTS",
+  "category": "Sports"
+ },
+ "jiofootballbengali": {
+  "number": 4699,
+  "name": "Jio Football Bengali",
+  "category": "Sports"
+ },
+ "mgazi": {
+  "number": 4700,
+  "name": "M- GAZI TV",
+  "category": "Sports"
+ },
+ "mtsports": {
+  "number": 4701,
+  "name": "M- T Sports",
+  "category": "Sports"
+ },
+ "premiersports": {
+  "number": 4705,
+  "name": "Premier Sports",
+  "category": "Sports"
+ },
+ "premiersports2": {
+  "number": 4707,
+  "name": "Premier Sports 2",
+  "category": "Sports"
+ },
+ "skysportsfootball": {
+  "number": 4715,
+  "name": "Sky Sports Football",
   "category": "Sports"
  },
  "ap": {
@@ -17974,119 +18164,9 @@
   "name": "AP TV",
   "category": "English"
  },
- "gazic": {
-  "number": 4725,
-  "name": "GAZI TV C",
-  "category": "Sports"
- },
- "huntfish": {
-  "number": 4726,
-  "name": "Hunt Fish TV",
-  "category": "Sports"
- },
- "jagotitassports": {
-  "number": 4727,
-  "name": "JAGO_TITAS SPORTS",
-  "category": "Sports"
- },
- "jiofootballbengali": {
-  "number": 4728,
-  "name": "Jio Football Bengali",
-  "category": "Sports"
- },
- "mgazi": {
-  "number": 4729,
-  "name": "M- GAZI TV",
-  "category": "Sports"
- },
- "mtsports": {
-  "number": 4730,
-  "name": "M- T Sports",
-  "category": "Sports"
- },
- "premiersports": {
-  "number": 4731,
-  "name": "Premier Sports",
-  "category": "Sports"
- },
- "premiersports2": {
-  "number": 4732,
-  "name": "Premier Sports 2",
-  "category": "Sports"
- },
- "sonysports1hd": {
-  "number": 4733,
-  "name": "SONY SPORTS 1HD",
-  "category": "Sports"
- },
- "sonysports5hd": {
-  "number": 4734,
-  "name": "SONY-SPORTS 5HD",
-  "category": "Sports"
- },
- "sport1ukraine": {
-  "number": 4735,
-  "name": "Sport 1 (Ukraine)",
-  "category": "Sports"
- },
- "starsportssel2": {
-  "number": 4736,
-  "name": "STAR SPORTS SEL 2",
-  "category": "Sports"
- },
- "starsportssel1": {
-  "number": 4737,
-  "name": "STAR SPORTS-SEL1",
-  "category": "Sports"
- },
- "tsportsakash": {
-  "number": 4738,
-  "name": "T sports (Akash)",
-  "category": "Sports"
- },
- "etenprime": {
-  "number": 4739,
-  "name": "E TEN TV PRIME",
-  "category": "Sports"
- },
- "tsportsbdix3": {
-  "number": 4740,
-  "name": "T sports (BDIX3)",
-  "category": "Sports"
- },
- "tsportsc": {
-  "number": 4741,
-  "name": "T SPORTS C",
-  "category": "Sports"
- },
- "tsportshd2": {
-  "number": 4743,
-  "name": "T Sports HD2",
-  "category": "Sports"
- },
- "tracesportsstars": {
-  "number": 4744,
-  "name": "Trace Sports Stars",
-  "category": "Sports"
- },
- "tsportsimo": {
-  "number": 4745,
-  "name": "Tsports (imo)",
-  "category": "Sports"
- },
- "tsports2nd": {
-  "number": 4746,
-  "name": "Tsports 2nd",
-  "category": "Sports"
- },
- "víaxsport": {
-  "number": 4747,
-  "name": "Vía X Sport",
-  "category": "Sports"
- },
- "wsport": {
-  "number": 4748,
-  "name": "W-Sport",
+ "skysportsnfl": {
+  "number": 4742,
+  "name": "Sky Sports NFL",
   "category": "Sports"
  },
  "winsport": {
@@ -18099,36 +18179,6 @@
   "name": "Zee Bangla Sonar (FIFA BANGLA COMMENTARY)",
   "category": "Indian Bangla"
  },
- "enterr10": {
-  "number": 4751,
-  "name": "Enterr10",
-  "category": "Indian Bangla"
- },
- "banglazeebangla": {
-  "number": 4752,
-  "name": "BANGLA ▎ZEE BANGLA",
-  "category": "Indian Bangla"
- },
- "enter10bangla": {
-  "number": 4753,
-  "name": "Enter10Bangla",
-  "category": "Indian Bangla"
- },
- "prime": {
-  "number": 4754,
-  "name": "Prime TV",
-  "category": "Indian Bangla"
- },
- "zeebanglasonarin": {
-  "number": 4755,
-  "name": "Zee Bangla Sonar In.",
-  "category": "Indian Bangla"
- },
- "banglastarjalsha": {
-  "number": 4756,
-  "name": "BANGLA ▎STAR JALSHA",
-  "category": "Indian Bangla"
- },
  "tp": {
   "number": 4757,
   "name": "TP",
@@ -18139,75 +18189,10 @@
   "name": "TSN The Ocho",
   "category": "Sports"
  },
- "khushbubangla": {
-  "number": 4759,
-  "name": "KHUSHBU BANGLA",
-  "category": "Indian Bangla"
- },
- "sonyaathkids": {
-  "number": 4760,
-  "name": "SONY AATH kids",
-  "category": "Indian Bangla"
- },
- "banglacolorsbangla": {
-  "number": 4761,
-  "name": "BANGLA ▎COLORS BANGLA",
-  "category": "Indian Bangla"
- },
- "banglaenterr10bangla": {
-  "number": 4762,
-  "name": "BANGLA ▎ENTER 10 BANGLA",
-  "category": "Indian Bangla"
- },
- "banglasonyaath": {
-  "number": 4764,
-  "name": "BANGLA ▎SONY AATH",
-  "category": "Indian Bangla"
- },
- "bengalicolorsbangla": {
-  "number": 4765,
-  "name": "BENGALI ▎COLORS BANGLA",
-  "category": "Indian Bangla"
- },
- "bengalisangeetbangla": {
-  "number": 4766,
-  "name": "BENGALI ▎SANGEET BANGLA",
-  "category": "Indian Bangla"
- },
- "bengalistarjalsha": {
-  "number": 4767,
-  "name": "BENGALI ▎STAR JALSHA",
-  "category": "Indian Bangla"
- },
- "bengalistarjalshamovies": {
-  "number": 4768,
-  "name": "BENGALI ▎STAR JALSHA MOVIES",
-  "category": "Indian Bangla"
- },
- "bengalizeebangla": {
-  "number": 4769,
-  "name": "BENGALI ▎ZEE BANGLA",
-  "category": "Indian Bangla"
- },
- "colorsbangla1": {
-  "number": 4770,
-  "name": "COLORS BANGLA -1",
-  "category": "Indian Bangla"
- },
- "starjalshamovies2": {
-  "number": 4771,
-  "name": "Jalsha Movies 2",
-  "category": "Indian Bangla"
- },
- "starjalshamovies3": {
-  "number": 4772,
-  "name": "Jalsha Movies 3",
-  "category": "Indian Bangla"
- },
- "kolkatabanglahitz": {
-  "number": 4773,
-  "name": "Kolkata Bangla Hitz",
-  "category": "Indian Bangla"
+ "sonysports1hd": {
+  "number": 4763,
+  "name": "SONY SPORTS 1HD",
+  "category": "Sports"
  },
  "47metersdown": {
   "number": 4774,
@@ -18219,89 +18204,14 @@
   "name": "A Soft Note on a Sharp Scale",
   "category": "Indian Bangla"
  },
- "aamarbanglain": {
-  "number": 4776,
-  "name": "Aamar Bangla IN",
-  "category": "Indian Bangla"
- },
- "aakashaathglobal": {
-  "number": 4777,
-  "name": "Akash Aath Global",
-  "category": "Indian Bangla"
- },
- "banglaaakaashbangla": {
-  "number": 4778,
-  "name": "BANGLA - AAKAASH BANGLA",
-  "category": "Indian Bangla"
- },
- "banglabangalaabpananda": {
-  "number": 4779,
-  "name": "BANGLA - BANGALA ABP ANANDA",
-  "category": "Indian Bangla"
- },
- "banglasunbangla": {
-  "number": 4780,
-  "name": "BANGLA - SUN BANGLA",
-  "category": "Indian Bangla"
- },
  "munsiftv": {
   "number": 4781,
   "name": "MunsifTV",
   "category": "English"
  },
- "bangladdbangla": {
-  "number": 4782,
-  "name": "BANGLA ▎DD BANGLA",
-  "category": "Indian Bangla"
- },
- "banglanews18bangla": {
-  "number": 4783,
-  "name": "BANGLA ▎NEWS18 BANGLA",
-  "category": "Indian Bangla"
- },
- "banglarepublicbangla": {
-  "number": 4784,
-  "name": "BANGLA ▎REPUBLIC BANGLA",
-  "category": "Indian Bangla"
- },
- "banglasangeetbangla": {
-  "number": 4785,
-  "name": "BANGLA ▎SANGEET BANGLA",
-  "category": "Indian Bangla"
- },
- "bengaliabpananda": {
-  "number": 4786,
-  "name": "BENGALI ▎ABP ANANDA",
-  "category": "Indian Bangla"
- },
- "bengaliddbangla": {
-  "number": 4787,
-  "name": "BENGALI ▎DD BANGLA",
-  "category": "Indian Bangla"
- },
- "bengalitv9bangla": {
-  "number": 4788,
-  "name": "BENGALI ▎TV9 BANGLA",
-  "category": "Indian Bangla"
- },
- "bengalizeebanglacinema": {
-  "number": 4789,
-  "name": "BENGALI ▎ZEE BANGLA CINEMA",
-  "category": "Indian Bangla"
- },
  "cnnewsbangla": {
   "number": 4790,
   "name": "CN NEWS bangla",
-  "category": "Indian Bangla"
- },
- "colorbanglachinema": {
-  "number": 4791,
-  "name": "COLOR BANGLA CHINEMA",
-  "category": "Indian Bangla"
- },
- "colorsbanglabdix2": {
-  "number": 4792,
-  "name": "Colors Bangla (BDIX2)",
   "category": "Indian Bangla"
  },
  "telemax": {
@@ -18314,24 +18224,9 @@
   "name": "Vía Televisión",
   "category": "English"
  },
- "colorsbanglatata": {
-  "number": 4795,
-  "name": "Colors Bangla (Tata )",
-  "category": "Indian Bangla"
- },
- "colorsbanglac": {
-  "number": 4796,
-  "name": "COLORS BANGLA C",
-  "category": "Indian Bangla"
- },
  "colorsbanglacinemahttpslivetvshamoncablenet8443colorsbanglacinemaindexm3u8": {
   "number": 4797,
   "name": "Colors Bangla Cinema https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8",
-  "category": "Indian Bangla"
- },
- "colorsbanglavip": {
-  "number": 4798,
-  "name": "COLORS BANGLA VIP",
   "category": "Indian Bangla"
  },
  "hdfilmbossinfomonjanena": {
@@ -18339,40 +18234,10 @@
   "name": "HDFilmBoss.info-Mon Jane na",
   "category": "Indian Bangla"
  },
- "hindistarjalsha": {
-  "number": 4800,
-  "name": "HINDI - STAR JALSHA",
-  "category": "Indian Bangla"
- },
- "jagobiswabangla24": {
-  "number": 4801,
-  "name": "JAGO_Biswa Bangla 24 TV",
-  "category": "Indian Bangla"
- },
- "starjalshamoviestata": {
-  "number": 4802,
-  "name": "Jalsha Movies (Tata )",
-  "category": "Indian Bangla"
- },
- "starjalshamoviesc": {
-  "number": 4803,
-  "name": "JALSHA MOVIES C",
-  "category": "Indian Bangla"
- },
  "4dmasnoticias": {
   "number": 4804,
   "name": "4Dmas Noticias TV",
   "category": "News"
- },
- "starjalshamoviesvip": {
-  "number": 4805,
-  "name": "JALSHA MOVIES VIP",
-  "category": "Indian Bangla"
- },
- "starjalshamoviesvipin": {
-  "number": 4806,
-  "name": "JALSHA MOVIES VIP IN",
-  "category": "Indian Bangla"
  },
  "khaad": {
   "number": 4807,
@@ -18544,6 +18409,11 @@
   "name": "Mahapurush O Kapurush",
   "category": "Indian Bangla"
  },
+ "sonysports5hd": {
+  "number": 4841,
+  "name": "SONY-SPORTS 5HD",
+  "category": "Sports"
+ },
  "mahishasurmarddini": {
   "number": 4842,
   "name": "Mahishasur Marddini",
@@ -18634,194 +18504,69 @@
   "name": "Nater Guru",
   "category": "Indian Bangla"
  },
- "pbbiswabangla": {
-  "number": 4860,
-  "name": "P.B-Biswa Bangla Tv",
-  "category": "Indian Bangla"
- },
  "africanews": {
   "number": 4861,
   "name": "Africanews",
   "category": "News"
- },
- "rplusnewsbangla": {
-  "number": 4862,
-  "name": "R Plus News Bangla",
-  "category": "Indian Bangla"
- },
- "rplusnewsbanglain": {
-  "number": 4863,
-  "name": "R Plus News Bangla IN",
-  "category": "Indian Bangla"
- },
- "ruposhibanglain": {
-  "number": 4864,
-  "name": "Ruposhi Bangla IN",
-  "category": "Indian Bangla"
- },
- "sangeetbanglain": {
-  "number": 4865,
-  "name": "Sangeet Bangla IN",
-  "category": "Indian Bangla"
- },
- "songeetb": {
-  "number": 4866,
-  "name": "SONGEET B",
-  "category": "Indian Bangla"
- },
- "sonyaathbdix7": {
-  "number": 4867,
-  "name": "Sony Aath (BDIX7)",
-  "category": "Indian Bangla"
- },
- "sonyahttc": {
-  "number": 4868,
-  "name": "SONY AHTT C",
-  "category": "Indian Bangla"
- },
- "starjalshabdix2": {
-  "number": 4869,
-  "name": "Star Jalsha (BDIX2)",
-  "category": "Indian Bangla"
  },
  "vinx": {
   "number": 4870,
   "name": "Vinx TV",
   "category": "Sports"
  },
- "starjalshabdix7": {
-  "number": 4871,
-  "name": "Star Jalsha (BDIX7)",
-  "category": "Indian Bangla"
- },
- "starjalshatata": {
-  "number": 4872,
-  "name": "Star Jalsha (Tata )",
-  "category": "Indian Bangla"
- },
- "starjalshac": {
-  "number": 4873,
-  "name": "STAR JALSHA C",
-  "category": "Indian Bangla"
- },
- "starjalshaglobal": {
-  "number": 4874,
-  "name": "Star Jalsha Global",
-  "category": "Indian Bangla"
- },
- "starjalshain": {
-  "number": 4875,
-  "name": "Star Jalsha IN",
-  "category": "Indian Bangla"
- },
- "starjalshamoviesbdix2": {
-  "number": 4876,
-  "name": "Star Jalsha Movies (BDIX2)",
-  "category": "Indian Bangla"
- },
- "starjalshavip": {
-  "number": 4877,
-  "name": "STAR JALSHA VIP",
-  "category": "Indian Bangla"
- },
  "jansetunews": {
   "number": 4878,
   "name": "Jan Setu News",
   "category": "News"
- },
- "starjalshavipin": {
-  "number": 4879,
-  "name": "STAR JALSHA VIP IN",
-  "category": "Indian Bangla"
  },
  "theeunuchandthefluteplayer": {
   "number": 4880,
   "name": "The Eunuch and the Flute Player",
   "category": "Indian Bangla"
  },
- "zeebanglabdix1": {
-  "number": 4881,
-  "name": "Zee Bangla (BDIX1)",
-  "category": "Indian Bangla"
+ "sport1ukraine": {
+  "number": 4883,
+  "name": "Sport 1 (Ukraine)",
+  "category": "Sports"
  },
- "zeebanglabdix14": {
-  "number": 4882,
-  "name": "Zee Bangla (BDIX14)",
-  "category": "Indian Bangla"
+ "sports345": {
+  "number": 4888,
+  "name": "Sports 345",
+  "category": "Sports"
  },
- "zeebanglabdix2": {
-  "number": 4884,
-  "name": "Zee Bangla (BDIX2)",
-  "category": "Indian Bangla"
+ "starsportssel2": {
+  "number": 4899,
+  "name": "STAR SPORTS SEL 2",
+  "category": "Sports"
  },
- "zeebanglabdix3": {
-  "number": 4885,
-  "name": "Zee Bangla (BDIX3)",
-  "category": "Indian Bangla"
- },
- "zeebanglabdix7": {
-  "number": 4886,
-  "name": "Zee Bangla (BDIX7)",
-  "category": "Indian Bangla"
- },
- "zeebanglatata": {
-  "number": 4887,
-  "name": "Zee Bangla (Tata )",
-  "category": "Indian Bangla"
- },
- "zeebanglac": {
-  "number": 4889,
-  "name": "ZEE BANGLA C",
-  "category": "Indian Bangla"
- },
- "zeebanglacema": {
-  "number": 4890,
-  "name": "Zee Bangla Cema",
-  "category": "Indian Bangla"
- },
- "zeebanglacinemabdix1": {
-  "number": 4891,
-  "name": "Zee Bangla Cinema (BDIX1)",
-  "category": "Indian Bangla"
- },
- "zeebanglacinemabdix2": {
-  "number": 4892,
-  "name": "Zee Bangla Cinema (BDIX2)",
-  "category": "Indian Bangla"
- },
- "zeebanglacinemain": {
-  "number": 4893,
-  "name": "Zee Bangla Cinema IN",
-  "category": "Indian Bangla"
- },
- "zeebanglaglobal": {
-  "number": 4894,
-  "name": "Zee Bangla Global",
-  "category": "Indian Bangla"
- },
- "zeebanglain": {
-  "number": 4895,
-  "name": "Zee Bangla IN",
-  "category": "Indian Bangla"
- },
- "zeebanglasonara": {
-  "number": 4896,
-  "name": "Zee Bangla Sonara",
-  "category": "Indian Bangla"
- },
- "colimdo": {
-  "number": 4897,
-  "name": "Colimdo TV",
-  "category": "English"
- },
- "andflix": {
-  "number": 4898,
-  "name": "AndFlix",
-  "category": "English"
+ "starsportssel1": {
+  "number": 4900,
+  "name": "STAR SPORTS-SEL1",
+  "category": "Sports"
  },
  "zonadazn": {
   "number": 4901,
   "name": "Zona DAZN",
+  "category": "Sports"
+ },
+ "tsportsakash": {
+  "number": 4902,
+  "name": "T sports (Akash)",
+  "category": "Sports"
+ },
+ "tsportsbdix3": {
+  "number": 4903,
+  "name": "T sports (BDIX3)",
+  "category": "Sports"
+ },
+ "tsportsc": {
+  "number": 4904,
+  "name": "T SPORTS C",
+  "category": "Sports"
+ },
+ "tsportshd2": {
+  "number": 4905,
+  "name": "T Sports HD2",
   "category": "Sports"
  },
  "wcmatchrecap": {
@@ -18829,60 +18574,35 @@
   "name": "WC Match Recap",
   "category": "Bangla"
  },
+ "tracesportsstars": {
+  "number": 4907,
+  "name": "Trace Sports Stars",
+  "category": "Sports"
+ },
+ "tsportsimo": {
+  "number": 4908,
+  "name": "Tsports (imo)",
+  "category": "Sports"
+ },
+ "tsports2nd": {
+  "number": 4909,
+  "name": "Tsports 2nd",
+  "category": "Sports"
+ },
+ "wsport": {
+  "number": 4910,
+  "name": "W-Sport",
+  "category": "Sports"
+ },
  "eet": {
   "number": 4911,
   "name": "EET TV",
-  "category": "English"
- },
- "greatromance": {
-  "number": 4912,
-  "name": "GREAT! Romance",
-  "category": "English"
- },
- "sankara": {
-  "number": 4913,
-  "name": "Sankara TV",
-  "category": "English"
- },
- "thendral": {
-  "number": 4914,
-  "name": "Thendral TV",
   "category": "English"
  },
  "aliraqiyanews": {
   "number": 4915,
   "name": "Al Iraqiya News",
   "category": "News"
- },
- "ajyal": {
-  "number": 4916,
-  "name": "Ajyal TV",
-  "category": "English"
- },
- "amg": {
-  "number": 4917,
-  "name": "AMG TV",
-  "category": "English"
- },
- "company": {
-  "number": 4918,
-  "name": "Company TV",
-  "category": "English"
- },
- "dotto": {
-  "number": 4919,
-  "name": "Dotto TV",
-  "category": "English"
- },
- "dukhnivaranpatiala": {
-  "number": 4920,
-  "name": "Dukhnivaran Patiala Live",
-  "category": "English"
- },
- "eawaz": {
-  "number": 4921,
-  "name": "Eawaz TV",
-  "category": "English"
  },
  "deportv": {
   "number": 4922,
@@ -18894,129 +18614,14 @@
   "name": "Digi Sport 3 (1080i)",
   "category": "Sports"
  },
- "fortis": {
-  "number": 4924,
-  "name": "Fortis TV",
-  "category": "English"
- },
- "fuse": {
-  "number": 4925,
-  "name": "Fuse",
-  "category": "English"
- },
- "gnn": {
-  "number": 4926,
-  "name": "GNN",
-  "category": "English"
- },
- "kawanua": {
-  "number": 4927,
-  "name": "Kawanua TV",
-  "category": "English"
- },
- "keyflorida": {
-  "number": 4928,
-  "name": "Key TV Florida",
-  "category": "English"
- },
- "lahorerang": {
-  "number": 4929,
-  "name": "Lahore Rang",
-  "category": "English"
- },
- "m2": {
-  "number": 4930,
-  "name": "M2",
-  "category": "English"
- },
- "muzuzbekistan": {
-  "number": 4931,
-  "name": "Muz TV Uzbekistan",
-  "category": "English"
- },
- "nanaksar": {
-  "number": 4932,
-  "name": "Nanaksar Live",
-  "category": "English"
- },
- "nostvbonaire2": {
-  "number": 4933,
-  "name": "NosTV Bonaire 2",
-  "category": "English"
- },
  "460fubosports": {
   "number": 4934,
   "name": "460 Fubo Sports",
   "category": "Sports"
  },
- "number1damar": {
-  "number": 4935,
-  "name": "Number 1 Damar",
-  "category": "English"
- },
  "wtvjnbc6": {
   "number": 4936,
   "name": "WTVJ NBC 6",
-  "category": "English"
- },
- "number1": {
-  "number": 4937,
-  "name": "Number 1 TV",
-  "category": "English"
- },
- "padharosa": {
-  "number": 4938,
-  "name": "Padharo SA",
-  "category": "English"
- },
- "ragni": {
-  "number": 4939,
-  "name": "Ragni",
-  "category": "English"
- },
- "sadvidya": {
-  "number": 4940,
-  "name": "Sadvidya TV",
-  "category": "English"
- },
- "shreehazursahibji": {
-  "number": 4941,
-  "name": "Shree Hazur Sahibji",
-  "category": "English"
- },
- "shreesanatan": {
-  "number": 4942,
-  "name": "Shree Sanatan TV",
-  "category": "English"
- },
- "starzcomedy": {
-  "number": 4943,
-  "name": "Starz Comedy",
-  "category": "English"
- },
- "stingraytodayslatinpop": {
-  "number": 4944,
-  "name": "Stingray Today's Latin Pop",
-  "category": "English"
- },
- "telehit": {
-  "number": 4945,
-  "name": "TeleHit",
-  "category": "English"
- },
- "televisioncaribbean": {
-  "number": 4946,
-  "name": "Television Caribbean",
-  "category": "English"
- },
- "thanima": {
-  "number": 4947,
-  "name": "Thanima",
-  "category": "English"
- },
- "theexplorers": {
-  "number": 4948,
-  "name": "The Explorers",
   "category": "English"
  },
  "beinsportstekrar": {
@@ -19024,255 +18629,155 @@
   "name": "Bein Sports Tekrar",
   "category": "Sports"
  },
- "thepetcollective": {
-  "number": 4952,
-  "name": "The Pet Collective",
-  "category": "English"
+ "enterr10": {
+  "number": 4950,
+  "name": "Enterr10",
+  "category": "Indian Bangla"
  },
- "thepetcollectiveinternational": {
-  "number": 4953,
-  "name": "The Pet Collective International",
-  "category": "English"
+ "banglazeebangla": {
+  "number": 4951,
+  "name": "BANGLA ▎ZEE BANGLA",
+  "category": "Indian Bangla"
  },
- "vclassic": {
-  "number": 4954,
-  "name": "V Classic TV",
-  "category": "English"
- },
- "13realities": {
-  "number": 4955,
-  "name": "13 Realities",
-  "category": "English"
- },
- "americatevé": {
-  "number": 4956,
-  "name": "America TeVé",
-  "category": "English"
- },
- "argentinisimasatelital": {
-  "number": 4957,
-  "name": "Argentinisima Satelital",
-  "category": "English"
- },
- "betpluto": {
-  "number": 4958,
-  "name": "BET Pluto",
-  "category": "English"
- },
- "canal13larioja": {
-  "number": 4959,
-  "name": "Canal 13 - La Rioja",
-  "category": "English"
- },
- "canal4posadas": {
-  "number": 4960,
-  "name": "Canal 4 - Posadas",
-  "category": "English"
- },
- "canale7": {
-  "number": 4961,
-  "name": "Canale 7",
-  "category": "English"
- },
- "cedros": {
-  "number": 4962,
-  "name": "Cedros TV",
-  "category": "English"
- },
- "chaco": {
-  "number": 4963,
-  "name": "Chaco TV",
-  "category": "English"
- },
- "cinenanar": {
-  "number": 4965,
-  "name": "Cine Nanar",
-  "category": "English"
- },
- "cineromantico": {
-  "number": 4966,
-  "name": "Cine Romantico",
-  "category": "English"
- },
- "cinewesternfrance": {
-  "number": 4967,
-  "name": "Cine Western (France)",
-  "category": "English"
- },
- "cinewow": {
-  "number": 4968,
-  "name": "CineWow",
-  "category": "English"
- },
- "eparana": {
-  "number": 4969,
-  "name": "E-Parana",
-  "category": "English"
+ "enter10bangla": {
+  "number": 4964,
+  "name": "Enter10Bangla",
+  "category": "Indian Bangla"
  },
  "rokusports": {
   "number": 4970,
   "name": "Roku Sports Channel",
   "category": "Sports"
  },
- "highwaythruhell": {
-  "number": 4971,
-  "name": "Highway Thru Hell",
-  "category": "English"
- },
- "insight": {
-  "number": 4973,
-  "name": "INSIGHT",
-  "category": "English"
- },
- "isaac": {
-  "number": 4974,
-  "name": "Isaac TV",
-  "category": "English"
- },
- "islandluck": {
-  "number": 4975,
-  "name": "Island Luck TV",
-  "category": "English"
- },
- "key": {
-  "number": 4976,
-  "name": "Key TV",
-  "category": "English"
- },
- "mexiquense": {
-  "number": 4977,
-  "name": "Mexiquense",
-  "category": "English"
+ "banglastarjalsha": {
+  "number": 4972,
+  "name": "BANGLA ▎STAR JALSHA",
+  "category": "Indian Bangla"
  },
  "tracesportstarsrussia": {
   "number": 4978,
   "name": "Trace Sport Stars Russia",
   "category": "Sports"
  },
+ "khushbubangla": {
+  "number": 4979,
+  "name": "KHUSHBU BANGLA",
+  "category": "Indian Bangla"
+ },
+ "sonyaathkids": {
+  "number": 4980,
+  "name": "SONY AATH kids",
+  "category": "Indian Bangla"
+ },
+ "banglacolorsbangla": {
+  "number": 4981,
+  "name": "BANGLA ▎COLORS BANGLA",
+  "category": "Indian Bangla"
+ },
  "yahoosportsnetwork": {
   "number": 4982,
   "name": "Yahoo! Sports Network",
   "category": "Sports"
+ },
+ "banglaenterr10bangla": {
+  "number": 4983,
+  "name": "BANGLA ▎ENTER 10 BANGLA",
+  "category": "Indian Bangla"
+ },
+ "banglasonyaath": {
+  "number": 4984,
+  "name": "BANGLA ▎SONY AATH",
+  "category": "Indian Bangla"
+ },
+ "bengalicolorsbangla": {
+  "number": 4985,
+  "name": "BENGALI ▎COLORS BANGLA",
+  "category": "Indian Bangla"
+ },
+ "bengalisangeetbangla": {
+  "number": 4986,
+  "name": "BENGALI ▎SANGEET BANGLA",
+  "category": "Indian Bangla"
+ },
+ "bengalistarjalsha": {
+  "number": 4987,
+  "name": "BENGALI ▎STAR JALSHA",
+  "category": "Indian Bangla"
+ },
+ "bengalistarjalshamovies": {
+  "number": 4988,
+  "name": "BENGALI ▎STAR JALSHA MOVIES",
+  "category": "Indian Bangla"
+ },
+ "bengalizeebangla": {
+  "number": 4989,
+  "name": "BENGALI ▎ZEE BANGLA",
+  "category": "Indian Bangla"
+ },
+ "colorsbangla1": {
+  "number": 4990,
+  "name": "COLORS BANGLA -1",
+  "category": "Indian Bangla"
+ },
+ "starjalshamovies2": {
+  "number": 4991,
+  "name": "Jalsha Movies 2",
+  "category": "Indian Bangla"
+ },
+ "starjalshamovies3": {
+  "number": 4992,
+  "name": "Jalsha Movies 3",
+  "category": "Indian Bangla"
+ },
+ "kolkatabanglahitz": {
+  "number": 4993,
+  "name": "Kolkata Bangla Hitz",
+  "category": "Indian Bangla"
  },
  "24israel": {
   "number": 4994,
   "name": "Channel 24 (Israel)",
   "category": "English"
  },
- "agamirbangla": {
-  "number": 5002,
-  "name": "Agamir Bangla",
-  "category": "Bangla"
+ "republicbanglanews": {
+  "number": 4995,
+  "name": "Republic Bangla News",
+  "category": "Indian Bangla"
  },
- "banglarediohouse": {
-  "number": 5003,
-  "name": "Bangla Redio House",
-  "category": "Bangla"
+ "zeebanglasonarin": {
+  "number": 4996,
+  "name": "Zee Bangla Sonar In.",
+  "category": "Indian Bangla"
  },
- "betar693am": {
-  "number": 5004,
-  "name": "Bangladesh Betar 693 AM",
-  "category": "Bangla"
+ "aamarbanglain": {
+  "number": 4997,
+  "name": "Aamar Bangla IN",
+  "category": "Indian Bangla"
  },
- "beatzofbangla": {
-  "number": 5005,
-  "name": "Beatz of Bangla",
-  "category": "Bangla"
+ "aakashaathglobal": {
+  "number": 4998,
+  "name": "Akash Aath Global",
+  "category": "Indian Bangla"
  },
- "durjoybanglacom": {
-  "number": 5006,
-  "name": "durjoybangla.com",
-  "category": "Bangla"
+ "banglaaakaashbangla": {
+  "number": 4999,
+  "name": "BANGLA - AAKAASH BANGLA",
+  "category": "Indian Bangla"
  },
- "virbangla": {
-  "number": 5007,
-  "name": "VirBangla",
-  "category": "Bangla"
+ "banglabangalaabpananda": {
+  "number": 5000,
+  "name": "BANGLA - BANGALA ABP ANANDA",
+  "category": "Indian Bangla"
  },
- "beinsports1english": {
-  "number": 5008,
-  "name": "beIN Sports 1 English",
-  "category": "Sports"
- },
- "beinsports2english": {
-  "number": 5009,
-  "name": "beIN Sports 2 English",
-  "category": "Sports"
- },
- "nbcgolf": {
-  "number": 5010,
-  "name": "NBC Golf",
-  "category": "Sports"
- },
- "skysportspremierleague": {
-  "number": 5011,
-  "name": "Sky Sports Premier League",
+ "víaxsport": {
+  "number": 5001,
+  "name": "Vía X Sport",
   "category": "Sports"
  },
  "bangla2": {
   "number": 5012,
   "name": "Bangla TV (Server 2 )",
   "category": "Bangla"
- },
- "alfasport": {
-  "number": 5013,
-  "name": "Alfa Sport",
-  "category": "Sports"
- },
- "sports345": {
-  "number": 5014,
-  "name": "Sports 345",
-  "category": "Sports"
- },
- "republicbanglanews": {
-  "number": 5015,
-  "name": "Republic Bangla News",
-  "category": "Indian Bangla"
- },
- "starjalshafreecatv": {
-  "number": 5016,
-  "name": "Star Jalsha freecatv",
-  "category": "Indian Bangla"
- },
- "moozdance": {
-  "number": 5017,
-  "name": "Mooz Dance",
-  "category": "English"
- },
- "moozhits": {
-  "number": 5018,
-  "name": "Mooz Hits",
-  "category": "English"
- },
- "muz": {
-  "number": 5019,
-  "name": "Muz-TV",
-  "category": "English"
- },
- "paighamtelevision": {
-  "number": 5020,
-  "name": "Paigham Television",
-  "category": "English"
- },
- "powerpinamar": {
-  "number": 5021,
-  "name": "Power - Pinamar",
-  "category": "English"
- },
- "redapple21fairfaxcountypublicschools": {
-  "number": 5022,
-  "name": "Red Apple 21 (Fairfax County Public Schools)",
-  "category": "English"
- },
- "rtnneuquén": {
-  "number": 5023,
-  "name": "RTN Neuquén",
-  "category": "English"
- },
- "telecineaction": {
-  "number": 5024,
-  "name": "Telecine Action",
-  "category": "English"
  },
  "angelnepalkbct": {
   "number": 5025,
@@ -19284,15 +18789,30 @@
   "name": "Sportitalia Solocalcio",
   "category": "Sports"
  },
- "telecinecult": {
-  "number": 5030,
-  "name": "Telecine Cult",
-  "category": "English"
+ "banglasunbangla": {
+  "number": 5027,
+  "name": "BANGLA - SUN BANGLA",
+  "category": "Indian Bangla"
  },
- "telecinefun": {
-  "number": 5031,
-  "name": "Telecine Fun",
-  "category": "English"
+ "bangladdbangla": {
+  "number": 5028,
+  "name": "BANGLA ▎DD BANGLA",
+  "category": "Indian Bangla"
+ },
+ "banglanews18bangla": {
+  "number": 5029,
+  "name": "BANGLA ▎NEWS18 BANGLA",
+  "category": "Indian Bangla"
+ },
+ "banglarepublicbangla": {
+  "number": 5032,
+  "name": "BANGLA ▎REPUBLIC BANGLA",
+  "category": "Indian Bangla"
+ },
+ "banglasangeetbangla": {
+  "number": 5033,
+  "name": "BANGLA ▎SANGEET BANGLA",
+  "category": "Indian Bangla"
  },
  "eurosport1romania": {
   "number": 5034,
@@ -19304,95 +18824,165 @@
   "name": "Euro Sport 2 Romania",
   "category": "Sports"
  },
- "telecinepremium": {
-  "number": 5036,
-  "name": "Telecine Premium",
-  "category": "English"
+ "bengaliabpananda": {
+  "number": 5037,
+  "name": "BENGALI ▎ABP ANANDA",
+  "category": "Indian Bangla"
  },
- "telecinetouch": {
-  "number": 5039,
-  "name": "Telecine Touch",
-  "category": "English"
+ "bengaliddbangla": {
+  "number": 5038,
+  "name": "BENGALI ▎DD BANGLA",
+  "category": "Indian Bangla"
  },
- "tvriworld": {
-  "number": 5040,
-  "name": "TVRI World",
-  "category": "English"
+ "bengalitv9bangla": {
+  "number": 5041,
+  "name": "BENGALI ▎TV9 BANGLA",
+  "category": "Indian Bangla"
+ },
+ "bengalizeebanglacinema": {
+  "number": 5042,
+  "name": "BENGALI ▎ZEE BANGLA CINEMA",
+  "category": "Indian Bangla"
+ },
+ "colorbanglachinema": {
+  "number": 5043,
+  "name": "COLOR BANGLA CHINEMA",
+  "category": "Indian Bangla"
+ },
+ "colorsbanglabdix2": {
+  "number": 5044,
+  "name": "Colors Bangla (BDIX2)",
+  "category": "Indian Bangla"
+ },
+ "colorsbanglatata": {
+  "number": 5045,
+  "name": "Colors Bangla (Tata )",
+  "category": "Indian Bangla"
+ },
+ "colorsbanglac": {
+  "number": 5046,
+  "name": "COLORS BANGLA C",
+  "category": "Indian Bangla"
  },
  "sportitalia": {
   "number": 5047,
   "name": "Sportitalia",
   "category": "Sports"
  },
+ "colorsbanglavip": {
+  "number": 5048,
+  "name": "COLORS BANGLA VIP",
+  "category": "Indian Bangla"
+ },
+ "hindistarjalsha": {
+  "number": 5049,
+  "name": "HINDI - STAR JALSHA",
+  "category": "Indian Bangla"
+ },
  "rssports4": {
   "number": 5050,
   "name": "RS Sports 4",
   "category": "Sports"
  },
- "union": {
-  "number": 5052,
-  "name": "Union TV",
-  "category": "English"
+ "jagobiswabangla24": {
+  "number": 5051,
+  "name": "JAGO_Biswa Bangla 24 TV",
+  "category": "Indian Bangla"
  },
- "viasatkinoromania": {
-  "number": 5053,
-  "name": "Viasat Kino (Romania)",
-  "category": "English"
+ "starjalshamoviestata": {
+  "number": 5055,
+  "name": "Jalsha Movies (Tata )",
+  "category": "Indian Bangla"
  },
- "warnermexico": {
-  "number": 5054,
-  "name": "Warner Channel Mexico",
-  "category": "English"
+ "starjalshamoviesc": {
+  "number": 5056,
+  "name": "JALSHA MOVIES C",
+  "category": "Indian Bangla"
  },
- "yemenaden": {
-  "number": 5059,
-  "name": "Yemen Aden TV",
-  "category": "English"
+ "starjalshamoviesvip": {
+  "number": 5057,
+  "name": "JALSHA MOVIES VIP",
+  "category": "Indian Bangla"
  },
- "yemenhadhramaut": {
-  "number": 5060,
-  "name": "Yemen Hadhramaut TV",
-  "category": "English"
+ "starjalshamoviesvipin": {
+  "number": 5058,
+  "name": "JALSHA MOVIES VIP IN",
+  "category": "Indian Bangla"
  },
  "tensportspakistan": {
   "number": 5061,
   "name": "Ten Sports Pakistan",
   "category": "Sports"
  },
- "bangbang": {
-  "number": 5062,
-  "name": "Bang Bang TV",
-  "category": "Movies"
+ "pbbiswabangla": {
+  "number": 5064,
+  "name": "P.B-Biswa Bangla Tv",
+  "category": "Indian Bangla"
  },
- "dove": {
-  "number": 5063,
-  "name": "Dove Channel",
-  "category": "Movies"
+ "rplusnewsbangla": {
+  "number": 5065,
+  "name": "R Plus News Bangla",
+  "category": "Indian Bangla"
  },
- "geniekdrama": {
-  "number": 5073,
-  "name": "Genie K-Drama",
-  "category": "Movies"
+ "rplusnewsbanglain": {
+  "number": 5066,
+  "name": "R Plus News Bangla IN",
+  "category": "Indian Bangla"
  },
- "hbosur²": {
-  "number": 5074,
-  "name": "HBO Sur ²",
-  "category": "Movies"
+ "ruposhibanglain": {
+  "number": 5067,
+  "name": "Ruposhi Bangla IN",
+  "category": "Indian Bangla"
  },
- "starlatinamerica": {
-  "number": 5076,
-  "name": "Star Channel Latin America",
-  "category": "Movies"
+ "sangeetbanglain": {
+  "number": 5068,
+  "name": "Sangeet Bangla IN",
+  "category": "Indian Bangla"
  },
- "tensions": {
-  "number": 5078,
-  "name": "Tensions TV",
-  "category": "Movies"
+ "songeetb": {
+  "number": 5069,
+  "name": "SONGEET B",
+  "category": "Indian Bangla"
+ },
+ "sonyaathbdix7": {
+  "number": 5070,
+  "name": "Sony Aath (BDIX7)",
+  "category": "Indian Bangla"
+ },
+ "sonyahttc": {
+  "number": 5071,
+  "name": "SONY AHTT C",
+  "category": "Indian Bangla"
+ },
+ "starjalshabdix2": {
+  "number": 5072,
+  "name": "Star Jalsha (BDIX2)",
+  "category": "Indian Bangla"
+ },
+ "starjalshabdix7": {
+  "number": 5075,
+  "name": "Star Jalsha (BDIX7)",
+  "category": "Indian Bangla"
+ },
+ "starjalshatata": {
+  "number": 5077,
+  "name": "Star Jalsha (Tata )",
+  "category": "Indian Bangla"
+ },
+ "starjalshac": {
+  "number": 5079,
+  "name": "STAR JALSHA C",
+  "category": "Indian Bangla"
  },
  "1000babies": {
   "number": 5080,
   "name": "1000 Babies",
   "category": "Movies"
+ },
+ "starjalshafreecatv": {
+  "number": 5082,
+  "name": "Star Jalsha freecatv",
+  "category": "Indian Bangla"
  },
  "aajkitaazakhabar": {
   "number": 5083,
@@ -19404,9 +18994,249 @@
   "name": "Aakhri Sawal",
   "category": "Movies"
  },
+ "starjalshaglobal": {
+  "number": 5085,
+  "name": "Star Jalsha Global",
+  "category": "Indian Bangla"
+ },
+ "starjalshain": {
+  "number": 5086,
+  "name": "Star Jalsha IN",
+  "category": "Indian Bangla"
+ },
+ "starjalshamoviesbdix2": {
+  "number": 5087,
+  "name": "Star Jalsha Movies (BDIX2)",
+  "category": "Indian Bangla"
+ },
+ "starjalshavip": {
+  "number": 5088,
+  "name": "STAR JALSHA VIP",
+  "category": "Indian Bangla"
+ },
+ "starjalshavipin": {
+  "number": 5089,
+  "name": "STAR JALSHA VIP IN",
+  "category": "Indian Bangla"
+ },
+ "zeebanglabdix1": {
+  "number": 5090,
+  "name": "Zee Bangla (BDIX1)",
+  "category": "Indian Bangla"
+ },
+ "zeebanglabdix14": {
+  "number": 5091,
+  "name": "Zee Bangla (BDIX14)",
+  "category": "Indian Bangla"
+ },
+ "zeebanglabdix2": {
+  "number": 5092,
+  "name": "Zee Bangla (BDIX2)",
+  "category": "Indian Bangla"
+ },
+ "zeebanglabdix3": {
+  "number": 5093,
+  "name": "Zee Bangla (BDIX3)",
+  "category": "Indian Bangla"
+ },
+ "zeebanglabdix7": {
+  "number": 5094,
+  "name": "Zee Bangla (BDIX7)",
+  "category": "Indian Bangla"
+ },
+ "zeebanglatata": {
+  "number": 5095,
+  "name": "Zee Bangla (Tata )",
+  "category": "Indian Bangla"
+ },
+ "zeebanglac": {
+  "number": 5096,
+  "name": "ZEE BANGLA C",
+  "category": "Indian Bangla"
+ },
+ "zeebanglacema": {
+  "number": 5097,
+  "name": "Zee Bangla Cema",
+  "category": "Indian Bangla"
+ },
+ "zeebanglacinemabdix1": {
+  "number": 5098,
+  "name": "Zee Bangla Cinema (BDIX1)",
+  "category": "Indian Bangla"
+ },
+ "zeebanglacinemabdix2": {
+  "number": 5099,
+  "name": "Zee Bangla Cinema (BDIX2)",
+  "category": "Indian Bangla"
+ },
+ "zeebanglacinemain": {
+  "number": 5100,
+  "name": "Zee Bangla Cinema IN",
+  "category": "Indian Bangla"
+ },
+ "zeebanglaglobal": {
+  "number": 5101,
+  "name": "Zee Bangla Global",
+  "category": "Indian Bangla"
+ },
+ "zeebanglain": {
+  "number": 5102,
+  "name": "Zee Bangla IN",
+  "category": "Indian Bangla"
+ },
+ "zeebanglasonara": {
+  "number": 5103,
+  "name": "Zee Bangla Sonara",
+  "category": "Indian Bangla"
+ },
+ "dotto": {
+  "number": 5104,
+  "name": "Dotto TV",
+  "category": "English"
+ },
+ "dukhnivaranpatiala": {
+  "number": 5105,
+  "name": "Dukhnivaran Patiala Live",
+  "category": "English"
+ },
+ "eawaz": {
+  "number": 5106,
+  "name": "Eawaz TV",
+  "category": "English"
+ },
+ "fortis": {
+  "number": 5107,
+  "name": "Fortis TV",
+  "category": "English"
+ },
+ "fuse": {
+  "number": 5108,
+  "name": "Fuse",
+  "category": "English"
+ },
+ "gnn": {
+  "number": 5109,
+  "name": "GNN",
+  "category": "English"
+ },
+ "islandluck": {
+  "number": 5110,
+  "name": "Island Luck TV",
+  "category": "English"
+ },
+ "keyflorida": {
+  "number": 5111,
+  "name": "Key TV Florida",
+  "category": "English"
+ },
+ "lahorerang": {
+  "number": 5112,
+  "name": "Lahore Rang",
+  "category": "English"
+ },
+ "lossimpson": {
+  "number": 5113,
+  "name": "Los Simpson",
+  "category": "English"
+ },
+ "m2": {
+  "number": 5114,
+  "name": "M2",
+  "category": "English"
+ },
+ "muzuzbekistan": {
+  "number": 5115,
+  "name": "Muz TV Uzbekistan",
+  "category": "English"
+ },
+ "nanaksar": {
+  "number": 5116,
+  "name": "Nanaksar Live",
+  "category": "English"
+ },
+ "nostvbonaire2": {
+  "number": 5117,
+  "name": "NosTV Bonaire 2",
+  "category": "English"
+ },
+ "number1damar": {
+  "number": 5118,
+  "name": "Number 1 Damar",
+  "category": "English"
+ },
+ "number1": {
+  "number": 5119,
+  "name": "Number 1 TV",
+  "category": "English"
+ },
+ "padharosa": {
+  "number": 5120,
+  "name": "Padharo SA",
+  "category": "English"
+ },
+ "ragni": {
+  "number": 5121,
+  "name": "Ragni",
+  "category": "English"
+ },
+ "sadvidya": {
+  "number": 5122,
+  "name": "Sadvidya TV",
+  "category": "English"
+ },
  "calvarykbct": {
   "number": 5123,
   "name": "Calvary TV KBCT",
+  "category": "English"
+ },
+ "shreehazursahibji": {
+  "number": 5124,
+  "name": "Shree Hazur Sahibji",
+  "category": "English"
+ },
+ "shreesanatan": {
+  "number": 5125,
+  "name": "Shree Sanatan TV",
+  "category": "English"
+ },
+ "starzcomedy": {
+  "number": 5126,
+  "name": "Starz Comedy",
+  "category": "English"
+ },
+ "stingraytodayslatinpop": {
+  "number": 5127,
+  "name": "Stingray Today's Latin Pop",
+  "category": "English"
+ },
+ "strongmanchampionsleague": {
+  "number": 5128,
+  "name": "Strongman Champions League",
+  "category": "English"
+ },
+ "telehit": {
+  "number": 5129,
+  "name": "TeleHit",
+  "category": "English"
+ },
+ "televisioncaribbean": {
+  "number": 5130,
+  "name": "Television Caribbean",
+  "category": "English"
+ },
+ "thanima": {
+  "number": 5131,
+  "name": "Thanima",
+  "category": "English"
+ },
+ "thepetcollective": {
+  "number": 5132,
+  "name": "The Pet Collective",
+  "category": "English"
+ },
+ "thepetcollectiveinternational": {
+  "number": 5133,
+  "name": "The Pet Collective International",
   "category": "English"
  },
  "accused": {
@@ -19418,6 +19248,21 @@
   "number": 5135,
   "name": "Akhara",
   "category": "Movies"
+ },
+ "tvriworld": {
+  "number": 5136,
+  "name": "TVRI World",
+  "category": "English"
+ },
+ "vclassic": {
+  "number": 5137,
+  "name": "V Classic TV",
+  "category": "English"
+ },
+ "13realities": {
+  "number": 5138,
+  "name": "13 Realities",
+  "category": "English"
  },
  "alpha": {
   "number": 5139,
@@ -19434,6 +19279,11 @@
   "name": "Amigos-Doppel Dot Com",
   "category": "Movies"
  },
+ "americatevé": {
+  "number": 5142,
+  "name": "America TeVé",
+  "category": "English"
+ },
  "ananthankaadu": {
   "number": 5143,
   "name": "Ananthan Kaadu",
@@ -19449,15 +19299,40 @@
   "name": "Anjaan",
   "category": "Movies"
  },
+ "argentinisimasatelital": {
+  "number": 5146,
+  "name": "Argentinisima Satelital",
+  "category": "English"
+ },
+ "bet": {
+  "number": 5147,
+  "name": "BET",
+  "category": "English"
+ },
  "awarapan2": {
   "number": 5148,
   "name": "Awarapan 2",
   "category": "Movies"
  },
+ "betpluto": {
+  "number": 5149,
+  "name": "BET Pluto",
+  "category": "English"
+ },
+ "canal13larioja": {
+  "number": 5150,
+  "name": "Canal 13 - La Rioja",
+  "category": "English"
+ },
  "babitasinghreporting": {
   "number": 5151,
   "name": "Babita Singh Reporting",
   "category": "Movies"
+ },
+ "canal4posadas": {
+  "number": 5152,
+  "name": "Canal 4 - Posadas",
+  "category": "English"
  },
  "bandar": {
   "number": 5153,
@@ -19468,6 +19343,16 @@
   "number": 5154,
   "name": "Bandhobi",
   "category": "Movies"
+ },
+ "canale7": {
+  "number": 5155,
+  "name": "Canale 7",
+  "category": "English"
+ },
+ "cedros": {
+  "number": 5156,
+  "name": "Cedros TV",
+  "category": "English"
  },
  "cool": {
   "number": 5157,
@@ -19509,6 +19394,16 @@
   "name": "Love TV",
   "category": "English"
  },
+ "chaco": {
+  "number": 5165,
+  "name": "Chaco TV",
+  "category": "English"
+ },
+ "cinenanar": {
+  "number": 5166,
+  "name": "Cine Nanar",
+  "category": "English"
+ },
  "biker": {
   "number": 5167,
   "name": "Biker",
@@ -19529,40 +19424,305 @@
   "name": "Chal Mohan Ranga-Dur",
   "category": "Movies"
  },
+ "cineromantico": {
+  "number": 5171,
+  "name": "Cine Romantico",
+  "category": "English"
+ },
  "chandmeradil": {
   "number": 5172,
   "name": "Chand Mera Dil",
   "category": "Movies"
+ },
+ "cinewesternfrance": {
+  "number": 5173,
+  "name": "Cine Western (France)",
+  "category": "English"
  },
  "cheekatilo": {
   "number": 5174,
   "name": "Cheekatilo",
   "category": "Movies"
  },
+ "cinewow": {
+  "number": 5175,
+  "name": "CineWow",
+  "category": "English"
+ },
+ "destinationamerica": {
+  "number": 5176,
+  "name": "Destination America",
+  "category": "English"
+ },
+ "eparana": {
+  "number": 5177,
+  "name": "E-Parana",
+  "category": "English"
+ },
+ "highwaythruhell": {
+  "number": 5178,
+  "name": "Highway Thru Hell",
+  "category": "English"
+ },
+ "insight": {
+  "number": 5179,
+  "name": "INSIGHT",
+  "category": "English"
+ },
+ "isaac": {
+  "number": 5180,
+  "name": "Isaac TV",
+  "category": "English"
+ },
  "chennailovestory": {
   "number": 5181,
   "name": "Chennai Love Story",
   "category": "Movies"
+ },
+ "ishtar": {
+  "number": 5182,
+  "name": "Ishtar TV",
+  "category": "English"
+ },
+ "kawanua": {
+  "number": 5183,
+  "name": "Kawanua TV",
+  "category": "English"
+ },
+ "key": {
+  "number": 5184,
+  "name": "Key TV",
+  "category": "English"
+ },
+ "mexiquense": {
+  "number": 5185,
+  "name": "Mexiquense",
+  "category": "English"
+ },
+ "moozdance": {
+  "number": 5186,
+  "name": "Mooz Dance",
+  "category": "English"
+ },
+ "moozhits": {
+  "number": 5187,
+  "name": "Mooz Hits",
+  "category": "English"
+ },
+ "muz": {
+  "number": 5188,
+  "name": "Muz-TV",
+  "category": "English"
+ },
+ "paighamtelevision": {
+  "number": 5189,
+  "name": "Paigham Television",
+  "category": "English"
+ },
+ "powerpinamar": {
+  "number": 5190,
+  "name": "Power - Pinamar",
+  "category": "English"
+ },
+ "rasoulallah": {
+  "number": 5191,
+  "name": "Rasoulallah TV",
+  "category": "English"
+ },
+ "redapple21fairfaxcountypublicschools": {
+  "number": 5192,
+  "name": "Red Apple 21 (Fairfax County Public Schools)",
+  "category": "English"
+ },
+ "rtnneuquén": {
+  "number": 5193,
+  "name": "RTN Neuquén",
+  "category": "English"
+ },
+ "telecineaction": {
+  "number": 5194,
+  "name": "Telecine Action",
+  "category": "English"
+ },
+ "telecinecult": {
+  "number": 5195,
+  "name": "Telecine Cult",
+  "category": "English"
+ },
+ "telecinefun": {
+  "number": 5196,
+  "name": "Telecine Fun",
+  "category": "English"
+ },
+ "telecinepremium": {
+  "number": 5197,
+  "name": "Telecine Premium",
+  "category": "English"
+ },
+ "telecinetouch": {
+  "number": 5198,
+  "name": "Telecine Touch",
+  "category": "English"
  },
  "cocktail2": {
   "number": 5199,
   "name": "Cocktail 2",
   "category": "Movies"
  },
- "bet": {
-  "number": 5218,
-  "name": "BET",
+ "viasatkinoromania": {
+  "number": 5200,
+  "name": "Viasat Kino (Romania)",
   "category": "English"
+ },
+ "warnermexico": {
+  "number": 5201,
+  "name": "Warner Channel Mexico",
+  "category": "English"
+ },
+ "yemenaden": {
+  "number": 5202,
+  "name": "Yemen Aden TV",
+  "category": "English"
+ },
+ "yemenhadhramaut": {
+  "number": 5203,
+  "name": "Yemen Hadhramaut TV",
+  "category": "English"
+ },
+ "bangbang": {
+  "number": 5204,
+  "name": "Bang Bang TV",
+  "category": "Movies"
+ },
+ "dove": {
+  "number": 5205,
+  "name": "Dove Channel",
+  "category": "Movies"
+ },
+ "geniekdrama": {
+  "number": 5206,
+  "name": "Genie K-Drama",
+  "category": "Movies"
+ },
+ "hbosur²": {
+  "number": 5207,
+  "name": "HBO Sur ²",
+  "category": "Movies"
+ },
+ "starlatinamerica": {
+  "number": 5208,
+  "name": "Star Channel Latin America",
+  "category": "Movies"
+ },
+ "tensions": {
+  "number": 5209,
+  "name": "Tensions TV",
+  "category": "Movies"
+ },
+ "nactv": {
+  "number": 5210,
+  "name": "NACTV",
+  "category": "Movies"
+ },
+ "zeebharat": {
+  "number": 5211,
+  "name": "Zee Bharat",
+  "category": "News"
+ },
+ "bstv": {
+  "number": 5212,
+  "name": "BSTV",
+  "category": "News"
+ },
+ "c10": {
+  "number": 5213,
+  "name": "C-10",
+  "category": "News"
+ },
+ "ind24": {
+  "number": 5214,
+  "name": "Ind 24",
+  "category": "News"
+ },
+ "abantenews": {
+  "number": 5215,
+  "name": "Abante News TV",
+  "category": "News"
+ },
+ "alarabiyaenglish": {
+  "number": 5216,
+  "name": "Al Arabiya English",
+  "category": "News"
+ },
+ "alghad": {
+  "number": 5217,
+  "name": "Al Ghad TV",
+  "category": "News"
+ },
+ "almasar": {
+  "number": 5219,
+  "name": "Al Masar TV",
+  "category": "News"
+ },
+ "almashhad": {
+  "number": 5220,
+  "name": "Al Mashhad",
+  "category": "News"
+ },
+ "anjali": {
+  "number": 5221,
+  "name": "Anjali TV",
+  "category": "News"
  },
  "liga": {
   "number": 5222,
   "name": "LIGA",
   "category": "English"
  },
+ "arynewsasia": {
+  "number": 5223,
+  "name": "ARY News Asia",
+  "category": "News"
+ },
+ "asianetnews": {
+  "number": 5224,
+  "name": "Asianet News",
+  "category": "News"
+ },
+ "bbcfour": {
+  "number": 5225,
+  "name": "BBC Four",
+  "category": "News"
+ },
+ "bt": {
+  "number": 5226,
+  "name": "BT TV",
+  "category": "News"
+ },
+ "cgtnglobalbiz": {
+  "number": 5227,
+  "name": "CGTN Global Biz",
+  "category": "News"
+ },
  "gong": {
   "number": 5228,
   "name": "Gong",
   "category": "English"
+ },
+ "chardiklagurbaani": {
+  "number": 5229,
+  "name": "Chardikla Gurbaani TV",
+  "category": "News"
+ },
+ "chardiklatime": {
+  "number": 5230,
+  "name": "Chardikla Time TV",
+  "category": "News"
+ },
+ "chardiklatimenorthamerica": {
+  "number": 5231,
+  "name": "Chardikla Time TV North America",
+  "category": "News"
  },
  "lastortugasninja": {
   "number": 5232,
@@ -19578,6 +19738,11 @@
   "number": 5234,
   "name": "Bflix Movies",
   "category": "Movies"
+ },
+ "d5punjabi": {
+  "number": 5235,
+  "name": "D5 Channel Punjabi",
+  "category": "News"
  },
  "jmovie": {
   "number": 5236,
@@ -19604,25 +19769,170 @@
   "name": "Star Gold Thrills",
   "category": "Movies"
  },
+ "ekamrabharatodia": {
+  "number": 5241,
+  "name": "Ekamra Bharat Odia",
+  "category": "News"
+ },
+ "gem": {
+  "number": 5242,
+  "name": "Gem TV",
+  "category": "News"
+ },
+ "globalpunjab": {
+  "number": 5243,
+  "name": "Global Punjab",
+  "category": "News"
+ },
+ "gs": {
+  "number": 5244,
+  "name": "GS TV",
+  "category": "News"
+ },
  "direct13": {
   "number": 5245,
   "name": "TV Direct 13",
   "category": "English"
+ },
+ "harkhabar": {
+  "number": 5246,
+  "name": "Har Khabar",
+  "category": "News"
+ },
+ "jk24x7news": {
+  "number": 5247,
+  "name": "JK 24x7 News",
+  "category": "News"
+ },
+ "jksamacharnews24x7": {
+  "number": 5248,
+  "name": "Jk Samachar News 24x7",
+  "category": "News"
+ },
+ "kalinga": {
+  "number": 5249,
+  "name": "Kalinga TV",
+  "category": "News"
+ },
+ "kannurvision": {
+  "number": 5250,
+  "name": "Kannur Vision",
+  "category": "News"
+ },
+ "karnatakanewsbeat": {
+  "number": 5251,
+  "name": "Karnataka News Beat",
+  "category": "News"
+ },
+ "kpnews24x7": {
+  "number": 5252,
+  "name": "KP News 24x7",
+  "category": "News"
+ },
+ "lokshahinews": {
+  "number": 5253,
+  "name": "Lokshahi News",
+  "category": "News"
  },
  "yugiohenespanol": {
   "number": 5254,
   "name": "Yu-Gi-Oh! en espanol",
   "category": "English"
  },
+ "mahaanews": {
+  "number": 5255,
+  "name": "Mahaa News",
+  "category": "News"
+ },
  "alsharqiya": {
   "number": 5256,
   "name": "Al Sharqiya",
   "category": "English"
  },
- "nactv": {
-  "number": 5258,
-  "name": "NACTV",
-  "category": "Movies"
+ "malaimurasu": {
+  "number": 5257,
+  "name": "Malai Murasu TV",
+  "category": "News"
+ },
+ "mediatodaynews": {
+  "number": 5259,
+  "name": "Media Today News",
+  "category": "News"
+ },
+ "mirrornow": {
+  "number": 5260,
+  "name": "Mirror Now",
+  "category": "News"
+ },
+ "mknnews": {
+  "number": 5261,
+  "name": "MKN News",
+  "category": "News"
+ },
+ "mnsnews": {
+  "number": 5262,
+  "name": "MNS News",
+  "category": "News"
+ },
+ "munsif": {
+  "number": 5263,
+  "name": "Munsif TV",
+  "category": "News"
+ },
+ "neonews": {
+  "number": 5264,
+  "name": "Neo News",
+  "category": "News"
+ },
+ "news24express": {
+  "number": 5265,
+  "name": "News 24 Express",
+  "category": "News"
+ },
+ "news24mpcg": {
+  "number": 5266,
+  "name": "NEWS 24 MPCG",
+  "category": "News"
+ },
+ "news24x7": {
+  "number": 5267,
+  "name": "News 24x7",
+  "category": "News"
+ },
+ "newscapitalgujarat": {
+  "number": 5268,
+  "name": "News Capital Gujarat",
+  "category": "News"
+ },
+ "newstime": {
+  "number": 5269,
+  "name": "NEWS TIME",
+  "category": "News"
+ },
+ "news24onlinelivestream1": {
+  "number": 5270,
+  "name": "News24 Online Livestream 1",
+  "category": "News"
+ },
+ "news24onlinelivestream2": {
+  "number": 5271,
+  "name": "News24 Online Livestream 2",
+  "category": "News"
+ },
+ "news24onlinelivestream3": {
+  "number": 5272,
+  "name": "News24 Online Livestream 3",
+  "category": "News"
+ },
+ "nsc9news": {
+  "number": 5273,
+  "name": "NSC9 News",
+  "category": "News"
+ },
+ "primenews": {
+  "number": 5274,
+  "name": "Prime News",
+  "category": "News"
  },
  "rtnewsen": {
   "number": 5275,
@@ -19634,9 +19944,44 @@
   "name": "RT NEWS USA",
   "category": "News"
  },
+ "prudentmedia": {
+  "number": 5277,
+  "name": "Prudent Media",
+  "category": "News"
+ },
+ "puthiyathalaimuraiexpress": {
+  "number": 5278,
+  "name": "Puthiya Thalaimurai Express",
+  "category": "News"
+ },
+ "realnewskerala": {
+  "number": 5279,
+  "name": "Real News Kerala",
+  "category": "News"
+ },
+ "rozanaspokesman": {
+  "number": 5280,
+  "name": "Rozana Spokesman",
+  "category": "News"
+ },
  "zillarbarta": {
   "number": 5281,
   "name": "Zillar Barta",
+  "category": "News"
+ },
+ "samaa": {
+  "number": 5282,
+  "name": "Samaa TV",
+  "category": "News"
+ },
+ "sanjha": {
+  "number": 5283,
+  "name": "Sanjha TV",
+  "category": "News"
+ },
+ "timesofindia": {
+  "number": 5284,
+  "name": "Times Of India",
   "category": "News"
  },
  "qatar2": {
@@ -19647,6 +19992,141 @@
  "onkaronlytruth": {
   "number": 5286,
   "name": "Onkar Only Truth TV",
+  "category": "News"
+ },
+ "topnewsmarathi": {
+  "number": 5287,
+  "name": "Top News Marathi",
+  "category": "News"
+ },
+ "tv9kannada": {
+  "number": 5288,
+  "name": "TV9 Kannada",
+  "category": "News"
+ },
+ "tv9marathi": {
+  "number": 5289,
+  "name": "TV9 Marathi",
+  "category": "News"
+ },
+ "vandebharatnews": {
+  "number": 5290,
+  "name": "Vande Bharat News",
+  "category": "News"
+ },
+ "vbcnews": {
+  "number": 5291,
+  "name": "VBC News",
+  "category": "News"
+ },
+ "worldpunjabi": {
+  "number": 5292,
+  "name": "World Punjabi TV",
+  "category": "News"
+ },
+ "extinf15news24": {
+  "number": 5293,
+  "name": "#EXTINF:-1 5.News 24",
+  "category": "News"
+ },
+ "101tvmalaga": {
+  "number": 5294,
+  "name": "101tv Malaga",
+  "category": "News"
+ },
+ "112btv": {
+  "number": 5295,
+  "name": "112 BTV",
+  "category": "News"
+ },
+ "112somay": {
+  "number": 5296,
+  "name": "112 Somay",
+  "category": "News"
+ },
+ "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8": {
+  "number": 5297,
+  "name": "360",
+  "category": "News"
+ },
+ "a24": {
+  "number": 5298,
+  "name": "A24",
+  "category": "News"
+ },
+ "annjapanews24": {
+  "number": 5299,
+  "name": "ANN JapaNews24",
+  "category": "News"
+ },
+ "annnews": {
+  "number": 5300,
+  "name": "ANN News",
+  "category": "News"
+ },
+ "arynewspk": {
+  "number": 5301,
+  "name": "ARY NEWS (PK)",
+  "category": "News"
+ },
+ "bengalicnnews": {
+  "number": 5302,
+  "name": "BENGALI ▎CN NEWS",
+  "category": "News"
+ },
+ "boston25news": {
+  "number": 5303,
+  "name": "Boston 25 News",
+  "category": "News"
+ },
+ "dighvijaynews24x7": {
+  "number": 5304,
+  "name": "Dighvijay News 24x7",
+  "category": "News"
+ },
+ "dwjagobd": {
+  "number": 5305,
+  "name": "DW(Jagobd)",
+  "category": "News"
+ },
+ "enews24": {
+  "number": 5306,
+  "name": "E NEWS 24",
+  "category": "News"
+ },
+ "globalnews": {
+  "number": 5307,
+  "name": "Global TV News",
+  "category": "News"
+ },
+ "gtvh": {
+  "number": 5308,
+  "name": "GTV H",
+  "category": "News"
+ },
+ "hbchokkaidonews24": {
+  "number": 5309,
+  "name": "HBC Hokkaido News 24",
+  "category": "News"
+ },
+ "hindienews24": {
+  "number": 5310,
+  "name": "HINDI - E NEWS 24",
+  "category": "News"
+ },
+ "hln": {
+  "number": 5311,
+  "name": "HLN",
+  "category": "News"
+ },
+ "htbhokkaidonews24": {
+  "number": 5312,
+  "name": "HTB Hokkaido News 24",
+  "category": "News"
+ },
+ "iptvmadhupurnews24": {
+  "number": 5313,
+  "name": "IPTV- Madhupur News 24",
   "category": "News"
  },
  "couplefriendly": {
@@ -19679,6 +20159,21 @@
   "name": "Dhurandhar: The Revenge",
   "category": "Movies"
  },
+ "jagobdnews24": {
+  "number": 5320,
+  "name": "Jagobd News 24",
+  "category": "News"
+ },
+ "lahorenews": {
+  "number": 5321,
+  "name": "Lahore News",
+  "category": "News"
+ },
+ "me24tamil": {
+  "number": 5322,
+  "name": "ME24 Tamil",
+  "category": "News"
+ },
  "angelspanishkbct": {
   "number": 5323,
   "name": "Angel TV Spanish KBCT",
@@ -19689,54 +20184,249 @@
   "name": "Dial 1975",
   "category": "Movies"
  },
+ "mh1news": {
+  "number": 5325,
+  "name": "Mh 1 News",
+  "category": "News"
+ },
+ "nationnews": {
+  "number": 5326,
+  "name": "Nation News",
+  "category": "News"
+ },
+ "news24in": {
+  "number": 5327,
+  "name": "News 24 IN",
+  "category": "News"
+ },
  "fmitalia": {
   "number": 5328,
   "name": "FM ITALIA",
   "category": "Radio"
+ },
+ "news24tass": {
+  "number": 5329,
+  "name": "News 24 Tass",
+  "category": "News"
+ },
+ "newsnation81": {
+  "number": 5330,
+  "name": "News Nation 81",
+  "category": "News"
+ },
+ "newsone": {
+  "number": 5331,
+  "name": "News One",
+  "category": "News"
+ },
+ "newsstatempandchg": {
+  "number": 5332,
+  "name": "News State MP & CHG",
+  "category": "News"
+ },
+ "newstimes": {
+  "number": 5333,
+  "name": "NEWS TIMES",
+  "category": "News"
+ },
+ "news24bdix0": {
+  "number": 5334,
+  "name": "News24 (BDIX0)",
+  "category": "News"
+ },
+ "news24bdix2": {
+  "number": 5335,
+  "name": "News24 (BDIX2)",
+  "category": "News"
+ },
+ "news24bdix7": {
+  "number": 5336,
+  "name": "News24 (BDIX7)",
+  "category": "News"
+ },
+ "ntanews24": {
+  "number": 5337,
+  "name": "NTA News 24",
+  "category": "News"
+ },
+ "rkbnews24": {
+  "number": 5338,
+  "name": "RKB NEWS 24",
+  "category": "News"
+ },
+ "saharurdu": {
+  "number": 5339,
+  "name": "Sahar Urdu",
+  "category": "News"
+ },
+ "samaanews": {
+  "number": 5340,
+  "name": "Samaa News TV",
+  "category": "News"
+ },
+ "satvnews24h": {
+  "number": 5341,
+  "name": "SATV News 24H",
+  "category": "News"
+ },
+ "somaynews": {
+  "number": 5342,
+  "name": "Somay News",
+  "category": "News"
+ },
+ "tolonews": {
+  "number": 5343,
+  "name": "Tolo News",
+  "category": "News"
  },
  "radiobollyfm": {
   "number": 5344,
   "name": "Radio Bolly FM",
   "category": "Radio"
  },
+ "magic": {
+  "number": 5345,
+  "name": "Magic TV",
+  "category": "Music"
+ },
+ "nowrock": {
+  "number": 5346,
+  "name": "Now Rock",
+  "category": "Music"
+ },
  "radiocity": {
   "number": 5347,
   "name": "Radio City",
   "category": "Radio"
+ },
+ "nrg91": {
+  "number": 5348,
+  "name": "NRG 91",
+  "category": "Music"
+ },
+ "number1ask": {
+  "number": 5349,
+  "name": "Number 1 Ask",
+  "category": "Music"
+ },
+ "panik": {
+  "number": 5350,
+  "name": "Panik TV",
+  "category": "Music"
  },
  "radiofoorti": {
   "number": 5351,
   "name": "Radio Foorti",
   "category": "Radio"
  },
+ "play": {
+  "number": 5352,
+  "name": "Play TV",
+  "category": "Music"
+ },
  "radiogoongoon": {
   "number": 5353,
   "name": "Radio GoonGoon",
   "category": "Radio"
+ },
+ "stingrayeurohits": {
+  "number": 5354,
+  "name": "Stingray Euro Hits",
+  "category": "Music"
  },
  "radiomirchi": {
   "number": 5355,
   "name": "Radio Mirchi",
   "category": "Radio"
  },
+ "union": {
+  "number": 5356,
+  "name": "Union TV",
+  "category": "Music"
+ },
+ "zico": {
+  "number": 5357,
+  "name": "ZICO TV",
+  "category": "Music"
+ },
+ "zoommusic": {
+  "number": 5358,
+  "name": "ZOOM MUSIC",
+  "category": "Music"
+ },
  "radioretrobollywood": {
   "number": 5359,
   "name": "Radio Retro Bollywood",
   "category": "Radio"
+ },
+ "нижнийновгород24": {
+  "number": 5360,
+  "name": "Нижний Новгород 24",
+  "category": "Music"
+ },
+ "atnmusicjagobd": {
+  "number": 5361,
+  "name": "ATN Music(Jagobd)",
+  "category": "Music"
+ },
+ "banglasangeet": {
+  "number": 5362,
+  "name": "BANGLA - SANGEET",
+  "category": "Music"
+ },
+ "24musicil": {
+  "number": 5363,
+  "name": "CHANNEL 24 MUSIC IL",
+  "category": "Music"
  },
  "radiotoday896": {
   "number": 5364,
   "name": "Radio Today (89.6)",
   "category": "Radio"
  },
+ "dbm": {
+  "number": 5365,
+  "name": "DBM TV",
+  "category": "Music"
+ },
  "radiowow": {
   "number": 5366,
   "name": "Radio Wow",
   "category": "Radio"
  },
+ "gaanbanglabdix2": {
+  "number": 5367,
+  "name": "Gaan Bangla (BDIX2)",
+  "category": "Music"
+ },
  "starmaamusic": {
   "number": 5368,
   "name": "Star Maa Music",
+  "category": "Music"
+ },
+ "gaanbanglabdix7": {
+  "number": 5369,
+  "name": "Gaan Bangla (BDIX7)",
+  "category": "Music"
+ },
+ "gaanbanglain": {
+  "number": 5370,
+  "name": "Gaan Bangla IN",
+  "category": "Music"
+ },
+ "gaanbanglamusic": {
+  "number": 5371,
+  "name": "GAAN BANGLA-MUSIC",
+  "category": "Music"
+ },
+ "jagoatnmusic": {
+  "number": 5372,
+  "name": "JAGO_ATN Music",
+  "category": "Music"
+ },
+ "jagogaanbangla": {
+  "number": 5373,
+  "name": "JAGO_GAAN BANGLA",
   "category": "Music"
  },
  "djduvvadajagannadham": {
@@ -19754,6 +20444,21 @@
   "name": "Domm",
   "category": "Movies"
  },
+ "mntvmusic": {
+  "number": 5377,
+  "name": "MNTV Music",
+  "category": "Music"
+ },
+ "musicbanglain": {
+  "number": 5378,
+  "name": "Music Bangla IN",
+  "category": "Music"
+ },
+ "rvfolksongs": {
+  "number": 5379,
+  "name": "Rv tv folk songs",
+  "category": "Music"
+ },
  "dubaiseenu": {
   "number": 5380,
   "name": "Dubai Seenu",
@@ -19764,10 +20469,20 @@
   "name": "Ek Din",
   "category": "Movies"
  },
+ "songitbangla": {
+  "number": 5382,
+  "name": "songit_bangla",
+  "category": "Music"
+ },
  "ginnywedsssunny2": {
   "number": 5383,
   "name": "Ginny Wedss Sunny 2",
   "category": "Movies"
+ },
+ "srmusic": {
+  "number": 5384,
+  "name": "SR MUSIC",
+  "category": "Music"
  },
  "godsejoyjonota": {
   "number": 5385,
@@ -19778,6 +20493,16 @@
   "number": 5386,
   "name": "Governor",
   "category": "Movies"
+ },
+ "steelbirdmusicᴴᴰ": {
+  "number": 5387,
+  "name": "Steelbird Music ᴴᴰ",
+  "category": "Music"
+ },
+ "zingmusic": {
+  "number": 5388,
+  "name": "ZING MUSIC",
+  "category": "Music"
  },
  "haijawanitohishqhonahai": {
   "number": 5389,
@@ -19794,6 +20519,16 @@
   "name": "Harikatha Sambhavami",
   "category": "Movies"
  },
+ "angelhebrewkbct": {
+  "number": 5392,
+  "name": "Angel TV Hebrew KBCT",
+  "category": "Religious"
+ },
+ "radiojagoron": {
+  "number": 5393,
+  "name": "Radio Jagoron",
+  "category": "Radio"
+ },
  "haunted3dechoesofthepast": {
   "number": 5394,
   "name": "Haunted 3D: Echoes of the Past",
@@ -19808,6 +20543,11 @@
   "number": 5396,
   "name": "Heer Sara",
   "category": "Movies"
+ },
+ "betar888": {
+  "number": 5397,
+  "name": "Bangladesh Betar (88.8)",
+  "category": "Radio"
  },
  "iloveyou": {
   "number": 5398,
@@ -19834,10 +20574,25 @@
   "name": "iSmart Shankar",
   "category": "Movies"
  },
+ "ekattorradio984": {
+  "number": 5403,
+  "name": "Ekattor Radio 98.4",
+  "category": "Radio"
+ },
+ "radiosylhetbangla": {
+  "number": 5404,
+  "name": "Radio Sylhet Bangla",
+  "category": "Radio"
+ },
  "jaimahendran": {
   "number": 5405,
   "name": "Jai Mahendran",
   "category": "Movies"
+ },
+ "radiozu": {
+  "number": 5406,
+  "name": "Radio ZU",
+  "category": "Radio"
  },
  "acustik": {
   "number": 5407,
@@ -19849,10 +20604,25 @@
   "name": "Ew News",
   "category": "News"
  },
- "arynewsasia": {
-  "number": 5413,
-  "name": "ARY News Asia",
-  "category": "News"
+ "airbangla": {
+  "number": 5409,
+  "name": "AIR Bangla",
+  "category": "Radio"
+ },
+ "alcancefmplay": {
+  "number": 5410,
+  "name": "Alcance FM PLAY TV",
+  "category": "Radio"
+ },
+ "banglaradio24": {
+  "number": 5411,
+  "name": "Bangla Radio 24",
+  "category": "Radio"
+ },
+ "bangladesh2000comradio": {
+  "number": 5412,
+  "name": "bangladesh2000-com Radio",
+  "category": "Radio"
  },
  "jumper": {
   "number": 5414,
@@ -19863,6 +20633,11 @@
   "number": 5415,
   "name": "Kartavya",
   "category": "Movies"
+ },
+ "bengaliradio": {
+  "number": 5416,
+  "name": "Bengali Radio Live",
+  "category": "Radio"
  },
  "kungfupanda4": {
   "number": 5417,
@@ -19879,10 +20654,25 @@
   "name": "Le prince et la princesse de Naples",
   "category": "Movies"
  },
+ "classicradiohindihitsclassicradiobengali": {
+  "number": 5420,
+  "name": "Classic Radio Hindi Hits - Classic Radio Bengali",
+  "category": "Radio"
+ },
  "maabehen": {
   "number": 5421,
   "name": "Maa Behen",
   "category": "Movies"
+ },
+ "dhakafm904dhaka": {
+  "number": 5422,
+  "name": "Dhaka FM 90.4 - Bangladesh - Dhaka",
+  "category": "Radio"
+ },
+ "ebengaliradio": {
+  "number": 5423,
+  "name": "eBengali Radio",
+  "category": "Radio"
  },
  "accwomensu19asiacup202611thmatchwomenu19vsunitedarabemirateswomenu19": {
   "number": 5424,
@@ -19894,30 +20684,95 @@
   "name": "Madhupur News 24",
   "category": "News"
  },
+ "fnffmbanglaradio": {
+  "number": 5426,
+  "name": "FnF.FM Bangla Radio",
+  "category": "Radio"
+ },
  "macherlaniyojakavargam": {
   "number": 5427,
   "name": "Macherla Niyojakavargam",
   "category": "Movies"
+ },
+ "handofjesusbengalichristianfmradio": {
+  "number": 5428,
+  "name": "Hand of JesusBengali Christian Fm Radio",
+  "category": "Radio"
+ },
+ "islamicradiobangla": {
+  "number": 5429,
+  "name": "Islamic Radio Bangla",
+  "category": "Radio"
+ },
+ "jagofm94496": {
+  "number": 5430,
+  "name": "Jago FM 94.4 - 96 - Bangladesh -",
+  "category": "Radio"
+ },
+ "jagoofm944": {
+  "number": 5431,
+  "name": "Jagoo FM (94.4)",
+  "category": "Radio"
+ },
+ "jesuscomingfmbengali": {
+  "number": 5432,
+  "name": "Jesus Coming FM - Bengali",
+  "category": "Radio"
  },
  "mahayuddhakatamaray": {
   "number": 5433,
   "name": "Mahayuddha Katamaray",
   "category": "Movies"
  },
+ "mrsnsportsradio9": {
+  "number": 5434,
+  "name": "MRSN SportsRadio – Channel 9",
+  "category": "Radio"
+ },
  "mainvaapasaaunga": {
   "number": 5435,
   "name": "Main Vaapas Aaunga",
   "category": "Movies"
+ },
+ "musicmaniaradioforbanglatune": {
+  "number": 5436,
+  "name": "Musicmania Radio for Bangla Tune",
+  "category": "Radio"
+ },
+ "mybanglaradio": {
+  "number": 5437,
+  "name": "My Bangla Radio",
+  "category": "Radio"
  },
  "mardaani3": {
   "number": 5438,
   "name": "Mardaani 3",
   "category": "Movies"
  },
+ "onlinebanglaislamicradiostation": {
+  "number": 5439,
+  "name": "Online bangla islamic radio station",
+  "category": "Radio"
+ },
  "af": {
   "number": 5440,
   "name": "Af",
   "category": "News"
+ },
+ "peaceradiobangla": {
+  "number": 5441,
+  "name": "Peace Radio Bangla",
+  "category": "Radio"
+ },
+ "radiobangla1020": {
+  "number": 5442,
+  "name": "Radio Bangla 102.0",
+  "category": "Radio"
+ },
+ "radiobetaram": {
+  "number": 5443,
+  "name": "Radio Bangladesh Betar AM",
+  "category": "Radio"
  },
  "michaelgangstermic": {
   "number": 5444,
@@ -19928,6 +20783,16 @@
   "number": 5445,
   "name": "24 Horas",
   "category": "News"
+ },
+ "radiobhumi": {
+  "number": 5446,
+  "name": "Radio Bhumi",
+  "category": "Radio"
+ },
+ "radiobijoy": {
+  "number": 5447,
+  "name": "Radio Bijoy",
+  "category": "Radio"
  },
  "alqaheranews": {
   "number": 5448,
@@ -19949,10 +20814,30 @@
   "name": "Almeria 24h TV",
   "category": "News"
  },
+ "radiobongonetchirantanee": {
+  "number": 5452,
+  "name": "Radio BongOnet - Chirantanee",
+  "category": "Radio"
+ },
+ "radiobongonetbangla": {
+  "number": 5453,
+  "name": "Radio BongOnet Bangla",
+  "category": "Radio"
+ },
  "aratuon": {
   "number": 5454,
   "name": "Aratu On",
   "category": "News"
+ },
+ "radioekattor984fmfm984dhaka": {
+  "number": 5455,
+  "name": "Radio Ekattor 98.4 FM - FM 98.4 - Dhaka",
+  "category": "Radio"
+ },
+ "radioekattor984fmdhaka": {
+  "number": 5456,
+  "name": "Radio Ekattor 98.4 FM – Dhaka – BD",
+  "category": "Radio"
  },
  "atlanticotelevision": {
   "number": 5457,
@@ -19978,6 +20863,21 @@
   "number": 5461,
   "name": "BFM2",
   "category": "News"
+ },
+ "radioekattorradio": {
+  "number": 5462,
+  "name": "Radio Ekattor radio",
+  "category": "Radio"
+ },
+ "radiofnffmbangla": {
+  "number": 5463,
+  "name": "Radio FnF.FM Bangla",
+  "category": "Radio"
+ },
+ "radiofoortifm880dhaka": {
+  "number": 5464,
+  "name": "Radio Foorti FM 88.0 - Bangladesh - Dhaka",
+  "category": "Radio"
  },
  "c5n": {
   "number": 5465,
@@ -20084,744 +20984,104 @@
   "name": "Visfot",
   "category": "Movies"
  },
- "zeebharat": {
-  "number": 5486,
-  "name": "Zee Bharat",
-  "category": "News"
- },
- "bstv": {
-  "number": 5487,
-  "name": "BSTV",
-  "category": "News"
- },
- "c10": {
-  "number": 5488,
-  "name": "C-10",
-  "category": "News"
- },
- "ind24": {
-  "number": 5489,
-  "name": "Ind 24",
-  "category": "News"
- },
- "abantenews": {
-  "number": 5490,
-  "name": "Abante News TV",
-  "category": "News"
- },
- "alarabiyaenglish": {
-  "number": 5491,
-  "name": "Al Arabiya English",
-  "category": "News"
- },
- "alghad": {
-  "number": 5492,
-  "name": "Al Ghad TV",
-  "category": "News"
- },
- "almasar": {
-  "number": 5493,
-  "name": "Al Masar TV",
-  "category": "News"
- },
- "almashhad": {
-  "number": 5494,
-  "name": "Al Mashhad",
-  "category": "News"
- },
- "anjali": {
-  "number": 5495,
-  "name": "Anjali TV",
-  "category": "News"
- },
- "bbcfour": {
-  "number": 5496,
-  "name": "BBC Four",
-  "category": "News"
- },
- "bt": {
-  "number": 5497,
-  "name": "BT TV",
-  "category": "News"
- },
- "cgtnglobalbiz": {
-  "number": 5498,
-  "name": "CGTN Global Biz",
-  "category": "News"
- },
- "chardiklagurbaani": {
-  "number": 5499,
-  "name": "Chardikla Gurbaani TV",
-  "category": "News"
- },
- "chardiklatime": {
-  "number": 5500,
-  "name": "Chardikla Time TV",
-  "category": "News"
- },
- "chardiklatimenorthamerica": {
-  "number": 5501,
-  "name": "Chardikla Time TV North America",
-  "category": "News"
- },
- "d5punjabi": {
-  "number": 5502,
-  "name": "D5 Channel Punjabi",
-  "category": "News"
- },
- "ekamrabharatodia": {
-  "number": 5503,
-  "name": "Ekamra Bharat Odia",
-  "category": "News"
- },
- "gem": {
-  "number": 5504,
-  "name": "Gem TV",
-  "category": "News"
- },
- "globalpunjab": {
-  "number": 5505,
-  "name": "Global Punjab",
-  "category": "News"
- },
- "gs": {
-  "number": 5506,
-  "name": "GS TV",
-  "category": "News"
- },
- "harkhabar": {
-  "number": 5507,
-  "name": "Har Khabar",
-  "category": "News"
- },
- "jk24x7news": {
-  "number": 5508,
-  "name": "JK 24x7 News",
-  "category": "News"
- },
- "jksamacharnews24x7": {
-  "number": 5509,
-  "name": "Jk Samachar News 24x7",
-  "category": "News"
- },
- "kalinga": {
-  "number": 5510,
-  "name": "Kalinga TV",
-  "category": "News"
- },
- "kannurvision": {
-  "number": 5511,
-  "name": "Kannur Vision",
-  "category": "News"
- },
- "karnatakanewsbeat": {
-  "number": 5512,
-  "name": "Karnataka News Beat",
-  "category": "News"
- },
- "kpnews24x7": {
-  "number": 5513,
-  "name": "KP News 24x7",
-  "category": "News"
- },
- "lokshahinews": {
-  "number": 5514,
-  "name": "Lokshahi News",
-  "category": "News"
- },
- "mahaanews": {
-  "number": 5515,
-  "name": "Mahaa News",
-  "category": "News"
- },
- "malaimurasu": {
-  "number": 5516,
-  "name": "Malai Murasu TV",
-  "category": "News"
- },
- "mediatodaynews": {
-  "number": 5517,
-  "name": "Media Today News",
-  "category": "News"
- },
- "mirrornow": {
-  "number": 5518,
-  "name": "Mirror Now",
-  "category": "News"
- },
- "mknnews": {
-  "number": 5519,
-  "name": "MKN News",
-  "category": "News"
- },
- "mnsnews": {
-  "number": 5520,
-  "name": "MNS News",
-  "category": "News"
- },
- "munsif": {
-  "number": 5521,
-  "name": "Munsif TV",
-  "category": "News"
- },
- "neonews": {
-  "number": 5522,
-  "name": "Neo News",
-  "category": "News"
- },
- "news24express": {
-  "number": 5523,
-  "name": "News 24 Express",
-  "category": "News"
- },
- "news24mpcg": {
-  "number": 5524,
-  "name": "NEWS 24 MPCG",
-  "category": "News"
- },
- "news24x7": {
-  "number": 5525,
-  "name": "News 24x7",
-  "category": "News"
- },
- "newscapitalgujarat": {
-  "number": 5526,
-  "name": "News Capital Gujarat",
-  "category": "News"
- },
- "newstime": {
-  "number": 5527,
-  "name": "NEWS TIME",
-  "category": "News"
- },
- "news24onlinelivestream1": {
-  "number": 5528,
-  "name": "News24 Online Livestream 1",
-  "category": "News"
- },
- "news24onlinelivestream2": {
-  "number": 5529,
-  "name": "News24 Online Livestream 2",
-  "category": "News"
- },
- "news24onlinelivestream3": {
-  "number": 5530,
-  "name": "News24 Online Livestream 3",
-  "category": "News"
- },
- "nsc9news": {
-  "number": 5531,
-  "name": "NSC9 News",
-  "category": "News"
- },
- "primenews": {
-  "number": 5532,
-  "name": "Prime News",
-  "category": "News"
- },
- "prudentmedia": {
-  "number": 5533,
-  "name": "Prudent Media",
-  "category": "News"
- },
- "puthiyathalaimuraiexpress": {
-  "number": 5534,
-  "name": "Puthiya Thalaimurai Express",
-  "category": "News"
- },
- "realnewskerala": {
-  "number": 5535,
-  "name": "Real News Kerala",
-  "category": "News"
- },
- "rozanaspokesman": {
-  "number": 5536,
-  "name": "Rozana Spokesman",
-  "category": "News"
- },
- "sanjha": {
-  "number": 5537,
-  "name": "Sanjha TV",
-  "category": "News"
- },
- "timesofindia": {
-  "number": 5538,
-  "name": "Times Of India",
-  "category": "News"
- },
- "topnewsmarathi": {
-  "number": 5539,
-  "name": "Top News Marathi",
-  "category": "News"
- },
- "tv9kannada": {
-  "number": 5540,
-  "name": "TV9 Kannada",
-  "category": "News"
- },
- "tv9marathi": {
-  "number": 5541,
-  "name": "TV9 Marathi",
-  "category": "News"
- },
- "vandebharatnews": {
-  "number": 5542,
-  "name": "Vande Bharat News",
-  "category": "News"
- },
- "vbcnews": {
-  "number": 5543,
-  "name": "VBC News",
-  "category": "News"
- },
- "worldpunjabi": {
-  "number": 5544,
-  "name": "World Punjabi TV",
-  "category": "News"
- },
- "extinf15news24": {
-  "number": 5545,
-  "name": "#EXTINF:-1 5.News 24",
-  "category": "News"
- },
- "101tvmalaga": {
-  "number": 5546,
-  "name": "101tv Malaga",
-  "category": "News"
- },
- "112btv": {
-  "number": 5547,
-  "name": "112 BTV",
-  "category": "News"
- },
- "112somay": {
-  "number": 5548,
-  "name": "112 Somay",
-  "category": "News"
- },
- "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8": {
-  "number": 5549,
-  "name": "360",
-  "category": "News"
- },
- "a24": {
-  "number": 5550,
-  "name": "A24",
-  "category": "News"
- },
- "annjapanews24": {
-  "number": 5551,
-  "name": "ANN JapaNews24",
-  "category": "News"
- },
- "annnews": {
-  "number": 5552,
-  "name": "ANN News",
-  "category": "News"
- },
- "arynewspk": {
-  "number": 5553,
-  "name": "ARY NEWS (PK)",
-  "category": "News"
- },
- "asianetnews": {
-  "number": 5554,
-  "name": "Asianet News",
-  "category": "News"
- },
- "bengalicnnews": {
-  "number": 5555,
-  "name": "BENGALI ▎CN NEWS",
-  "category": "News"
- },
- "boston25news": {
-  "number": 5556,
-  "name": "Boston 25 News",
-  "category": "News"
- },
- "dighvijaynews24x7": {
-  "number": 5557,
-  "name": "Dighvijay News 24x7",
-  "category": "News"
- },
- "dwjagobd": {
-  "number": 5558,
-  "name": "DW(Jagobd)",
-  "category": "News"
- },
- "enews24": {
-  "number": 5559,
-  "name": "E NEWS 24",
-  "category": "News"
- },
- "globalnews": {
-  "number": 5560,
-  "name": "Global TV News",
-  "category": "News"
- },
- "gtvh": {
-  "number": 5561,
-  "name": "GTV H",
-  "category": "News"
- },
- "hbchokkaidonews24": {
-  "number": 5562,
-  "name": "HBC Hokkaido News 24",
-  "category": "News"
- },
- "hindienews24": {
-  "number": 5563,
-  "name": "HINDI - E NEWS 24",
-  "category": "News"
- },
- "hln": {
-  "number": 5564,
-  "name": "HLN",
-  "category": "News"
- },
- "htbhokkaidonews24": {
-  "number": 5565,
-  "name": "HTB Hokkaido News 24",
-  "category": "News"
- },
- "iptvmadhupurnews24": {
-  "number": 5566,
-  "name": "IPTV- Madhupur News 24",
-  "category": "News"
- },
- "jagobdnews24": {
-  "number": 5567,
-  "name": "Jagobd News 24",
-  "category": "News"
- },
- "lahorenews": {
-  "number": 5568,
-  "name": "Lahore News",
-  "category": "News"
- },
- "me24tamil": {
-  "number": 5569,
-  "name": "ME24 Tamil",
-  "category": "News"
- },
- "mh1news": {
-  "number": 5570,
-  "name": "Mh 1 News",
-  "category": "News"
- },
- "news24in": {
-  "number": 5571,
-  "name": "News 24 IN",
-  "category": "News"
- },
- "news24tass": {
-  "number": 5572,
-  "name": "News 24 Tass",
-  "category": "News"
- },
- "newsnation81": {
-  "number": 5573,
-  "name": "News Nation 81",
-  "category": "News"
- },
- "newsone": {
-  "number": 5574,
-  "name": "News One",
-  "category": "News"
- },
- "newsstatempandchg": {
-  "number": 5575,
-  "name": "News State MP & CHG",
-  "category": "News"
- },
- "newstimes": {
-  "number": 5576,
-  "name": "NEWS TIMES",
-  "category": "News"
- },
- "news24bdix0": {
-  "number": 5577,
-  "name": "News24 (BDIX0)",
-  "category": "News"
- },
- "news24bdix2": {
-  "number": 5578,
-  "name": "News24 (BDIX2)",
-  "category": "News"
- },
- "news24bdix7": {
-  "number": 5579,
-  "name": "News24 (BDIX7)",
-  "category": "News"
- },
- "ntanews24": {
-  "number": 5580,
-  "name": "NTA News 24",
-  "category": "News"
- },
- "rkbnews24": {
-  "number": 5581,
-  "name": "RKB NEWS 24",
-  "category": "News"
- },
- "saharurdu": {
-  "number": 5582,
-  "name": "Sahar Urdu",
-  "category": "News"
- },
- "samaanews": {
-  "number": 5583,
-  "name": "Samaa News TV",
-  "category": "News"
- },
- "satvnews24h": {
-  "number": 5584,
-  "name": "SATV News 24H",
-  "category": "News"
- },
- "somaynews": {
-  "number": 5585,
-  "name": "Somay News",
-  "category": "News"
- },
- "tolonews": {
-  "number": 5586,
-  "name": "Tolo News",
-  "category": "News"
- },
- "nowrock": {
-  "number": 5587,
-  "name": "Now Rock",
-  "category": "Music"
- },
- "nrg91": {
-  "number": 5588,
-  "name": "NRG 91",
-  "category": "Music"
- },
- "number1ask": {
-  "number": 5589,
-  "name": "Number 1 Ask",
-  "category": "Music"
- },
- "panik": {
-  "number": 5590,
-  "name": "Panik TV",
-  "category": "Music"
- },
- "play": {
-  "number": 5591,
-  "name": "Play TV",
-  "category": "Music"
- },
- "stingrayeurohits": {
-  "number": 5592,
-  "name": "Stingray Euro Hits",
-  "category": "Music"
- },
- "zico": {
-  "number": 5593,
-  "name": "ZICO TV",
-  "category": "Music"
- },
- "zoommusic": {
-  "number": 5594,
-  "name": "ZOOM MUSIC",
-  "category": "Music"
- },
- "нижнийновгород24": {
-  "number": 5596,
-  "name": "Нижний Новгород 24",
-  "category": "Music"
- },
- "atnmusicjagobd": {
-  "number": 5597,
-  "name": "ATN Music(Jagobd)",
-  "category": "Music"
- },
- "banglasangeet": {
-  "number": 5600,
-  "name": "BANGLA - SANGEET",
-  "category": "Music"
- },
- "24musicil": {
-  "number": 5601,
-  "name": "CHANNEL 24 MUSIC IL",
-  "category": "Music"
- },
- "dbm": {
-  "number": 5602,
-  "name": "DBM TV",
-  "category": "Music"
- },
- "gaanbanglabdix2": {
-  "number": 5603,
-  "name": "Gaan Bangla (BDIX2)",
-  "category": "Music"
- },
- "gaanbanglabdix7": {
-  "number": 5604,
-  "name": "Gaan Bangla (BDIX7)",
-  "category": "Music"
+ "radiojamunafm": {
+  "number": 5595,
+  "name": "Radio jamuna fm",
+  "category": "Radio"
+ },
+ "radioquarantinekolkatarqk": {
+  "number": 5598,
+  "name": "Radio Quarantine Kolkata (RQK)",
+  "category": "Radio"
+ },
+ "radioquraninbengali": {
+  "number": 5599,
+  "name": "Radio Quran in Bengali",
+  "category": "Radio"
  },
  "24ukraine": {
   "number": 5605,
   "name": "Channel 24 (Ukraine)",
   "category": "News"
  },
- "gaanbanglain": {
-  "number": 5606,
-  "name": "Gaan Bangla IN",
-  "category": "Music"
- },
- "gaanbanglamusic": {
-  "number": 5607,
-  "name": "GAAN BANGLA-MUSIC",
-  "category": "Music"
- },
- "jagoatnmusic": {
-  "number": 5608,
-  "name": "JAGO_ATN Music",
-  "category": "Music"
- },
- "jagogaanbangla": {
-  "number": 5609,
-  "name": "JAGO_GAAN BANGLA",
-  "category": "Music"
- },
- "mntvmusic": {
-  "number": 5610,
-  "name": "MNTV Music",
-  "category": "Music"
- },
- "musicbanglain": {
-  "number": 5611,
-  "name": "Music Bangla IN",
-  "category": "Music"
- },
- "rvfolksongs": {
-  "number": 5612,
-  "name": "Rv tv folk songs",
-  "category": "Music"
- },
- "songitbangla": {
-  "number": 5613,
-  "name": "songit_bangla",
-  "category": "Music"
- },
- "srmusic": {
-  "number": 5614,
-  "name": "SR MUSIC",
-  "category": "Music"
- },
- "steelbirdmusicᴴᴰ": {
-  "number": 5615,
-  "name": "Steelbird Music ᴴᴰ",
-  "category": "Music"
- },
- "zingmusic": {
-  "number": 5616,
-  "name": "ZING MUSIC",
-  "category": "Music"
- },
- "betar": {
-  "number": 5617,
-  "name": "Bangladesh Betar",
-  "category": "Radio"
- },
- "alquranbangla": {
-  "number": 5618,
-  "name": "AL-QURAN BANGLA",
-  "category": "Radio"
- },
- "radiojagoron": {
-  "number": 5619,
-  "name": "Radio Jagoron",
-  "category": "Radio"
- },
- "alcancefmplay": {
-  "number": 5620,
-  "name": "Alcance FM PLAY TV",
-  "category": "Radio"
- },
- "banglahits": {
-  "number": 5621,
-  "name": "BANGLA HITS",
-  "category": "Radio"
- },
- "betar888": {
-  "number": 5622,
-  "name": "Bangladesh Betar (88.8)",
-  "category": "Radio"
- },
- "ekattorradio984": {
-  "number": 5623,
-  "name": "Ekattor Radio 98.4",
-  "category": "Radio"
- },
- "radiosylhetbangla": {
-  "number": 5624,
-  "name": "Radio Sylhet Bangla",
-  "category": "Radio"
- },
- "radiozu": {
-  "number": 5625,
-  "name": "Radio ZU",
-  "category": "Radio"
- },
- "airbangla": {
-  "number": 5626,
-  "name": "AIR Bangla",
-  "category": "Radio"
- },
- "banglaradio24": {
-  "number": 5627,
-  "name": "Bangla Radio 24",
-  "category": "Radio"
- },
- "bangladesh2000comradio": {
-  "number": 5628,
-  "name": "bangladesh2000-com Radio",
-  "category": "Radio"
- },
  "ptvnews": {
   "number": 5629,
   "name": "PTV News",
   "category": "News"
- },
- "bengaliradio": {
-  "number": 5630,
-  "name": "Bengali Radio Live",
-  "category": "Radio"
  },
  "capitalfm": {
   "number": 5631,
   "name": "Capital FM Bangladesh",
   "category": "Radio"
  },
- "classicradiohindihitsclassicradiobengali": {
-  "number": 5632,
-  "name": "Classic Radio Hindi Hits - Classic Radio Bengali",
+ "radioquraninbengalibyedc": {
+  "number": 5634,
+  "name": "Radio Quran in Bengali by EDC",
   "category": "Radio"
  },
- "dhakafm904dhaka": {
-  "number": 5633,
-  "name": "Dhaka FM 90.4 - Bangladesh - Dhaka",
+ "radioruposhibangla": {
+  "number": 5635,
+  "name": "Radio Ruposhi Bangla",
   "category": "Radio"
  },
- "samaa": {
-  "number": 5644,
-  "name": "Samaa TV",
-  "category": "News"
+ "radioshabujbangla": {
+  "number": 5636,
+  "name": "Radio Shabuj Bangla",
+  "category": "Radio"
+ },
+ "radiotheaterbangla": {
+  "number": 5637,
+  "name": "Radio Theater Bangla",
+  "category": "Radio"
+ },
+ "radiotoday": {
+  "number": 5638,
+  "name": "Radio Today",
+  "category": "Radio"
+ },
+ "radiotoday896fmdhaka": {
+  "number": 5639,
+  "name": "Radio Today 89.6 FM - Bangladesh - Dhaka",
+  "category": "Radio"
+ },
+ "radiosangbadcomdhaka": {
+  "number": 5640,
+  "name": "Radiosangbad.com - Bangladesh - Dhaka",
+  "category": "Radio"
+ },
+ "relaksradiobanglasylhet": {
+  "number": 5641,
+  "name": "Relaks Radio Bangla - Bangladesh - Sylhet",
+  "category": "Radio"
+ },
+ "sonarbanglabyradiomix": {
+  "number": 5642,
+  "name": "SONAR BANGLA By Radio Mix",
+  "category": "Radio"
+ },
+ "sporshobanglaradiodhaka": {
+  "number": 5643,
+  "name": "Sporsho Bangla Radio – Dhaka – BD",
+  "category": "Radio"
+ },
+ "washingtonbanglaradiothe1bengalistreaminginternetwebradio": {
+  "number": 5645,
+  "name": "Washington Bangla Radio The 1 Bengali Streaming Internet Web Radio",
+  "category": "Radio"
+ },
+ "weaverradiobanglastation": {
+  "number": 5646,
+  "name": "Weaver Radio Bangla Station",
+  "category": "Radio"
+ },
+ "wwwradiobanglanetcom": {
+  "number": 5647,
+  "name": "www.radiobanglanet.com",
+  "category": "Radio"
  },
  "alfallujah": {
   "number": 5658,
   "name": "Al Fallujah Tv",
-  "category": "News"
- },
- "nationnews": {
-  "number": 5677,
-  "name": "Nation News",
   "category": "News"
  },
  "balcanmusic576i": {
@@ -20844,11 +21104,6 @@
   "name": "CGTN French",
   "category": "News"
  },
- "ebengaliradio": {
-  "number": 5720,
-  "name": "eBengali Radio",
-  "category": "Radio"
- },
  "cgtnrussian": {
   "number": 5721,
   "name": "CGTN Russian",
@@ -20858,11 +21113,6 @@
   "number": 5722,
   "name": "CGTN Spanish",
   "category": "News"
- },
- "fnffmbanglaradio": {
-  "number": 5723,
-  "name": "FnF.FM Bangla Radio",
-  "category": "Radio"
  },
  "cna": {
   "number": 5726,
@@ -20903,11 +21153,6 @@
   "number": 5734,
   "name": "Echorouk News",
   "category": "News"
- },
- "handofjesusbengalichristianfmradio": {
-  "number": 5735,
-  "name": "Hand of JesusBengali Christian Fm Radio",
-  "category": "Radio"
  },
  "elconfidencial": {
   "number": 5736,
@@ -20964,85 +21209,20 @@
   "name": "GloboNews",
   "category": "News"
  },
- "islamicradiobangla": {
-  "number": 5750,
-  "name": "Islamic Radio Bangla",
-  "category": "Radio"
- },
  "icone": {
   "number": 5751,
   "name": "ICONE TV",
   "category": "News"
- },
- "jagofm94496": {
-  "number": 5752,
-  "name": "Jago FM 94.4 - 96 - Bangladesh -",
-  "category": "Radio"
- },
- "jagoofm944": {
-  "number": 5753,
-  "name": "Jagoo FM (94.4)",
-  "category": "Radio"
- },
- "jesuscomingfmbengali": {
-  "number": 5754,
-  "name": "Jesus Coming FM - Bengali",
-  "category": "Radio"
- },
- "mrsnsportsradio9": {
-  "number": 5755,
-  "name": "MRSN SportsRadio – Channel 9",
-  "category": "Radio"
- },
- "musicmaniaradioforbanglatune": {
-  "number": 5756,
-  "name": "Musicmania Radio for Bangla Tune",
-  "category": "Radio"
- },
- "mybanglaradio": {
-  "number": 5757,
-  "name": "My Bangla Radio",
-  "category": "Radio"
- },
- "onlinebanglaislamicradiostation": {
-  "number": 5758,
-  "name": "Online bangla islamic radio station",
-  "category": "Radio"
- },
- "peaceradiobangla": {
-  "number": 5759,
-  "name": "Peace Radio Bangla",
-  "category": "Radio"
  },
  "mirame": {
   "number": 5762,
   "name": "Mirame TV",
   "category": "News"
  },
- "radiobangla1020": {
-  "number": 5763,
-  "name": "Radio Bangla 102.0",
-  "category": "Radio"
- },
- "radiobetaram": {
-  "number": 5765,
-  "name": "Radio Bangladesh Betar AM",
-  "category": "Radio"
- },
  "nctv": {
   "number": 5766,
   "name": "NCTV",
   "category": "News"
- },
- "radiobhumi": {
-  "number": 5769,
-  "name": "Radio Bhumi",
-  "category": "Radio"
- },
- "radiobijoy": {
-  "number": 5772,
-  "name": "Radio Bijoy",
-  "category": "Radio"
  },
  "newsmaxbalkans": {
   "number": 5773,
@@ -21053,11 +21233,6 @@
   "number": 5774,
   "name": "Noticiero 90 Minutos",
   "category": "News"
- },
- "radiobongonetchirantanee": {
-  "number": 5775,
-  "name": "Radio BongOnet - Chirantanee",
-  "category": "Radio"
  },
  "ntn24": {
   "number": 5776,
@@ -21074,45 +21249,15 @@
   "name": "Prensa Latina TV",
   "category": "News"
  },
- "radiobongonetbangla": {
-  "number": 5779,
-  "name": "Radio BongOnet Bangla",
-  "category": "Radio"
- },
- "radioekattor984fmfm984dhaka": {
-  "number": 5780,
-  "name": "Radio Ekattor 98.4 FM - FM 98.4 - Dhaka",
-  "category": "Radio"
- },
- "radioekattor984fmdhaka": {
-  "number": 5781,
-  "name": "Radio Ekattor 98.4 FM – Dhaka – BD",
-  "category": "Radio"
- },
  "red": {
   "number": 5782,
   "name": "Red+",
   "category": "News"
  },
- "radioekattorradio": {
-  "number": 5783,
-  "name": "Radio Ekattor radio",
-  "category": "Radio"
- },
  "rtu": {
   "number": 5784,
   "name": "RTU",
   "category": "News"
- },
- "radiofnffmbangla": {
-  "number": 5785,
-  "name": "Radio FnF.FM Bangla",
-  "category": "Radio"
- },
- "radiofoortifm880dhaka": {
-  "number": 5786,
-  "name": "Radio Foorti FM 88.0 - Bangladesh - Dhaka",
-  "category": "Radio"
  },
  "skynewsarabia": {
   "number": 5787,
@@ -21149,16 +21294,6 @@
   "name": "Telenews TV",
   "category": "News"
  },
- "radiojamunafm": {
-  "number": 5794,
-  "name": "Radio jamuna fm",
-  "category": "Radio"
- },
- "radioquarantinekolkatarqk": {
-  "number": 5795,
-  "name": "Radio Quarantine Kolkata (RQK)",
-  "category": "Radio"
- },
  "tvrinfo": {
   "number": 5798,
   "name": "TVR Info",
@@ -21174,16 +21309,6 @@
   "name": "VIVE TV",
   "category": "News"
  },
- "radioquraninbengali": {
-  "number": 5806,
-  "name": "Radio Quran in Bengali",
-  "category": "Radio"
- },
- "radioquraninbengalibyedc": {
-  "number": 5807,
-  "name": "Radio Quran in Bengali by EDC",
-  "category": "Radio"
- },
  "bbcarabic": {
   "number": 5810,
   "name": "BBC Arabic",
@@ -21194,70 +21319,10 @@
   "name": "BDN Badalona",
   "category": "News"
  },
- "radioruposhibangla": {
-  "number": 5812,
-  "name": "Radio Ruposhi Bangla",
-  "category": "Radio"
- },
- "radioshabujbangla": {
-  "number": 5813,
-  "name": "Radio Shabuj Bangla",
-  "category": "Radio"
- },
- "radiotheaterbangla": {
-  "number": 5817,
-  "name": "Radio Theater Bangla",
-  "category": "Radio"
- },
- "radiotoday": {
-  "number": 5818,
-  "name": "Radio Today",
-  "category": "Radio"
- },
- "radiotoday896fmdhaka": {
-  "number": 5820,
-  "name": "Radio Today 89.6 FM - Bangladesh - Dhaka",
-  "category": "Radio"
- },
- "radiosangbadcomdhaka": {
-  "number": 5821,
-  "name": "Radiosangbad.com - Bangladesh - Dhaka",
-  "category": "Radio"
- },
- "relaksradiobanglasylhet": {
-  "number": 5822,
-  "name": "Relaks Radio Bangla - Bangladesh - Sylhet",
-  "category": "Radio"
- },
- "sonarbanglabyradiomix": {
-  "number": 5827,
-  "name": "SONAR BANGLA By Radio Mix",
-  "category": "Radio"
- },
- "sporshobanglaradiodhaka": {
-  "number": 5829,
-  "name": "Sporsho Bangla Radio – Dhaka – BD",
-  "category": "Radio"
- },
  "angelindochinakbct": {
   "number": 5830,
   "name": "Angel TV Indo-China KBCT",
   "category": "Religious"
- },
- "washingtonbanglaradiothe1bengalistreaminginternetwebradio": {
-  "number": 5835,
-  "name": "Washington Bangla Radio The 1 Bengali Streaming Internet Web Radio",
-  "category": "Radio"
- },
- "weaverradiobanglastation": {
-  "number": 5841,
-  "name": "Weaver Radio Bangla Station",
-  "category": "Radio"
- },
- "wwwradiobanglanetcom": {
-  "number": 5842,
-  "name": "www.radiobanglanet.com",
-  "category": "Radio"
  },
  "rnndos": {
   "number": 5844,
